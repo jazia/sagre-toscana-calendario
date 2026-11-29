@@ -4,7 +4,7 @@ PRODID:-//jazia//Eventi Toscana - calendario non ufficiale//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Eventi in Toscana
-X-WR-CALDESC:Ultima modifica dati: 2026-11-28. Fonte: SagreToscane.com. Cal
+X-WR-CALDESC:Ultima modifica dati: 2026-11-29. Fonte: SagreToscane.com. Cal
  endario non ufficiale.
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
@@ -7754,25 +7754,6 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
-UID:98d7f9cf86557d5cf6bde6d768bc7229@sagre-toscana.jazia
-DTSTAMP:20261109T140148Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY;LANGUAGE=it:Mercatini in Val d'Orcia
-LOCATION:San Quirico dʼOrcia (SI)\, Toscana\, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/si/san-quirico-dorcia/mercatini-in-va
- l-d-orcia-san-quirico-d-orcia.html\nLe date indicano i giorni della manife
- stazione\, non un’apertura di 24 ore. Verificare orari\, prenotazioni ed
-  eventuali variazioni nella scheda originale.
-URL:https://www.sagretoscane.com/fiere-mercati/si/san-quirico-dorcia/mercat
- ini-in-val-d-orcia-san-quirico-d-orcia.html
-CATEGORIES:Fiere e Mercati
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
 UID:064f4ffe161f1e70862e190c8747440e@sagre-toscana.jazia
 DTSTAMP:20261029T113616Z
 DTSTART;VALUE=DATE:20261121
@@ -8734,6 +8715,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:93e621947e1a399548cfe86873926f23@sagre-toscana.jazia
+DTSTAMP:20261129T142325Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261207
+SUMMARY;LANGUAGE=it:Lo gradireste un goccio di Vin Santo?
+LOCATION:Torrita di Siena (SI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/rassegne/si/torrita-di-siena/lo-gradireste-un-gocci
+ o-di-vin-santo.html\nLe date indicano i giorni della manifestazione\, non 
+ un’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali vari
+ azioni nella scheda originale.
+URL:https://www.sagretoscane.com/rassegne/si/torrita-di-siena/lo-gradireste
+ -un-goccio-di-vin-santo.html
+CATEGORIES:Eventi enogastronomici
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:e2af778ac521ee2b042f165ebe76793a@sagre-toscana.jazia
 DTSTAMP:20261123T161000Z
 DTSTART;VALUE=DATE:20261204
@@ -8823,6 +8823,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  variazioni nella scheda originale.
 URL:https://www.sagretoscane.com/fiere-mercati/fi/scarperia-e-san-piero/atm
  osfere-d-inverno-in-palazzo.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:087cf106588fbd9b05ee3f849b9ecc74@sagre-toscana.jazia
+DTSTAMP:20261129T142325Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261209
+SUMMARY;LANGUAGE=it:Mercatini di Natale a Sovana
+LOCATION:Sorano (GR)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/gr/sorano/mercatini-di-natale-a-sovan
+ a.html\nLe date indicano i giorni della manifestazione\, non un’apertura
+  di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella 
+ scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/gr/sorano/mercatini-di-natal
+ e-a-sovana.html
 CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -8924,6 +8943,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:d466453e489e13cdce36cf3b102d4ae5@sagre-toscana.jazia
+DTSTAMP:20261129T142325Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY;LANGUAGE=it:Mercatini in Val d'Orcia
+LOCATION:San Quirico dʼOrcia (SI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/si/san-quirico-dorcia/mercatini-in-va
+ l-d-orcia-san-quirico-d-orcia.html\nLe date indicano i giorni della manife
+ stazione\, non un’apertura di 24 ore. Verificare orari\, prenotazioni ed
+  eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/si/san-quirico-dorcia/mercat
+ ini-in-val-d-orcia-san-quirico-d-orcia.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:267149731cf13e2ee1cd2acccbab8474@sagre-toscana.jazia
 DTSTAMP:20261117T143900Z
 DTSTART;VALUE=DATE:20261205
@@ -8994,6 +9032,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
   originale.
 URL:https://www.sagretoscane.com/rassegne/fi/scarperia-e-san-piero/borgo-di
  vino.html
+CATEGORIES:Eventi enogastronomici
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:d6ae4ef1c89d856bf462385cb505a219@sagre-toscana.jazia
+DTSTAMP:20261129T142325Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261209
+SUMMARY;LANGUAGE=it:Puro Cioccolato Festival
+LOCATION:Lucca (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/rassegne/lu/lucca/puro-cioccolato-festival.html\nLe
+  date indicano i giorni della manifestazione\, non un’apertura di 24 ore
+ . Verificare orari\, prenotazioni ed eventuali variazioni nella scheda ori
+ ginale.
+URL:https://www.sagretoscane.com/rassegne/lu/lucca/puro-cioccolato-festival
+ .html
 CATEGORIES:Eventi enogastronomici
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -9124,6 +9181,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
   giorni della manifestazione\, non un’apertura di 24 ore. Verificare ora
  ri\, prenotazioni ed eventuali variazioni nella scheda originale.
 URL:https://www.sagretoscane.com/feste/fi/fucecchio/natalia.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:6731682efdbc0efa588014776e09a92c@sagre-toscana.jazia
+DTSTAMP:20261129T142325Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY;LANGUAGE=it:Mercatini di Natale a Poggio Murella
+LOCATION:Manciano (GR)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/gr/manciano/mercatini-di-natale-a-poggio-mure
+ lla.html\nLe date indicano i giorni della manifestazione\, non un’apertu
+ ra di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nell
+ a scheda originale.
+URL:https://www.sagretoscane.com/feste/gr/manciano/mercatini-di-natale-a-po
+ ggio-murella.html
 CATEGORIES:Feste e Folclore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -9310,6 +9386,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  e.
 URL:https://www.sagretoscane.com/rassegne/lu/barga/barga-in-cioccolato.html
 CATEGORIES:Eventi enogastronomici
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:6fcdcb9f46cc7031bd0e45bf62fe8e82@sagre-toscana.jazia
+DTSTAMP:20261129T142325Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261209
+SUMMARY;LANGUAGE=it:Fest’Unta e letterine a Babbo Natale
+LOCATION:Orbetello (GR)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/sagre/gr/orbetello/fest-unta-e-letterine-a-babbo-na
+ tale-fonteblanda.html\nLe date indicano i giorni della manifestazione\, no
+ n un’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali va
+ riazioni nella scheda originale.
+URL:https://www.sagretoscane.com/sagre/gr/orbetello/fest-unta-e-letterine-a
+ -babbo-natale-fonteblanda.html
+CATEGORIES:Sagre gastronomiche
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC

@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-11-28",
+  "extracted_at": "2026-11-29",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -52,7 +52,7 @@
     },
     {
       "page": 13,
-      "count": 6
+      "count": 10
     }
   ],
   "events": [
@@ -5396,22 +5396,6 @@
       "note": ""
     },
     {
-      "name": "Mercatini in Val d'Orcia",
-      "url": "https://www.sagretoscane.com/fiere-mercati/si/san-quirico-dorcia/mercatini-in-val-d-orcia-san-quirico-d-orcia.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-11-21",
-          "2026-11-21"
-        ]
-      ],
-      "source_hash": "d5d3b1b2ec42cf9848a3ce94f1d1ea8df86b0543074f4a10786c5d32cdeebdc1",
-      "modified_at": "20261109T140148Z",
-      "status": "CONFIRMED",
-      "location": "San Quirico dʼOrcia (SI), Toscana, Italia",
-      "note": ""
-    },
-    {
       "name": "Mostra Mercato del Tartufo Bianco e Nero del Mugello",
       "url": "https://www.sagretoscane.com/rassegne/fi/borgo-san-lorenzo/mostra-mercato-del-tartufo-bianco-e-nero-del-mugello.html",
       "category": "Eventi enogastronomici",
@@ -6172,6 +6156,22 @@
       "note": ""
     },
     {
+      "name": "Lo gradireste un goccio di Vin Santo?",
+      "url": "https://www.sagretoscane.com/rassegne/si/torrita-di-siena/lo-gradireste-un-goccio-di-vin-santo.html",
+      "category": "Eventi enogastronomici",
+      "periods": [
+        [
+          "2026-12-04",
+          "2026-12-06"
+        ]
+      ],
+      "source_hash": "7ba2aeac7c64cb77fd7dfa048919fade69c6acab4899f15432ef35f15bb297fa",
+      "modified_at": "20261129T142325Z",
+      "status": "CONFIRMED",
+      "location": "Torrita di Siena (SI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Sagra della Bruscagna",
       "url": "https://www.sagretoscane.com/sagre/gr/capalbio/sagra-della-bruscagna.html",
       "category": "Sagre gastronomiche",
@@ -6249,6 +6249,22 @@
       "modified_at": "20261127T151713Z",
       "status": "CONFIRMED",
       "location": "Scarperia e San Piero (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Mercatini di Natale a Sovana",
+      "url": "https://www.sagretoscane.com/fiere-mercati/gr/sorano/mercatini-di-natale-a-sovana.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-05",
+          "2026-12-08"
+        ]
+      ],
+      "source_hash": "0113ac2817dbd811f3e6f0e9035eb7163ad0f73ba2e25e24f200f661bf27cb80",
+      "modified_at": "20261129T142325Z",
+      "status": "CONFIRMED",
+      "location": "Sorano (GR), Toscana, Italia",
       "note": ""
     },
     {
@@ -6334,6 +6350,22 @@
       "note": ""
     },
     {
+      "name": "Mercatini in Val d'Orcia",
+      "url": "https://www.sagretoscane.com/fiere-mercati/si/san-quirico-dorcia/mercatini-in-val-d-orcia-san-quirico-d-orcia.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-05",
+          "2026-12-05"
+        ]
+      ],
+      "source_hash": "f87d4cbb9f06bd2ae712976d1634fb30414ba28b2007b08ac8fbe2f4bbd406af",
+      "modified_at": "20261129T142325Z",
+      "status": "CONFIRMED",
+      "location": "San Quirico dʼOrcia (SI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Mercatino dell’Immacolata",
       "url": "https://www.sagretoscane.com/fiere-mercati/si/siena/mercatino-dell-immacolata.html",
       "category": "Fiere e Mercati",
@@ -6395,6 +6427,22 @@
       "modified_at": "20261122T132703Z",
       "status": "CONFIRMED",
       "location": "Scarperia e San Piero (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Puro Cioccolato Festival",
+      "url": "https://www.sagretoscane.com/rassegne/lu/lucca/puro-cioccolato-festival.html",
+      "category": "Eventi enogastronomici",
+      "periods": [
+        [
+          "2026-12-05",
+          "2026-12-08"
+        ]
+      ],
+      "source_hash": "d02d56f9daef693df7db7735c65ce90c4e18d882963c6cb2c1f3b3ce71e17f8c",
+      "modified_at": "20261129T142325Z",
+      "status": "CONFIRMED",
+      "location": "Lucca (LU), Toscana, Italia",
       "note": ""
     },
     {
@@ -6471,6 +6519,22 @@
       "modified_at": "20261123T161000Z",
       "status": "CONFIRMED",
       "location": "Fucecchio (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Mercatini di Natale a Poggio Murella",
+      "url": "https://www.sagretoscane.com/feste/gr/manciano/mercatini-di-natale-a-poggio-murella.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-06",
+          "2026-12-06"
+        ]
+      ],
+      "source_hash": "ba431a3c373a6f6706041fbfdfb9bce5551bc47045fa457ebba104e4c66aad9e",
+      "modified_at": "20261129T142325Z",
+      "status": "CONFIRMED",
+      "location": "Manciano (GR), Toscana, Italia",
       "note": ""
     },
     {
@@ -6635,6 +6699,22 @@
       "modified_at": "20261008T120630Z",
       "status": "CONFIRMED",
       "location": "Barga (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Fest’Unta e letterine a Babbo Natale",
+      "url": "https://www.sagretoscane.com/sagre/gr/orbetello/fest-unta-e-letterine-a-babbo-natale-fonteblanda.html",
+      "category": "Sagre gastronomiche",
+      "periods": [
+        [
+          "2026-12-07",
+          "2026-12-08"
+        ]
+      ],
+      "source_hash": "2816a6cce60f95071b56885fd0260bf92dacf6ebc1734fc398a99be420e37759",
+      "modified_at": "20261129T142325Z",
+      "status": "CONFIRMED",
+      "location": "Orbetello (GR), Toscana, Italia",
       "note": ""
     },
     {
@@ -6994,5 +7074,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261128T141956Z"
+  "updated_at": "20261129T142325Z"
 }
