@@ -1,6 +1,6 @@
 # Elenco degli appuntamenti
 
-Ultima modifica dati: 2026-11-29. 407 manifestazioni, 515 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
+Ultima modifica dati: 2026-11-30. 415 manifestazioni, 524 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
 
 | Evento | Dal | Al | Luogo | Stato |
 |---|---|---|---|---|
@@ -242,7 +242,6 @@ Ultima modifica dati: 2026-11-29. 407 manifestazioni, 515 appuntamenti/periodi. 
 | [Benvenuto Fico Secco](https://www.sagretoscane.com/sagre/po/carmignano/benvenuto-fico-secco-carmignano.html) | 18/10/2026 | 18/10/2026 | Carmignano (PO), Toscana, Italia |  |
 | [Castagnata a Cecina](https://www.sagretoscane.com/sagre/pt/larciano/castagnata-a-cecina.html) | 18/10/2026 | 18/10/2026 | Larciano (PT), Toscana, Italia |  |
 | [Festa della Castagna](https://www.sagretoscane.com/sagre/pt/monsummano/festa-della-castagna-monsummano-terme.html) | 18/10/2026 | 18/10/2026 | Monsummano Terme (PT), Toscana, Italia |  |
-| [Fiera del Disco, Fumetto e Collezionismo](https://www.sagretoscane.com/fiere-mercati/pt/pistoia/fiera-del-disco-e-del-fumetto-pistoia.html) | 23/10/2026 | 25/10/2026 | Pistoia (PT), Toscana, Italia |  |
 | [Puro Cioccolato Festival](https://www.sagretoscane.com/fiere-mercati/pt/pistoia/puro-cioccolato-festival-pistoia.html) | 23/10/2026 | 25/10/2026 | Pistoia (PT), Toscana, Italia |  |
 | [La festa della castagna 2.0](https://www.sagretoscane.com/sagre/gr/roccastrada/festa-della-castagna.html) | 23/10/2026 | 25/10/2026 | Roccastrada (GR), Toscana, Italia |  |
 | [Sagra del Tartufo Bianco delle Colline Sanminiatesi](https://www.sagretoscane.com/sagre/pi/san-miniato/sagra-del-tartufo-bianco.html) | 23/10/2026 | 25/10/2026 | San Miniato (PI), Toscana, Italia |  |
@@ -311,11 +310,9 @@ Ultima modifica dati: 2026-11-29. 407 manifestazioni, 515 appuntamenti/periodi. 
 | [Festa della Castagna](https://www.sagretoscane.com/feste/pt/pistoia/festa-della-castagna-montuliveto.html) | 08/11/2026 | 08/11/2026 | Pistoia (PT), Toscana, Italia |  |
 | [Festa della Castagna](https://www.sagretoscane.com/feste/pt/pistoia/festa-della-castagna-montuliveto.html) | 15/11/2026 | 15/11/2026 | Pistoia (PT), Toscana, Italia |  |
 | [Fiera di Ognissanti al Parco delle Cascine](https://www.sagretoscane.com/fiere-mercati/fi/firenze/fiera-di-ognissanti-al-parco-delle-cascine.html) | 01/11/2026 | 01/11/2026 | Viale Lincoln e Piazzale Kennedy, Parco delle Cascine, Firenze (FI), Toscana, Italia |  |
-| [Aprilante](https://www.sagretoscane.com/fiere-mercati/fi/greve/aprilante-panzano-in-chianti.html) | 01/11/2026 | 01/11/2026 | Panzano in Chianti, Greve in Chianti (FI), Toscana, Italia |  |
 | [Mostra del Bestiame](https://www.sagretoscane.com/fiere-mercati/fi/lastra-a-signa/mostra-del-bestiame-e-della-filiera-corta.html) | 01/11/2026 | 01/11/2026 | Lastra a Signa (FI), Toscana, Italia |  |
 | [Fiera di Ognissanti](https://www.sagretoscane.com/fiere-mercati/lu/camaiore/fiera-di-ognissanti.html) | 01/11/2026 | 02/11/2026 | Camaiore (LU), Toscana, Italia |  |
 | [Festival del Riuso a Viareggio](https://www.sagretoscane.com/fiere-mercati/lu/viareggio/festival-del-riuso-viareggio.html) | 01/11/2026 | 01/11/2026 | Piazza Papa Paolo VI, Viareggio (LU), Toscana, Italia |  |
-| [Mercato della Terra di Lunigiana](https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/mercati-della-terra-lunigiana-pontremoli.html) | 01/11/2026 | 01/11/2026 | Pontremoli (MS), Toscana, Italia |  |
 | [Curiosando e Riciclando](https://www.sagretoscane.com/fiere-mercati/pt/buggiano/curiosando-e-riciclando.html) | 01/11/2026 | 01/11/2026 | Buggiano (PT), Toscana, Italia |  |
 | [Mercatino di Porsenna](https://www.sagretoscane.com/fiere-mercati/si/chiusi/mercatino-di-porsenna-chiusi.html) | 01/11/2026 | 01/11/2026 | Piazza Duomo e Via Porsenna, Chiusi (SI), Toscana, Italia |  |
 | [Sagra della Polenta](https://www.sagretoscane.com/sagre/ar/montemignaio/festa-della-polenta.html) | 01/11/2026 | 01/11/2026 | Montemignaio (AR), Toscana, Italia |  |
@@ -391,12 +388,9 @@ Ultima modifica dati: 2026-11-29. 407 manifestazioni, 515 appuntamenti/periodi. 
 | [Mostra Mercato Nazionale del Tartufo Bianco](https://www.sagretoscane.com/sagre/pi/san-miniato/mostra-mercato-nazionale-del-tartufo-bianco.html) | 21/11/2026 | 22/11/2026 | San Miniato (PI), Toscana, Italia |  |
 | [Mostra Mercato Nazionale del Tartufo Bianco](https://www.sagretoscane.com/sagre/pi/san-miniato/mostra-mercato-nazionale-del-tartufo-bianco.html) | 28/11/2026 | 29/11/2026 | San Miniato (PI), Toscana, Italia |  |
 | [Tradizionale Fiera di Novembre](https://www.sagretoscane.com/fiere-mercati/fi/barberino-di-mugello/tradizionale-fiera-di-novembre-galliano.html) | 15/11/2026 | 15/11/2026 | Barberino di Mugello (FI), Toscana, Italia |  |
-| [Galluzzo in fiera](https://www.sagretoscane.com/fiere-mercati/fi/firenze/galluzzo-in-fiera.html) | 15/11/2026 | 15/11/2026 | Piazza Niccolò Acciaioli, Galluzzo, Firenze (FI), Toscana, Italia |  |
 | [San Martino Village](https://www.sagretoscane.com/fiere-mercati/li/campo-nell-elba/san-martino-village-campo-nell-elba.html) | 15/11/2026 | 15/11/2026 | Campo nell'Elba (LI), Toscana, Italia |  |
-| [Castiglioncello in Fiera](https://www.sagretoscane.com/fiere-mercati/li/rosignano-marittimo/castiglioncello-in-fiera.html) | 15/11/2026 | 15/11/2026 | Rosignano Marittimo (LI), Toscana, Italia |  |
 | [Tradizionale Fiera di Santa Cecilia](https://www.sagretoscane.com/fiere-mercati/lu/borgo-a-mozzano/tradizionale-fiera-di-santa-cecilia.html) | 15/11/2026 | 15/11/2026 | Borgo a Mozzano (LU), Toscana, Italia |  |
 | [Mercatino del riuso a Pisa](https://www.sagretoscane.com/fiere-mercati/pi/pisa/fiera-del-riuso-pisa.html) | 15/11/2026 | 15/11/2026 | Pisa (PI), Toscana, Italia |  |
-| [Lugnano in soffitta](https://www.sagretoscane.com/fiere-mercati/pi/vicopisano/lugnano-in-soffitta.html) | 15/11/2026 | 15/11/2026 | Vicopisano (PI), Toscana, Italia |  |
 | [Fiera VINTAGEmania](https://www.sagretoscane.com/fiere-mercati/pt/pescia/fiera-vintage-mania.html) | 15/11/2026 | 15/11/2026 | Pescia (PT), Toscana, Italia |  |
 | [Autunno in Chianti](https://www.sagretoscane.com/fiere-mercati/si/castellina-in-chianti/autunno-in-chianti-castellina-in-chianti.html) | 15/11/2026 | 15/11/2026 | Castellina in Chianti (SI), Toscana, Italia |  |
 | [Varchi d'Olio](https://www.sagretoscane.com/rassegne/ar/montevarchi/varchi-d-olio.html) | 15/11/2026 | 15/11/2026 | Montevarchi (AR), Toscana, Italia |  |
@@ -411,7 +405,6 @@ Ultima modifica dati: 2026-11-29. 407 manifestazioni, 515 appuntamenti/periodi. 
 | [Il Sabato nel Villaggio](https://www.sagretoscane.com/fiere-mercati/si/castellina-in-chianti/il-sabato-nel-villaggio-castellina-in-chianti.html) | 21/11/2026 | 21/11/2026 | Castellina in Chianti (SI), Toscana, Italia |  |
 | [Mostra Mercato del Tartufo Bianco e Nero del Mugello](https://www.sagretoscane.com/rassegne/fi/borgo-san-lorenzo/mostra-mercato-del-tartufo-bianco-e-nero-del-mugello.html) | 21/11/2026 | 22/11/2026 | Borgo San Lorenzo (FI), Toscana, Italia |  |
 | [Mont'Olio](https://www.sagretoscane.com/rassegne/pt/monsummano/mont-olio-montevettolini.html) | 21/11/2026 | 22/11/2026 | Monsummano Terme (PT), Toscana, Italia |  |
-| [Mostra Scambio di cose vecchie e usate](https://www.sagretoscane.com/fiere-mercati/ar/castiglion-fiorentino/mostra-scambio-di-cose-vecchie-e-usate.html) | 22/11/2026 | 22/11/2026 | Castiglion Fiorentino (AR), Toscana, Italia |  |
 | [Collezionare in Dalmazia](https://www.sagretoscane.com/fiere-mercati/fi/firenze/collezionare-in-dalmazia.html) | 22/11/2026 | 22/11/2026 | Piazza Dalmazia, Firenze (FI), Toscana, Italia |  |
 | [Santo Spirito in Fiera](https://www.sagretoscane.com/fiere-mercati/fi/firenze/santo-spirito-in-fiera.html) | 22/11/2026 | 22/11/2026 | Piazza Santo Spirito, Firenze (FI), Toscana, Italia |  |
 | [Mercatino usato, vintage & ficattola](https://www.sagretoscane.com/fiere-mercati/fi/montespertoli/mercatino-usato-vintage-ficattola-anselmo.html) | 22/11/2026 | 22/11/2026 | Montespertoli (FI), Toscana, Italia |  |
@@ -421,6 +414,8 @@ Ultima modifica dati: 2026-11-29. 407 manifestazioni, 515 appuntamenti/periodi. 
 | [Valdambra Terra di Eccellenze](https://www.sagretoscane.com/rassegne/ar/bucine/valdambra-terra-di-eccellenze-bucine.html) | 22/11/2026 | 22/11/2026 | Bucine (AR), Toscana, Italia |  |
 | [Chianti & Stianti](https://www.sagretoscane.com/rassegne/si/castelnuovo-berardenga/chianti-stianti-castelnuovo-berardenga.html) | 22/11/2026 | 22/11/2026 | Castelnuovo Berardenga (SI), Toscana, Italia |  |
 | [Il Desco](https://www.sagretoscane.com/rassegne/lu/lucca/il-desco.html) | 27/11/2026 | 29/11/2026 | Lucca (LU), Toscana, Italia |  |
+| [Mercatino di Natale](https://www.sagretoscane.com/feste/fi/sesto-fiorentino/mercatino-di-natale-sesto-fiorentino.html) | 28/11/2026 | 29/11/2026 | Sesto Fiorentino (FI), Toscana, Italia |  |
+| [Mercatino di Natale](https://www.sagretoscane.com/feste/fi/sesto-fiorentino/mercatino-di-natale-sesto-fiorentino.html) | 19/12/2026 | 20/12/2026 | Sesto Fiorentino (FI), Toscana, Italia |  |
 | [Mercatini di Natale](https://www.sagretoscane.com/feste/lu/fosciandora/aspettando-il-natale-fosciadora.html) | 28/11/2026 | 29/11/2026 | Fosciandora (LU), Toscana, Italia |  |
 | [Preludio al Natale](https://www.sagretoscane.com/feste/lu/lucca/preludio-al-natale-lucca.html) | 28/11/2026 | 29/11/2026 | Lucca (LU), Toscana, Italia |  |
 | [Mercatini di Natale](https://www.sagretoscane.com/feste/ms/fosdinovo/mercatini-di-natale-fosdinovo.html) | 28/11/2026 | 29/11/2026 | Fosdinovo (MS), Toscana, Italia |  |
@@ -464,11 +459,15 @@ Ultima modifica dati: 2026-11-29. 407 manifestazioni, 515 appuntamenti/periodi. 
 | [Sagra della Bruscagna](https://www.sagretoscane.com/sagre/gr/capalbio/sagra-della-bruscagna.html) | 04/12/2026 | 08/12/2026 | Capalbio (GR), Toscana, Italia |  |
 | [Il Fuoco di San Nicolò](https://www.sagretoscane.com/feste/ms/villafranca-in-lunigiana/il-fuoco-di-san-nicolo.html) | 05/12/2026 | 05/12/2026 | Villafranca in Lunigiana (MS), Toscana, Italia |  |
 | [L'Incanto del Natale](https://www.sagretoscane.com/feste/si/sinalunga/l-incanto-del-natale-sinalunga.html) | 05/12/2026 | 06/12/2026 | Sinalunga (SI), Toscana, Italia |  |
+| [Fiera Antiquaria](https://www.sagretoscane.com/fiere-mercati/ar/arezzo/fiera-antiquaria.html) | 05/12/2026 | 06/12/2026 | Arezzo (AR), Toscana, Italia |  |
+| [Ars Manualis Firenze](https://www.sagretoscane.com/fiere-mercati/fi/firenze/ars-manualis-firenze.html) | 05/12/2026 | 08/12/2026 | Firenze (FI), Toscana, Italia |  |
 | [Mercatini di Natale](https://www.sagretoscane.com/fiere-mercati/fi/reggello/mercatini-di-natale-saltino-vallombrosa.html) | 05/12/2026 | 06/12/2026 | Reggello (FI), Toscana, Italia |  |
 | [Atmosfere d’Inverno in Palazzo](https://www.sagretoscane.com/fiere-mercati/fi/scarperia-e-san-piero/atmosfere-d-inverno-in-palazzo.html) | 05/12/2026 | 06/12/2026 | Scarperia e San Piero (FI), Toscana, Italia |  |
 | [Mercatini di Natale a Sovana](https://www.sagretoscane.com/fiere-mercati/gr/sorano/mercatini-di-natale-a-sovana.html) | 05/12/2026 | 08/12/2026 | Sorano (GR), Toscana, Italia |  |
 | [Mercatini dell’usato e baratto](https://www.sagretoscane.com/fiere-mercati/lu/lucca/mercatini-dell-usato-e-baratto.html) | 05/12/2026 | 06/12/2026 | Piazzale Don Baroni, Lucca (LU), Toscana, Italia |  |
+| [Pontederantiqua](https://www.sagretoscane.com/fiere-mercati/pi/pontedera/pontederantiqua.html) | 05/12/2026 | 05/12/2026 | Pontedera (PI), Toscana, Italia |  |
 | [Mercatini di Natale a Poggiole](https://www.sagretoscane.com/fiere-mercati/po/vernio/mercatini-di-natale-a-poggiole.html) | 05/12/2026 | 06/12/2026 | Vernio (PO), Toscana, Italia |  |
+| [Fiera del Disco, Fumetto e Carte da collezione](https://www.sagretoscane.com/fiere-mercati/pt/pistoia/fiera-del-disco-e-del-fumetto-pistoia.html) | 05/12/2026 | 08/12/2026 | Pistoia (PT), Toscana, Italia |  |
 | [Mercatino della Solidarietà](https://www.sagretoscane.com/fiere-mercati/pt/pistoia/mercatino-della-solidarieta.html) | 05/12/2026 | 08/12/2026 | Pistoia (PT), Toscana, Italia |  |
 | [Le Luci del Fuoco ad Abbadia San Salvatore](https://www.sagretoscane.com/fiere-mercati/si/abbadia-san-salvatore/le-luci-del-fuoco-abbadia-san-salvatore.html) | 05/12/2026 | 27/12/2026 | Abbadia San Salvatore (SI), Toscana, Italia |  |
 | [Mercatini nell'arte](https://www.sagretoscane.com/fiere-mercati/si/pienza/mercatini-nell-arte.html) | 05/12/2026 | 08/12/2026 | Pienza (SI), Toscana, Italia |  |
@@ -489,15 +488,20 @@ Ultima modifica dati: 2026-11-29. 407 manifestazioni, 515 appuntamenti/periodi. 
 | [Natale a Massarosa](https://www.sagretoscane.com/feste/lu/massarosa/natale-a-massarosa.html) | 06/12/2026 | 26/12/2026 | Massarosa (LU), Toscana, Italia |  |
 | [Il CampaNatal](https://www.sagretoscane.com/feste/pi/capannoli/il-campanatal.html) | 06/12/2026 | 06/12/2026 | Capannoli (PI), Toscana, Italia |  |
 | [L’Angolo del Tempo](https://www.sagretoscane.com/fiere-mercati/fi/castelfiorentino/l-angolo-del-tempo-castelfiorentino.html) | 06/12/2026 | 06/12/2026 | Piazza Gramsci, Castelfiorentino (FI), Toscana, Italia |  |
+| [Galluzzo in fiera](https://www.sagretoscane.com/fiere-mercati/fi/firenze/galluzzo-in-fiera.html) | 06/12/2026 | 06/12/2026 | Piazza Niccolò Acciaioli, Galluzzo, Firenze (FI), Toscana, Italia |  |
+| [Aprilante](https://www.sagretoscane.com/fiere-mercati/fi/greve/aprilante-panzano-in-chianti.html) | 06/12/2026 | 06/12/2026 | Panzano in Chianti, Greve in Chianti (FI), Toscana, Italia |  |
 | [Marrone d'inverno](https://www.sagretoscane.com/fiere-mercati/fi/marradi/natale-a-marradi.html) | 06/12/2026 | 06/12/2026 | Marradi (FI), Toscana, Italia |  |
 | [Collezionisti in Piazza](https://www.sagretoscane.com/fiere-mercati/fi/scarperia-e-san-piero/collezionisti-in-piazza.html) | 06/12/2026 | 06/12/2026 | Centro storico di Scarperia, Scarperia e San Piero (FI), Toscana, Italia |  |
 | [Mercatini di Natale](https://www.sagretoscane.com/fiere-mercati/gr/gavorrano/mercatini-di-natale-caldana.html) | 06/12/2026 | 08/12/2026 | Gavorrano (GR), Toscana, Italia |  |
+| [Mercato della Terra di Lunigiana](https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/mercati-della-terra-lunigiana-pontremoli.html) | 06/12/2026 | 06/12/2026 | Pontremoli (MS), Toscana, Italia |  |
+| [Mercatini della Berardenga](https://www.sagretoscane.com/fiere-mercati/si/castelnuovo-berardenga/mercatini-della-berardenga.html) | 06/12/2026 | 06/12/2026 | Castelnuovo Berardenga (SI), Toscana, Italia |  |
 | [Mercatino di Natale](https://www.sagretoscane.com/fiere-mercati/si/san-casciano-dei-bagni/mercatino-di-natale-san-casciano-dei-bagni.html) | 06/12/2026 | 06/12/2026 | San Casciano dei Bagni (SI), Toscana, Italia |  |
 | [Festa dell'Olio Nuovo](https://www.sagretoscane.com/rassegne/ar/cortona/festa-dell-olio-nuovo-terontola.html) | 06/12/2026 | 06/12/2026 | Cortona (AR), Toscana, Italia |  |
 | [Natale a Fiesole](https://www.sagretoscane.com/feste/fi/fiesole/natale-a-fiesole.html) | 07/12/2026 | 08/12/2026 | Fiesole (FI), Toscana, Italia |  |
 | [Barga in Cioccolato](https://www.sagretoscane.com/rassegne/lu/barga/barga-in-cioccolato.html) | 07/12/2026 | 08/12/2026 | Barga (LU), Toscana, Italia |  |
 | [Fest’Unta e letterine a Babbo Natale](https://www.sagretoscane.com/sagre/gr/orbetello/fest-unta-e-letterine-a-babbo-natale-fonteblanda.html) | 07/12/2026 | 08/12/2026 | Orbetello (GR), Toscana, Italia |  |
 | [Villaggio di Natale di Campocatino](https://www.sagretoscane.com/feste/lu/vagli-sotto/villaggio-di-natale-di-campocatino.html) | 08/12/2026 | 08/12/2026 | Vagli Sotto (LU), Toscana, Italia |  |
+| [Mostra Scambio di cose vecchie e usate](https://www.sagretoscane.com/fiere-mercati/ar/castiglion-fiorentino/mostra-scambio-di-cose-vecchie-e-usate.html) | 08/12/2026 | 08/12/2026 | Castiglion Fiorentino (AR), Toscana, Italia |  |
 | [Fierucola dell'Immacolata](https://www.sagretoscane.com/fiere-mercati/fi/firenze/fierucola-di-santissima-annunziata.html) | 08/12/2026 | 08/12/2026 | Firenze (FI), Toscana, Italia |  |
 | [I Mercatini di Natale al Circolino](https://www.sagretoscane.com/fiere-mercati/fi/signa/i-mercatini-di-natale-al-circolino.html) | 08/12/2026 | 08/12/2026 | Signa (FI), Toscana, Italia |  |
 | [Mercatino di Natale](https://www.sagretoscane.com/fiere-mercati/pi/casale-marittimo/mercatini-di-natale-casale-marittimo.html) | 08/12/2026 | 08/12/2026 | Casale Marittimo (PI), Toscana, Italia |  |
@@ -508,14 +512,19 @@ Ultima modifica dati: 2026-11-29. 407 manifestazioni, 515 appuntamenti/periodi. 
 | [Magia di Natale a San Casciano Val di Pesa](https://www.sagretoscane.com/fiere-mercati/fi/san-casciano-in-val-di-pesa/magia-di-natale-san-casciano-val-di-pesa.html) | 12/12/2026 | 13/12/2026 | San Casciano in Val di Pesa (FI), Toscana, Italia |  |
 | [Mercatini di Natale](https://www.sagretoscane.com/fiere-mercati/lu/castiglione-di-garfagnana/mercatini-di-natale-castiglione-di-garfagnana.html) | 12/12/2026 | 12/12/2026 | Castiglione di Garfagnana (LU), Toscana, Italia |  |
 | [Fashion in Flair – Regalo di Natale](https://www.sagretoscane.com/fiere-mercati/pi/pisa/fashion-in-flair-pisa.html) | 12/12/2026 | 13/12/2026 | Pisa (PI), Toscana, Italia |  |
+| [Mercatini di Natale alla Certosa di Pontignano](https://www.sagretoscane.com/fiere-mercati/si/castelnuovo-berardenga/mercatini-di-natale-certosa-di-pontignano.html) | 12/12/2026 | 13/12/2026 | Castelnuovo Berardenga (SI), Toscana, Italia |  |
+| [Elfi'n Borg](https://www.sagretoscane.com/feste/fi/palazzuolo-sul-senio/elfi-n-borgo.html) | 13/12/2026 | 13/12/2026 | Palazzuolo sul Senio (FI), Toscana, Italia |  |
 | [Regnano il Paese dei 300 Presepi](https://www.sagretoscane.com/feste/ms/casola-in-lunigiana/regnano-il-paese-dei-300-presepi.html) | 13/12/2026 | 13/12/2026 | Casola in Lunigiana (MS), Toscana, Italia |  |
 | [Festa di Natale a Montopoli](https://www.sagretoscane.com/feste/pi/montopoli-in-val-darno/festa-di-natale-a-montopoli.html) | 13/12/2026 | 13/12/2026 | Montopoli in Val dʼArno (PI), Toscana, Italia |  |
 | [Presepe Vivente](https://www.sagretoscane.com/feste/pi/santa-maria-a-monte/presepe-vivente-santa-maria-a-monte.html) | 13/12/2026 | 13/12/2026 | Santa Maria a Monte (PI), Toscana, Italia |  |
 | [Mercatino di Natale](https://www.sagretoscane.com/fiere-mercati/lu/barga/mercatino-di-natale-mologno.html) | 13/12/2026 | 13/12/2026 | Barga (LU), Toscana, Italia |  |
+| [Mercatino del Collezionismo](https://www.sagretoscane.com/fiere-mercati/pi/vicopisano/mercatino-del-collezionismo-vicopisano.html) | 13/12/2026 | 13/12/2026 | Vicopisano (PI), Toscana, Italia |  |
 | [Natale alle Finestre](https://www.sagretoscane.com/feste/si/sinalunga/natale-alle-finestre.html) | 19/12/2026 | 19/12/2026 | Sinalunga (SI), Toscana, Italia |  |
 | [Florence Cards Show](https://www.sagretoscane.com/fiere-mercati/fi/firenze/florence-cards-show.html) | 19/12/2026 | 20/12/2026 | Firenze (FI), Toscana, Italia |  |
 | [L'Angolo del Collezionista a Grosseto](https://www.sagretoscane.com/fiere-mercati/gr/grosseto/l-angolo-del-collezionista-grosseto.html) | 19/12/2026 | 19/12/2026 | Grosseto (GR), Toscana, Italia |  |
 | [Antica fiera del Ceppo](https://www.sagretoscane.com/fiere-mercati/ar/lucignano/fiera-del-ceppo.html) | 20/12/2026 | 20/12/2026 | Lucignano (AR), Toscana, Italia |  |
+| [Castiglioncello in Fiera](https://www.sagretoscane.com/fiere-mercati/li/rosignano-marittimo/castiglioncello-in-fiera.html) | 20/12/2026 | 20/12/2026 | Rosignano Marittimo (LI), Toscana, Italia |  |
+| [Lugnano in soffitta](https://www.sagretoscane.com/fiere-mercati/pi/vicopisano/lugnano-in-soffitta.html) | 20/12/2026 | 20/12/2026 | Vicopisano (PI), Toscana, Italia |  |
 | [L'Angolo del Collezionista a Siena](https://www.sagretoscane.com/fiere-mercati/si/siena/l-angolo-del-collezionista-siena.html) | 20/12/2026 | 20/12/2026 | Piazza del Mercato, Siena (SI), Toscana, Italia |  |
 | [Presepe Vivente Recitato](https://www.sagretoscane.com/feste/si/sinalunga/presepe-vivente-recitato.html) | 26/12/2026 | 27/12/2026 | Sinalunga (SI), Toscana, Italia |  |
 | [La Befana parte da Regnano](https://www.sagretoscane.com/feste/ms/casola-in-lunigiana/la-befana-parte-da-regnano.html) | 03/01/2027 | 03/01/2027 | Casola in Lunigiana (MS), Toscana, Italia |  |

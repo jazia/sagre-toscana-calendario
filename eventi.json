@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-11-29",
+  "extracted_at": "2026-11-30",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -48,11 +48,7 @@
     },
     {
       "page": 12,
-      "count": 10
-    },
-    {
-      "page": 13,
-      "count": 10
+      "count": 7
     }
   ],
   "events": [
@@ -2928,22 +2924,6 @@
       "note": ""
     },
     {
-      "name": "Fiera del Disco, Fumetto e Collezionismo",
-      "url": "https://www.sagretoscane.com/fiere-mercati/pt/pistoia/fiera-del-disco-e-del-fumetto-pistoia.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-10-23",
-          "2026-10-25"
-        ]
-      ],
-      "source_hash": "463f4004b1a172ac011cfe3485f032c75ea3b0a8c1ea5769ffb94844ab257b2d",
-      "modified_at": "20261023T101225Z",
-      "status": "CONFIRMED",
-      "location": "Pistoia (PT), Toscana, Italia",
-      "note": ""
-    },
-    {
       "name": "Puro Cioccolato Festival",
       "url": "https://www.sagretoscane.com/fiere-mercati/pt/pistoia/puro-cioccolato-festival-pistoia.html",
       "category": "Fiere e Mercati",
@@ -3926,24 +3906,6 @@
       "source_hash": "5fe86e272af8cfa6e48a4a08b813d23766919cbf378673d668de2e26a145cdcd"
     },
     {
-      "id": 26,
-      "name": "Aprilante",
-      "location": "Panzano in Chianti, Greve in Chianti (FI), Toscana, Italia",
-      "category": "Fiere e Mercati",
-      "url": "https://www.sagretoscane.com/fiere-mercati/fi/greve/aprilante-panzano-in-chianti.html",
-      "source_page": 3,
-      "periods": [
-        [
-          "2026-11-01",
-          "2026-11-01"
-        ]
-      ],
-      "note": "",
-      "source_hash": "d6d09ec00b4d5430ce586ef70241d4392f072496bd9edb45b9c449cd1d413905",
-      "modified_at": "20261030T112757Z",
-      "status": "CONFIRMED"
-    },
-    {
       "name": "Mostra del Bestiame",
       "url": "https://www.sagretoscane.com/fiere-mercati/fi/lastra-a-signa/mostra-del-bestiame-e-della-filiera-corta.html",
       "category": "Fiere e Mercati",
@@ -3992,22 +3954,6 @@
       "source_hash": "177c72749ccfe9f4a208d338da70f31ef4b3ffc63ff05e036e70616d7aa1127f",
       "modified_at": "20261030T112757Z",
       "status": "CONFIRMED"
-    },
-    {
-      "name": "Mercato della Terra di Lunigiana",
-      "url": "https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/mercati-della-terra-lunigiana-pontremoli.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-11-01",
-          "2026-11-01"
-        ]
-      ],
-      "source_hash": "1854c921645956f1e104b5c88479016b846e42a246d546ec89f527d21b0da417",
-      "modified_at": "20261101T115417Z",
-      "status": "CONFIRMED",
-      "location": "Pontremoli (MS), Toscana, Italia",
-      "note": ""
     },
     {
       "name": "Curiosando e Riciclando",
@@ -5106,24 +5052,6 @@
       "note": ""
     },
     {
-      "id": 86,
-      "name": "Galluzzo in fiera",
-      "location": "Piazza Niccolò Acciaioli, Galluzzo, Firenze (FI), Toscana, Italia",
-      "category": "Fiere e Mercati",
-      "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/galluzzo-in-fiera.html",
-      "source_page": 9,
-      "periods": [
-        [
-          "2026-11-15",
-          "2026-11-15"
-        ]
-      ],
-      "note": "",
-      "source_hash": "4368467cd5f0c967dac787c3ff464ee47eb757be9a270bb799657a5bb7393fda",
-      "modified_at": "20261030T112757Z",
-      "status": "CONFIRMED"
-    },
-    {
       "name": "San Martino Village",
       "url": "https://www.sagretoscane.com/fiere-mercati/li/campo-nell-elba/san-martino-village-campo-nell-elba.html",
       "category": "Fiere e Mercati",
@@ -5137,22 +5065,6 @@
       "modified_at": "20261109T140148Z",
       "status": "CONFIRMED",
       "location": "Campo nell'Elba (LI), Toscana, Italia",
-      "note": ""
-    },
-    {
-      "name": "Castiglioncello in Fiera",
-      "url": "https://www.sagretoscane.com/fiere-mercati/li/rosignano-marittimo/castiglioncello-in-fiera.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-11-15",
-          "2026-11-15"
-        ]
-      ],
-      "source_hash": "9e58b230f33e34fb80619fbf636fa126add067abceab557c54b2dec80389edce",
-      "modified_at": "20261107T114826Z",
-      "status": "CONFIRMED",
-      "location": "Rosignano Marittimo (LI), Toscana, Italia",
       "note": ""
     },
     {
@@ -5185,22 +5097,6 @@
       "modified_at": "20261110T133552Z",
       "status": "CONFIRMED",
       "location": "Pisa (PI), Toscana, Italia",
-      "note": ""
-    },
-    {
-      "name": "Lugnano in soffitta",
-      "url": "https://www.sagretoscane.com/fiere-mercati/pi/vicopisano/lugnano-in-soffitta.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-11-15",
-          "2026-11-15"
-        ]
-      ],
-      "source_hash": "c214c2d141051b2ad48db8bf82e9e087f4f2fd1cf0d498cbf4d227a0a54c5496",
-      "modified_at": "20261109T140148Z",
-      "status": "CONFIRMED",
-      "location": "Vicopisano (PI), Toscana, Italia",
       "note": ""
     },
     {
@@ -5428,22 +5324,6 @@
       "note": ""
     },
     {
-      "name": "Mostra Scambio di cose vecchie e usate",
-      "url": "https://www.sagretoscane.com/fiere-mercati/ar/castiglion-fiorentino/mostra-scambio-di-cose-vecchie-e-usate.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-11-22",
-          "2026-11-22"
-        ]
-      ],
-      "source_hash": "22d0d00053957099126d7e145484f59c4a4fc65b95dd28f31f6ef4d1dac3dafb",
-      "modified_at": "20261117T143900Z",
-      "status": "CONFIRMED",
-      "location": "Castiglion Fiorentino (AR), Toscana, Italia",
-      "note": ""
-    },
-    {
       "id": 25,
       "name": "Collezionare in Dalmazia",
       "location": "Piazza Dalmazia, Firenze (FI), Toscana, Italia",
@@ -5589,6 +5469,26 @@
       "modified_at": "20261126T152720Z",
       "status": "CONFIRMED",
       "location": "Lucca (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Mercatino di Natale",
+      "url": "https://www.sagretoscane.com/feste/fi/sesto-fiorentino/mercatino-di-natale-sesto-fiorentino.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-11-28",
+          "2026-11-29"
+        ],
+        [
+          "2026-12-19",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "82bd1fd7aa674ae0ef2611712e4e3e442967b62ca5a1fcd0030db1fb97a731fb",
+      "modified_at": "20261130T170643Z",
+      "status": "CONFIRMED",
+      "location": "Sesto Fiorentino (FI), Toscana, Italia",
       "note": ""
     },
     {
@@ -6220,6 +6120,38 @@
       "note": ""
     },
     {
+      "name": "Fiera Antiquaria",
+      "url": "https://www.sagretoscane.com/fiere-mercati/ar/arezzo/fiera-antiquaria.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-05",
+          "2026-12-06"
+        ]
+      ],
+      "source_hash": "67de1caefdfc276e89408d30fac189882fd36b8865155ba0b29c4efcbeb276a6",
+      "modified_at": "20261130T170643Z",
+      "status": "CONFIRMED",
+      "location": "Arezzo (AR), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Ars Manualis Firenze",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/ars-manualis-firenze.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-05",
+          "2026-12-08"
+        ]
+      ],
+      "source_hash": "0f4c862d13afb6d1f60e6efd1d3d0a8722c76b5c317026fb9c41d0bcaa685e77",
+      "modified_at": "20261130T170643Z",
+      "status": "CONFIRMED",
+      "location": "Firenze (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Mercatini di Natale",
       "url": "https://www.sagretoscane.com/fiere-mercati/fi/reggello/mercatini-di-natale-saltino-vallombrosa.html",
       "category": "Fiere e Mercati",
@@ -6286,6 +6218,22 @@
       "status": "CONFIRMED"
     },
     {
+      "name": "Pontederantiqua",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pi/pontedera/pontederantiqua.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-05",
+          "2026-12-05"
+        ]
+      ],
+      "source_hash": "f2af1ed4476e33395f948da8166b6325ac27981839c6fdf4cc2cc58ef58401b8",
+      "modified_at": "20261130T170643Z",
+      "status": "CONFIRMED",
+      "location": "Pontedera (PI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Mercatini di Natale a Poggiole",
       "url": "https://www.sagretoscane.com/fiere-mercati/po/vernio/mercatini-di-natale-a-poggiole.html",
       "category": "Fiere e Mercati",
@@ -6299,6 +6247,22 @@
       "modified_at": "20261117T143900Z",
       "status": "CONFIRMED",
       "location": "Vernio (PO), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Fiera del Disco, Fumetto e Carte da collezione",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pt/pistoia/fiera-del-disco-e-del-fumetto-pistoia.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-05",
+          "2026-12-08"
+        ]
+      ],
+      "source_hash": "3170c28e374a339f374e7f2fa6928045028e9ef20965cd3bba56ef2703029ed0",
+      "modified_at": "20261130T170643Z",
+      "status": "CONFIRMED",
+      "location": "Pistoia (PT), Toscana, Italia",
       "note": ""
     },
     {
@@ -6588,6 +6552,42 @@
       "status": "CONFIRMED"
     },
     {
+      "id": 86,
+      "name": "Galluzzo in fiera",
+      "location": "Piazza Niccolò Acciaioli, Galluzzo, Firenze (FI), Toscana, Italia",
+      "category": "Fiere e Mercati",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/galluzzo-in-fiera.html",
+      "source_page": 9,
+      "periods": [
+        [
+          "2026-12-06",
+          "2026-12-06"
+        ]
+      ],
+      "note": "",
+      "source_hash": "bfe745f804425baf7f5fa968174ae6749dc38b8e9571068b69f86257ba1f27ee",
+      "modified_at": "20261130T170643Z",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": 26,
+      "name": "Aprilante",
+      "location": "Panzano in Chianti, Greve in Chianti (FI), Toscana, Italia",
+      "category": "Fiere e Mercati",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/greve/aprilante-panzano-in-chianti.html",
+      "source_page": 3,
+      "periods": [
+        [
+          "2026-12-06",
+          "2026-12-06"
+        ]
+      ],
+      "note": "",
+      "source_hash": "3184dfe216a1fedad828addde27de3406917c40c8ef62db383eab52343e4dbed",
+      "modified_at": "20261130T170643Z",
+      "status": "CONFIRMED"
+    },
+    {
       "name": "Marrone d'inverno",
       "url": "https://www.sagretoscane.com/fiere-mercati/fi/marradi/natale-a-marradi.html",
       "category": "Fiere e Mercati",
@@ -6635,6 +6635,38 @@
       "modified_at": "20261122T132703Z",
       "status": "CONFIRMED",
       "location": "Gavorrano (GR), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Mercato della Terra di Lunigiana",
+      "url": "https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/mercati-della-terra-lunigiana-pontremoli.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-06",
+          "2026-12-06"
+        ]
+      ],
+      "source_hash": "613fb9f350d5632551eb861b25fe11db472c2da23304d1fd4369e9bb5987b35c",
+      "modified_at": "20261130T170643Z",
+      "status": "CONFIRMED",
+      "location": "Pontremoli (MS), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Mercatini della Berardenga",
+      "url": "https://www.sagretoscane.com/fiere-mercati/si/castelnuovo-berardenga/mercatini-della-berardenga.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-06",
+          "2026-12-06"
+        ]
+      ],
+      "source_hash": "b9f12e4afbe296947ef1c4f15fd6f55561a20fc914ff7ca05fd4df183d7250d2",
+      "modified_at": "20261130T170643Z",
+      "status": "CONFIRMED",
+      "location": "Castelnuovo Berardenga (SI), Toscana, Italia",
       "note": ""
     },
     {
@@ -6731,6 +6763,22 @@
       "modified_at": "20261107T114826Z",
       "status": "CONFIRMED",
       "location": "Vagli Sotto (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Mostra Scambio di cose vecchie e usate",
+      "url": "https://www.sagretoscane.com/fiere-mercati/ar/castiglion-fiorentino/mostra-scambio-di-cose-vecchie-e-usate.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-08",
+          "2026-12-08"
+        ]
+      ],
+      "source_hash": "fd73316ec8f24c7f0861383737193cbe8cba07bb3caf39980ebe77c84829f7ca",
+      "modified_at": "20261130T170643Z",
+      "status": "CONFIRMED",
+      "location": "Castiglion Fiorentino (AR), Toscana, Italia",
       "note": ""
     },
     {
@@ -6894,6 +6942,38 @@
       "note": ""
     },
     {
+      "name": "Mercatini di Natale alla Certosa di Pontignano",
+      "url": "https://www.sagretoscane.com/fiere-mercati/si/castelnuovo-berardenga/mercatini-di-natale-certosa-di-pontignano.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-12",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "189ed0bb5dec1d45aa34ab23fabca4fccf05b5849e18ff4b718199f691dd4a34",
+      "modified_at": "20261130T170643Z",
+      "status": "CONFIRMED",
+      "location": "Castelnuovo Berardenga (SI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Elfi'n Borg",
+      "url": "https://www.sagretoscane.com/feste/fi/palazzuolo-sul-senio/elfi-n-borgo.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-13",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "78abaf63b29a135c3a5519d10c55a2bc2b27d3cfdf564c707cf29ae296dadba8",
+      "modified_at": "20261130T170643Z",
+      "status": "CONFIRMED",
+      "location": "Palazzuolo sul Senio (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Regnano il Paese dei 300 Presepi",
       "url": "https://www.sagretoscane.com/feste/ms/casola-in-lunigiana/regnano-il-paese-dei-300-presepi.html",
       "category": "Feste e Folclore",
@@ -6955,6 +7035,22 @@
       "modified_at": "20261127T151713Z",
       "status": "CONFIRMED",
       "location": "Barga (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Mercatino del Collezionismo",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pi/vicopisano/mercatino-del-collezionismo-vicopisano.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-13",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "0cde9129fa2cdf08fb7f2e51bb0d2ed20b72bb9f0be1d27dd1c0b4ac381e06c9",
+      "modified_at": "20261130T170643Z",
+      "status": "CONFIRMED",
+      "location": "Vicopisano (PI), Toscana, Italia",
       "note": ""
     },
     {
@@ -7024,6 +7120,38 @@
       "note": ""
     },
     {
+      "name": "Castiglioncello in Fiera",
+      "url": "https://www.sagretoscane.com/fiere-mercati/li/rosignano-marittimo/castiglioncello-in-fiera.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-20",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "a6db601d2a0e951eadf9c43d6a326a7553512f082f729c3b4c643b380810d68e",
+      "modified_at": "20261130T170643Z",
+      "status": "CONFIRMED",
+      "location": "Rosignano Marittimo (LI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Lugnano in soffitta",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pi/vicopisano/lugnano-in-soffitta.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-20",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "fe33697dccab3f44345f8d6e4a18e70a40a50dca6243d9f8f32066542655c81b",
+      "modified_at": "20261130T170643Z",
+      "status": "CONFIRMED",
+      "location": "Vicopisano (PI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "id": 87,
       "name": "L'Angolo del Collezionista a Siena",
       "location": "Piazza del Mercato, Siena (SI), Toscana, Italia",
@@ -7074,5 +7202,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261129T142325Z"
+  "updated_at": "20261130T170643Z"
 }
