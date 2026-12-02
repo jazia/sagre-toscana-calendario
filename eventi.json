@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-11-30",
+  "extracted_at": "2026-12-01",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -48,7 +48,11 @@
     },
     {
       "page": 12,
-      "count": 7
+      "count": 10
+    },
+    {
+      "page": 13,
+      "count": 5
     }
   ],
   "events": [
@@ -3938,24 +3942,6 @@
       "note": ""
     },
     {
-      "id": 27,
-      "name": "Festival del Riuso a Viareggio",
-      "location": "Piazza Papa Paolo VI, Viareggio (LU), Toscana, Italia",
-      "category": "Fiere e Mercati",
-      "url": "https://www.sagretoscane.com/fiere-mercati/lu/viareggio/festival-del-riuso-viareggio.html",
-      "source_page": 3,
-      "periods": [
-        [
-          "2026-11-01",
-          "2026-11-01"
-        ]
-      ],
-      "note": "",
-      "source_hash": "177c72749ccfe9f4a208d338da70f31ef4b3ffc63ff05e036e70616d7aa1127f",
-      "modified_at": "20261030T112757Z",
-      "status": "CONFIRMED"
-    },
-    {
       "name": "Curiosando e Riciclando",
       "url": "https://www.sagretoscane.com/fiere-mercati/pt/buggiano/curiosando-e-riciclando.html",
       "category": "Fiere e Mercati",
@@ -6638,6 +6624,24 @@
       "note": ""
     },
     {
+      "id": 27,
+      "name": "Festival del Riuso a Viareggio",
+      "location": "Piazza Papa Paolo VI, Viareggio (LU), Toscana, Italia",
+      "category": "Fiere e Mercati",
+      "url": "https://www.sagretoscane.com/fiere-mercati/lu/viareggio/festival-del-riuso-viareggio.html",
+      "source_page": 3,
+      "periods": [
+        [
+          "2026-12-06",
+          "2026-12-06"
+        ]
+      ],
+      "note": "",
+      "source_hash": "45bd19556e2b683f8ac227a687683be2022c5fc90048eebd4bfdcdc863453e00",
+      "modified_at": "20261201T235951Z",
+      "status": "CONFIRMED"
+    },
+    {
       "name": "Mercato della Terra di Lunigiana",
       "url": "https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/mercati-della-terra-lunigiana-pontremoli.html",
       "category": "Fiere e Mercati",
@@ -6699,6 +6703,22 @@
       "modified_at": "20261127T151713Z",
       "status": "CONFIRMED",
       "location": "Cortona (AR), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Necciolandia",
+      "url": "https://www.sagretoscane.com/sagre/lu/fabbriche-di-vergemoli/necciolandia.html",
+      "category": "Sagre gastronomiche",
+      "periods": [
+        [
+          "2026-12-06",
+          "2026-12-06"
+        ]
+      ],
+      "source_hash": "9663f002afb0e697b80c1859cee11faeea6c8de821f205b93b76a0f56054703a",
+      "modified_at": "20261201T235951Z",
+      "status": "CONFIRMED",
+      "location": "Fabbriche di Vergemoli (LU), Toscana, Italia",
       "note": ""
     },
     {
@@ -6862,6 +6882,38 @@
       "source_hash": "e32a422737f478c3c343aee394f92d8fe6b91bff6dc2706116897edb1eb7d32e"
     },
     {
+      "name": "Sagra della Ciaccia Fritta",
+      "url": "https://www.sagretoscane.com/sagre/ar/cortona/sagra-della-ciaccia-fritta.html",
+      "category": "Sagre gastronomiche",
+      "periods": [
+        [
+          "2026-12-08",
+          "2026-12-08"
+        ]
+      ],
+      "source_hash": "d21e8dca72a8636f98d1e9ff64aaab9bada3b34898a2dd25ceb693d276839415",
+      "modified_at": "20261201T235951Z",
+      "status": "CONFIRMED",
+      "location": "Cortona (AR), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Natale per File",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/natale-per-file.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-11",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "8ffbaf9c3c900cabfc3cf7e48f736021f3461836fd615d20e7cb3211357e17cb",
+      "modified_at": "20261201T235951Z",
+      "status": "CONFIRMED",
+      "location": "Firenze (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Natale a Serra",
       "url": "https://www.sagretoscane.com/feste/pt/marliana/natale-a-serra-pistoiese.html",
       "category": "Feste e Folclore",
@@ -6958,6 +7010,22 @@
       "note": ""
     },
     {
+      "name": "Festa e Mercato a Montalcino",
+      "url": "https://www.sagretoscane.com/fiere-mercati/si/montalcino/festa-e-mercato-montalcino.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-12",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "5601290caf6d772d7139c37413acaf57bce140dfdd156c88e66116c5f24f7c18",
+      "modified_at": "20261201T235951Z",
+      "status": "CONFIRMED",
+      "location": "Montalcino (SI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Elfi'n Borg",
       "url": "https://www.sagretoscane.com/feste/fi/palazzuolo-sul-senio/elfi-n-borgo.html",
       "category": "Feste e Folclore",
@@ -7006,6 +7074,22 @@
       "note": ""
     },
     {
+      "name": "Merry Palaia",
+      "url": "https://www.sagretoscane.com/feste/pi/palaia/merry-palaia.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-13",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "2bace0961776152a484d17264bccee1c4d045455b48c35e0b03ce9467c972f11",
+      "modified_at": "20261201T235951Z",
+      "status": "CONFIRMED",
+      "location": "Palaia (PI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Presepe Vivente",
       "url": "https://www.sagretoscane.com/feste/pi/santa-maria-a-monte/presepe-vivente-santa-maria-a-monte.html",
       "category": "Feste e Folclore",
@@ -7019,6 +7103,22 @@
       "modified_at": "20261123T161000Z",
       "status": "CONFIRMED",
       "location": "Santa Maria a Monte (PI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Mercatini di Natale",
+      "url": "https://www.sagretoscane.com/fiere-mercati/gr/gavorrano/mercatini-di-natale-gavorrano.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-13",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "aa76160bce7a3e0951fa69930d2fc24cf0d4603354b5855a49b5bbe6c93d7daf",
+      "modified_at": "20261201T235951Z",
+      "status": "CONFIRMED",
+      "location": "Gavorrano (GR), Toscana, Italia",
       "note": ""
     },
     {
@@ -7051,6 +7151,22 @@
       "modified_at": "20261130T170643Z",
       "status": "CONFIRMED",
       "location": "Vicopisano (PI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Sagra della Polenta e del Cinghiale",
+      "url": "https://www.sagretoscane.com/sagre/pt/pistoia/sagra-della-polenta-e-del-cinghiale-pistoia.html",
+      "category": "Sagre gastronomiche",
+      "periods": [
+        [
+          "2026-12-13",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "25921df0469eaea677bc4b0c744fa236811d5a1a0cac1ab1f73b96b753943347",
+      "modified_at": "20261201T235951Z",
+      "status": "CONFIRMED",
+      "location": "Pistoia (PT), Toscana, Italia",
       "note": ""
     },
     {
@@ -7202,5 +7318,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261130T170643Z"
+  "updated_at": "20261201T235951Z"
 }
