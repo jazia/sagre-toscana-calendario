@@ -4,7 +4,7 @@ PRODID:-//jazia//Eventi Toscana - calendario non ufficiale//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Eventi in Toscana
-X-WR-CALDESC:Ultima modifica dati: 2026-12-01. Fonte: SagreToscane.com. Cal
+X-WR-CALDESC:Ultima modifica dati: 2026-12-03. Fonte: SagreToscane.com. Cal
  endario non ufficiale.
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
@@ -9058,7 +9058,7 @@ CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
 UID:5e460367602d19be367e58da551605f8@sagre-toscana.jazia
-DTSTAMP:20261127T151713Z
+DTSTAMP:20261203T051537Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY;LANGUAGE=it:Castelnuovo Città della Castagna
@@ -9486,6 +9486,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:24154895731a5285c4f019d9d7db9aa5@sagre-toscana.jazia
+DTSTAMP:20261203T051537Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY;LANGUAGE=it:Aspettando il Natale a Ghivizzano
+LOCATION:Coreglia Antelminelli (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/lu/coreglia-antelminelli/aspettando-il-natale
+ -a-ghivizzano.html\nLe date indicano i giorni della manifestazione\, non u
+ n’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali varia
+ zioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/lu/coreglia-antelminelli/aspettando-
+ il-natale-a-ghivizzano.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:58b6dc96b9717e1e1485d4b08c9cb501@sagre-toscana.jazia
 DTSTAMP:20261107T114826Z
 DTSTART;VALUE=DATE:20261208
@@ -9632,6 +9651,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  iginale.
 URL:https://www.sagretoscane.com/sagre/ar/cortona/sagra-della-ciaccia-fritt
  a.html
+CATEGORIES:Sagre gastronomiche
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:636892f443ed0921d8bc0bebe8224aef@sagre-toscana.jazia
+DTSTAMP:20261203T051537Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY;LANGUAGE=it:Sagra della Polenta Dolce e del Baldino
+LOCATION:Talla (AR)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/sagre/ar/talla/sagra-della-polenta-dolce-e-del-bald
+ ino.html\nLe date indicano i giorni della manifestazione\, non un’apertu
+ ra di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nell
+ a scheda originale.
+URL:https://www.sagretoscane.com/sagre/ar/talla/sagra-della-polenta-dolce-e
+ -del-baldino.html
 CATEGORIES:Sagre gastronomiche
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -9896,6 +9934,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  lla scheda originale.
 URL:https://www.sagretoscane.com/fiere-mercati/gr/gavorrano/mercatini-di-na
  tale-gavorrano.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:5cf2c28a6225730c555ba825e0464157@sagre-toscana.jazia
+DTSTAMP:20261203T051537Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY;LANGUAGE=it:Mercatino Natalizio - Natale tra le Vie di Altopascio
+LOCATION:Altopascio (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/lu/altopascio/mercatino-natale-altopa
+ scio.html\nLe date indicano i giorni della manifestazione\, non un’apert
+ ura di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nel
+ la scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/lu/altopascio/mercatino-nata
+ le-altopascio.html
 CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -1,6 +1,6 @@
 # Elenco degli appuntamenti
 
-Ultima modifica dati: 2026-12-01. 422 manifestazioni, 531 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
+Ultima modifica dati: 2026-12-03. 425 manifestazioni, 534 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
 
 | Evento | Dal | Al | Luogo | Stato |
 |---|---|---|---|---|
@@ -501,6 +501,7 @@ Ultima modifica dati: 2026-12-01. 422 manifestazioni, 531 appuntamenti/periodi. 
 | [Natale a Fiesole](https://www.sagretoscane.com/feste/fi/fiesole/natale-a-fiesole.html) | 07/12/2026 | 08/12/2026 | Fiesole (FI), Toscana, Italia |  |
 | [Barga in Cioccolato](https://www.sagretoscane.com/rassegne/lu/barga/barga-in-cioccolato.html) | 07/12/2026 | 08/12/2026 | Barga (LU), Toscana, Italia |  |
 | [Fest’Unta e letterine a Babbo Natale](https://www.sagretoscane.com/sagre/gr/orbetello/fest-unta-e-letterine-a-babbo-natale-fonteblanda.html) | 07/12/2026 | 08/12/2026 | Orbetello (GR), Toscana, Italia |  |
+| [Aspettando il Natale a Ghivizzano](https://www.sagretoscane.com/feste/lu/coreglia-antelminelli/aspettando-il-natale-a-ghivizzano.html) | 08/12/2026 | 08/12/2026 | Coreglia Antelminelli (LU), Toscana, Italia |  |
 | [Villaggio di Natale di Campocatino](https://www.sagretoscane.com/feste/lu/vagli-sotto/villaggio-di-natale-di-campocatino.html) | 08/12/2026 | 08/12/2026 | Vagli Sotto (LU), Toscana, Italia |  |
 | [Mostra Scambio di cose vecchie e usate](https://www.sagretoscane.com/fiere-mercati/ar/castiglion-fiorentino/mostra-scambio-di-cose-vecchie-e-usate.html) | 08/12/2026 | 08/12/2026 | Castiglion Fiorentino (AR), Toscana, Italia |  |
 | [Fierucola dell'Immacolata](https://www.sagretoscane.com/fiere-mercati/fi/firenze/fierucola-di-santissima-annunziata.html) | 08/12/2026 | 08/12/2026 | Firenze (FI), Toscana, Italia |  |
@@ -509,6 +510,7 @@ Ultima modifica dati: 2026-12-01. 422 manifestazioni, 531 appuntamenti/periodi. 
 | [Natale a San Baronto](https://www.sagretoscane.com/fiere-mercati/pt/lamporecchio/natale-a-san-baronto.html) | 08/12/2026 | 08/12/2026 | Lamporecchio (PT), Toscana, Italia |  |
 | [L'Angolo del Collezionista a Buonconvento](https://www.sagretoscane.com/fiere-mercati/si/buonconvento/l-angolo-del-collezionista-a-buonconvento.html) | 08/12/2026 | 08/12/2026 | Buonconvento (SI), Toscana, Italia |  |
 | [Sagra della Ciaccia Fritta](https://www.sagretoscane.com/sagre/ar/cortona/sagra-della-ciaccia-fritta.html) | 08/12/2026 | 08/12/2026 | Cortona (AR), Toscana, Italia |  |
+| [Sagra della Polenta Dolce e del Baldino](https://www.sagretoscane.com/sagre/ar/talla/sagra-della-polenta-dolce-e-del-baldino.html) | 08/12/2026 | 08/12/2026 | Talla (AR), Toscana, Italia |  |
 | [Natale per File](https://www.sagretoscane.com/fiere-mercati/fi/firenze/natale-per-file.html) | 11/12/2026 | 13/12/2026 | Firenze (FI), Toscana, Italia |  |
 | [Natale a Serra](https://www.sagretoscane.com/feste/pt/marliana/natale-a-serra-pistoiese.html) | 12/12/2026 | 12/12/2026 | Marliana (PT), Toscana, Italia |  |
 | [Chi Cerca Trova - Mercato Svuotacantine](https://www.sagretoscane.com/fiere-mercati/fi/firenze/chi-cerca-trova-mercato-svuotacantine-firenze.html) | 12/12/2026 | 12/12/2026 | Firenze (FI), Toscana, Italia |  |
@@ -523,6 +525,7 @@ Ultima modifica dati: 2026-12-01. 422 manifestazioni, 531 appuntamenti/periodi. 
 | [Merry Palaia](https://www.sagretoscane.com/feste/pi/palaia/merry-palaia.html) | 13/12/2026 | 13/12/2026 | Palaia (PI), Toscana, Italia |  |
 | [Presepe Vivente](https://www.sagretoscane.com/feste/pi/santa-maria-a-monte/presepe-vivente-santa-maria-a-monte.html) | 13/12/2026 | 13/12/2026 | Santa Maria a Monte (PI), Toscana, Italia |  |
 | [Mercatini di Natale](https://www.sagretoscane.com/fiere-mercati/gr/gavorrano/mercatini-di-natale-gavorrano.html) | 13/12/2026 | 13/12/2026 | Gavorrano (GR), Toscana, Italia |  |
+| [Mercatino Natalizio - Natale tra le Vie di Altopascio](https://www.sagretoscane.com/fiere-mercati/lu/altopascio/mercatino-natale-altopascio.html) | 13/12/2026 | 13/12/2026 | Altopascio (LU), Toscana, Italia |  |
 | [Mercatino di Natale](https://www.sagretoscane.com/fiere-mercati/lu/barga/mercatino-di-natale-mologno.html) | 13/12/2026 | 13/12/2026 | Barga (LU), Toscana, Italia |  |
 | [Mercatino del Collezionismo](https://www.sagretoscane.com/fiere-mercati/pi/vicopisano/mercatino-del-collezionismo-vicopisano.html) | 13/12/2026 | 13/12/2026 | Vicopisano (PI), Toscana, Italia |  |
 | [Sagra della Polenta e del Cinghiale](https://www.sagretoscane.com/sagre/pt/pistoia/sagra-della-polenta-e-del-cinghiale-pistoia.html) | 13/12/2026 | 13/12/2026 | Pistoia (PT), Toscana, Italia |  |

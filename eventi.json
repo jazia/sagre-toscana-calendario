@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-01",
+  "extracted_at": "2026-12-03",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -52,7 +52,7 @@
     },
     {
       "page": 13,
-      "count": 5
+      "count": 9
     }
   ],
   "events": [
@@ -6437,8 +6437,8 @@
           "2026-12-06"
         ]
       ],
-      "source_hash": "32d03fb5c8e1776082a8d2221c9a5e3fe144b5ab0482470e6f03fe311c9940c9",
-      "modified_at": "20261127T151713Z",
+      "source_hash": "0baa8ce7969dc0739f7886206db0d5171606c4c36bf8a1ca63067c4949512364",
+      "modified_at": "20261203T051537Z",
       "status": "CONFIRMED",
       "location": "Castelnuovo di Garfagnana (LU), Toscana, Italia",
       "note": ""
@@ -6770,6 +6770,22 @@
       "note": ""
     },
     {
+      "name": "Aspettando il Natale a Ghivizzano",
+      "url": "https://www.sagretoscane.com/feste/lu/coreglia-antelminelli/aspettando-il-natale-a-ghivizzano.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-08",
+          "2026-12-08"
+        ]
+      ],
+      "source_hash": "8da4df43f70864c6928725b3e2d22d9032fff6d613956fab597daa045736eae3",
+      "modified_at": "20261203T051537Z",
+      "status": "CONFIRMED",
+      "location": "Coreglia Antelminelli (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Villaggio di Natale di Campocatino",
       "url": "https://www.sagretoscane.com/feste/lu/vagli-sotto/villaggio-di-natale-di-campocatino.html",
       "category": "Feste e Folclore",
@@ -6895,6 +6911,22 @@
       "modified_at": "20261201T235951Z",
       "status": "CONFIRMED",
       "location": "Cortona (AR), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Sagra della Polenta Dolce e del Baldino",
+      "url": "https://www.sagretoscane.com/sagre/ar/talla/sagra-della-polenta-dolce-e-del-baldino.html",
+      "category": "Sagre gastronomiche",
+      "periods": [
+        [
+          "2026-12-08",
+          "2026-12-08"
+        ]
+      ],
+      "source_hash": "3d7e86484a42ef7ace7ddebd6765b8389b110b4339d40362e2d3aeb6349e98c8",
+      "modified_at": "20261203T051537Z",
+      "status": "CONFIRMED",
+      "location": "Talla (AR), Toscana, Italia",
       "note": ""
     },
     {
@@ -7122,6 +7154,22 @@
       "note": ""
     },
     {
+      "name": "Mercatino Natalizio - Natale tra le Vie di Altopascio",
+      "url": "https://www.sagretoscane.com/fiere-mercati/lu/altopascio/mercatino-natale-altopascio.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-13",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "d062bc0df6f3936d817b7c224a21f4a5c27c48b8a9cfb4bb6af33cb1d2b0d6c5",
+      "modified_at": "20261203T051537Z",
+      "status": "CONFIRMED",
+      "location": "Altopascio (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Mercatino di Natale",
       "url": "https://www.sagretoscane.com/fiere-mercati/lu/barga/mercatino-di-natale-mologno.html",
       "category": "Fiere e Mercati",
@@ -7318,5 +7366,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261201T235951Z"
+  "updated_at": "20261203T051537Z"
 }
