@@ -1,6 +1,6 @@
 # Elenco degli appuntamenti
 
-Ultima modifica dati: 2026-12-03. 425 manifestazioni, 534 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
+Ultima modifica dati: 2026-12-04. 428 manifestazioni, 537 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
 
 | Evento | Dal | Al | Luogo | Stato |
 |---|---|---|---|---|
@@ -521,12 +521,15 @@ Ultima modifica dati: 2026-12-03. 425 manifestazioni, 534 appuntamenti/periodi. 
 | [Festa e Mercato a Montalcino](https://www.sagretoscane.com/fiere-mercati/si/montalcino/festa-e-mercato-montalcino.html) | 12/12/2026 | 13/12/2026 | Montalcino (SI), Toscana, Italia |  |
 | [Elfi'n Borg](https://www.sagretoscane.com/feste/fi/palazzuolo-sul-senio/elfi-n-borgo.html) | 13/12/2026 | 13/12/2026 | Palazzuolo sul Senio (FI), Toscana, Italia |  |
 | [Regnano il Paese dei 300 Presepi](https://www.sagretoscane.com/feste/ms/casola-in-lunigiana/regnano-il-paese-dei-300-presepi.html) | 13/12/2026 | 13/12/2026 | Casola in Lunigiana (MS), Toscana, Italia |  |
+| [Aspettando il Natale...](https://www.sagretoscane.com/feste/ms/licciana-nardi/aspettando-natale-licciana-nardi.html) | 13/12/2026 | 13/12/2026 | Licciana Nardi (MS), Toscana, Italia |  |
 | [Festa di Natale a Montopoli](https://www.sagretoscane.com/feste/pi/montopoli-in-val-darno/festa-di-natale-a-montopoli.html) | 13/12/2026 | 13/12/2026 | Montopoli in Val dʼArno (PI), Toscana, Italia |  |
 | [Merry Palaia](https://www.sagretoscane.com/feste/pi/palaia/merry-palaia.html) | 13/12/2026 | 13/12/2026 | Palaia (PI), Toscana, Italia |  |
 | [Presepe Vivente](https://www.sagretoscane.com/feste/pi/santa-maria-a-monte/presepe-vivente-santa-maria-a-monte.html) | 13/12/2026 | 13/12/2026 | Santa Maria a Monte (PI), Toscana, Italia |  |
 | [Mercatini di Natale](https://www.sagretoscane.com/fiere-mercati/gr/gavorrano/mercatini-di-natale-gavorrano.html) | 13/12/2026 | 13/12/2026 | Gavorrano (GR), Toscana, Italia |  |
 | [Mercatino Natalizio - Natale tra le Vie di Altopascio](https://www.sagretoscane.com/fiere-mercati/lu/altopascio/mercatino-natale-altopascio.html) | 13/12/2026 | 13/12/2026 | Altopascio (LU), Toscana, Italia |  |
 | [Mercatino di Natale](https://www.sagretoscane.com/fiere-mercati/lu/barga/mercatino-di-natale-mologno.html) | 13/12/2026 | 13/12/2026 | Barga (LU), Toscana, Italia |  |
+| [Mercatini di Natale](https://www.sagretoscane.com/fiere-mercati/ms/filattiera/mercatini-di-natale-filattiera.html) | 13/12/2026 | 13/12/2026 | Filattiera (MS), Toscana, Italia |  |
+| [Mercatini di Natale](https://www.sagretoscane.com/fiere-mercati/pi/guardistallo/natalissimo.html) | 13/12/2026 | 13/12/2026 | Guardistallo (PI), Toscana, Italia |  |
 | [Mercatino del Collezionismo](https://www.sagretoscane.com/fiere-mercati/pi/vicopisano/mercatino-del-collezionismo-vicopisano.html) | 13/12/2026 | 13/12/2026 | Vicopisano (PI), Toscana, Italia |  |
 | [Sagra della Polenta e del Cinghiale](https://www.sagretoscane.com/sagre/pt/pistoia/sagra-della-polenta-e-del-cinghiale-pistoia.html) | 13/12/2026 | 13/12/2026 | Pistoia (PT), Toscana, Italia |  |
 | [Natale alle Finestre](https://www.sagretoscane.com/feste/si/sinalunga/natale-alle-finestre.html) | 19/12/2026 | 19/12/2026 | Sinalunga (SI), Toscana, Italia |  |

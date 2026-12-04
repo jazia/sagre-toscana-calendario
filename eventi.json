@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-03",
+  "extracted_at": "2026-12-04",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -52,7 +52,11 @@
     },
     {
       "page": 13,
-      "count": 9
+      "count": 10
+    },
+    {
+      "page": 14,
+      "count": 5
     }
   ],
   "events": [
@@ -6421,8 +6425,8 @@
           "2026-12-08"
         ]
       ],
-      "source_hash": "854b1ff611a286a4313faccad6e3437d38709e9645d636e317a400a6e4bc4c23",
-      "modified_at": "20261127T151713Z",
+      "source_hash": "53c97d50997e749b1697f1f9b1df1c57e23005904ece74614beaff36d384e013",
+      "modified_at": "20261204T060541Z",
       "status": "CONFIRMED",
       "location": "Sorano (GR), Toscana, Italia",
       "note": ""
@@ -7090,6 +7094,22 @@
       "note": ""
     },
     {
+      "name": "Aspettando il Natale...",
+      "url": "https://www.sagretoscane.com/feste/ms/licciana-nardi/aspettando-natale-licciana-nardi.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-13",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "e37b15c203a5d3367853a94893433f74b1e66ae35a61865991a78da18f0e4dd4",
+      "modified_at": "20261204T060541Z",
+      "status": "CONFIRMED",
+      "location": "Licciana Nardi (MS), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Festa di Natale a Montopoli",
       "url": "https://www.sagretoscane.com/feste/pi/montopoli-in-val-darno/festa-di-natale-a-montopoli.html",
       "category": "Feste e Folclore",
@@ -7183,6 +7203,38 @@
       "modified_at": "20261127T151713Z",
       "status": "CONFIRMED",
       "location": "Barga (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Mercatini di Natale",
+      "url": "https://www.sagretoscane.com/fiere-mercati/ms/filattiera/mercatini-di-natale-filattiera.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-13",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "539be8ca2ca8ecfccb999b9dc27deae7aee2c929867470f7457bb08918c0d624",
+      "modified_at": "20261204T060541Z",
+      "status": "CONFIRMED",
+      "location": "Filattiera (MS), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Mercatini di Natale",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pi/guardistallo/natalissimo.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-13",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "8c49c8ef66e5c89522f40d175f61006be6e126f79faca9d57e602b74ac344439",
+      "modified_at": "20261204T060541Z",
+      "status": "CONFIRMED",
+      "location": "Guardistallo (PI), Toscana, Italia",
       "note": ""
     },
     {
@@ -7366,5 +7418,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261203T051537Z"
+  "updated_at": "20261204T060541Z"
 }

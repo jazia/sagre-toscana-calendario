@@ -4,7 +4,7 @@ PRODID:-//jazia//Eventi Toscana - calendario non ufficiale//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Eventi in Toscana
-X-WR-CALDESC:Ultima modifica dati: 2026-12-03. Fonte: SagreToscane.com. Cal
+X-WR-CALDESC:Ultima modifica dati: 2026-12-04. Fonte: SagreToscane.com. Cal
  endario non ufficiale.
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
@@ -9039,7 +9039,7 @@ CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
 UID:4fdadecb8e8b87120488a1c8f5371d65@sagre-toscana.jazia
-DTSTAMP:20261127T151713Z
+DTSTAMP:20261204T060541Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261209
 SUMMARY;LANGUAGE=it:Festa dell'Olio
@@ -9866,6 +9866,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:dee07855fc786a4d67c4b310034b1e76@sagre-toscana.jazia
+DTSTAMP:20261204T060541Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY;LANGUAGE=it:Aspettando il Natale...
+LOCATION:Licciana Nardi (MS)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/ms/licciana-nardi/aspettando-natale-licciana-
+ nardi.html\nLe date indicano i giorni della manifestazione\, non un’aper
+ tura di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni ne
+ lla scheda originale.
+URL:https://www.sagretoscane.com/feste/ms/licciana-nardi/aspettando-natale-
+ licciana-nardi.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:33489af948a5a02424a447e81ef9d506@sagre-toscana.jazia
 DTSTAMP:20261127T151713Z
 DTSTART;VALUE=DATE:20261213
@@ -9972,6 +9991,44 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  heda originale.
 URL:https://www.sagretoscane.com/fiere-mercati/lu/barga/mercatino-di-natale
  -mologno.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:0f3ee5c14c33591ddf2b061a29dabe0a@sagre-toscana.jazia
+DTSTAMP:20261204T060541Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY;LANGUAGE=it:Mercatini di Natale
+LOCATION:Filattiera (MS)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/ms/filattiera/mercatini-di-natale-fil
+ attiera.html\nLe date indicano i giorni della manifestazione\, non un’ap
+ ertura di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni 
+ nella scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/ms/filattiera/mercatini-di-n
+ atale-filattiera.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:5297028823af6667ad2b219052783133@sagre-toscana.jazia
+DTSTAMP:20261204T060541Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY;LANGUAGE=it:Mercatini di Natale
+LOCATION:Guardistallo (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/pi/guardistallo/natalissimo.html\nLe 
+ date indicano i giorni della manifestazione\, non un’apertura di 24 ore.
+  Verificare orari\, prenotazioni ed eventuali variazioni nella scheda orig
+ inale.
+URL:https://www.sagretoscane.com/fiere-mercati/pi/guardistallo/natalissimo.
+ html
 CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
