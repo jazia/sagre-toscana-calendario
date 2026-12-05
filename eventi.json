@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-04",
+  "extracted_at": "2026-12-05",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -56,7 +56,15 @@
     },
     {
       "page": 14,
-      "count": 5
+      "count": 10
+    },
+    {
+      "page": 15,
+      "count": 10
+    },
+    {
+      "page": 16,
+      "count": 3
     }
   ],
   "events": [
@@ -3946,22 +3954,6 @@
       "note": ""
     },
     {
-      "name": "Curiosando e Riciclando",
-      "url": "https://www.sagretoscane.com/fiere-mercati/pt/buggiano/curiosando-e-riciclando.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-11-01",
-          "2026-11-01"
-        ]
-      ],
-      "source_hash": "7b651c358239fa33d5e8347dc9af99c4a58978fe709173b464e5a808d3254423",
-      "modified_at": "20261101T115417Z",
-      "status": "CONFIRMED",
-      "location": "Buggiano (PT), Toscana, Italia",
-      "note": ""
-    },
-    {
       "id": 28,
       "name": "Mercatino di Porsenna",
       "location": "Piazza Duomo e Via Porsenna, Chiusi (SI), Toscana, Italia",
@@ -4503,22 +4495,6 @@
       "modified_at": "20261107T114826Z",
       "status": "CONFIRMED",
       "location": "Impruneta (FI), Toscana, Italia",
-      "note": ""
-    },
-    {
-      "name": "Prato Antiquaria",
-      "url": "https://www.sagretoscane.com/fiere-mercati/po/prato/prato-antiquaria.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-11-08",
-          "2026-11-08"
-        ]
-      ],
-      "source_hash": "0b1e84b799a091a9af6c6dd2ba2da767c3704720beea29fae8648a2c329df315",
-      "modified_at": "20261030T112757Z",
-      "status": "CONFIRMED",
-      "location": "Prato (PO), Toscana, Italia",
       "note": ""
     },
     {
@@ -5312,24 +5288,6 @@
       "status": "CONFIRMED",
       "location": "Monsummano Terme (PT), Toscana, Italia",
       "note": ""
-    },
-    {
-      "id": 25,
-      "name": "Collezionare in Dalmazia",
-      "location": "Piazza Dalmazia, Firenze (FI), Toscana, Italia",
-      "category": "Fiere e Mercati",
-      "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/collezionare-in-dalmazia.html",
-      "source_page": 3,
-      "periods": [
-        [
-          "2026-11-22",
-          "2026-11-22"
-        ]
-      ],
-      "note": "",
-      "source_hash": "5eeea50d2df88a782df0888bed1925c9429fec1a83e924e50396d582d808192b",
-      "modified_at": "20261030T112757Z",
-      "status": "CONFIRMED"
     },
     {
       "id": 109,
@@ -6208,6 +6166,26 @@
       "status": "CONFIRMED"
     },
     {
+      "name": "Mercatini di natale",
+      "url": "https://www.sagretoscane.com/fiere-mercati/lu/seravezza/il-villaggio-di-babbo-natale.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-05",
+          "2026-12-05"
+        ],
+        [
+          "2026-12-19",
+          "2026-12-19"
+        ]
+      ],
+      "source_hash": "ff19e49ebfc1d748afd5762c9f10086d32e3025d69bcbeb7fa03528f0f90b7e8",
+      "modified_at": "20261205T142951Z",
+      "status": "CONFIRMED",
+      "location": "Seravezza (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Pontederantiqua",
       "url": "https://www.sagretoscane.com/fiere-mercati/pi/pontedera/pontederantiqua.html",
       "category": "Fiere e Mercati",
@@ -6448,6 +6426,38 @@
       "note": ""
     },
     {
+      "name": "Festa dell'Amaretto Santacrocese",
+      "url": "https://www.sagretoscane.com/sagre/pi/santa-croce-sull-arno/festa-dell-amaretto-santacrocese.html",
+      "category": "Sagre gastronomiche",
+      "periods": [
+        [
+          "2026-12-05",
+          "2026-12-08"
+        ]
+      ],
+      "source_hash": "9b3cd004a854437f8928dac78294aafdf1afe45e4d89780c4dca46a428411d97",
+      "modified_at": "20261205T142951Z",
+      "status": "CONFIRMED",
+      "location": "Santa Croce sull'Arno (PI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Natale Biancoazzurro",
+      "url": "https://www.sagretoscane.com/feste/ar/castiglion-fiorentino/natale-biancoazzurro-castiglion-fiorentino.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-06",
+          "2026-12-26"
+        ]
+      ],
+      "source_hash": "3b2397439d0ec1cf457821e905f86c4b244c2fd30db3728426e3b6a97cb9df27",
+      "modified_at": "20261205T142951Z",
+      "status": "CONFIRMED",
+      "location": "Castiglion Fiorentino (AR), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Natalia – Il Magico Paese della Parata di Babbo Natale",
       "url": "https://www.sagretoscane.com/feste/fi/fucecchio/natalia.html",
       "category": "Feste e Folclore",
@@ -6539,6 +6549,24 @@
       "note": "",
       "source_hash": "7ba39ffce23cd3c1f7688d89f3dcab9d9df1b22e7e922929ae9a03fb89bb9e97",
       "modified_at": "20261119T143045Z",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": 25,
+      "name": "Collezionare in Dalmazia",
+      "location": "Piazza Dalmazia, Firenze (FI), Toscana, Italia",
+      "category": "Fiere e Mercati",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/collezionare-in-dalmazia.html",
+      "source_page": 3,
+      "periods": [
+        [
+          "2026-12-06",
+          "2026-12-06"
+        ]
+      ],
+      "note": "",
+      "source_hash": "16b59a382c38fd264193baff36043f719c263fc58d3b04af01c6e3e2d4b95611",
+      "modified_at": "20261205T142951Z",
       "status": "CONFIRMED"
     },
     {
@@ -6659,6 +6687,54 @@
       "modified_at": "20261130T170643Z",
       "status": "CONFIRMED",
       "location": "Pontremoli (MS), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Mercantico",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pi/cascina/mercantico.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-06",
+          "2026-12-06"
+        ]
+      ],
+      "source_hash": "0cc42e35a29d47dedcbbf94a80f4035cdd83d428d1bc76c7f5d0e9abaf1d6f56",
+      "modified_at": "20261205T142951Z",
+      "status": "CONFIRMED",
+      "location": "Cascina (PI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Mercatino del piccolo antiquariato e dell'artigianato",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pi/san-miniato/mercatino-piccolo-antiquariato-e-artigianato-san-miniato.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-06",
+          "2026-12-06"
+        ]
+      ],
+      "source_hash": "d9e2d457b2355e838f414b59d5f19de9838e10c80d160fb5a016c2c9b38c0cda",
+      "modified_at": "20261205T142951Z",
+      "status": "CONFIRMED",
+      "location": "San Miniato (PI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Curiosando e Riciclando",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pt/buggiano/curiosando-e-riciclando.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-06",
+          "2026-12-06"
+        ]
+      ],
+      "source_hash": "f4b415ade673aeaaf096f78491f8172171f1a1e23149ad6f8e1a07836df57468",
+      "modified_at": "20261205T142951Z",
+      "status": "CONFIRMED",
+      "location": "Buggiano (PT), Toscana, Italia",
       "note": ""
     },
     {
@@ -6900,6 +6976,22 @@
       ],
       "note": "",
       "source_hash": "e32a422737f478c3c343aee394f92d8fe6b91bff6dc2706116897edb1eb7d32e"
+    },
+    {
+      "name": "Dicembrigia",
+      "url": "https://www.sagretoscane.com/rassegne/ar/castiglion-fiorentino/dicembrigia.html",
+      "category": "Eventi enogastronomici",
+      "periods": [
+        [
+          "2026-12-08",
+          "2026-12-08"
+        ]
+      ],
+      "source_hash": "9985726f8d7d0c93c950d83b546b892ebc550dc16fa3a3baea19467d5f445ee2",
+      "modified_at": "20261205T142951Z",
+      "status": "CONFIRMED",
+      "location": "Castiglion Fiorentino (AR), Toscana, Italia",
+      "note": ""
     },
     {
       "name": "Sagra della Ciaccia Fritta",
@@ -7254,6 +7346,22 @@
       "note": ""
     },
     {
+      "name": "Prato Antiquaria",
+      "url": "https://www.sagretoscane.com/fiere-mercati/po/prato/prato-antiquaria.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-13",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "e8af5f2e7a8a656c644105ba1eaee2a1d6db631ef0aaf6a79dfaf4f928655d7b",
+      "modified_at": "20261205T142951Z",
+      "status": "CONFIRMED",
+      "location": "Prato (PO), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Sagra della Polenta e del Cinghiale",
       "url": "https://www.sagretoscane.com/sagre/pt/pistoia/sagra-della-polenta-e-del-cinghiale-pistoia.html",
       "category": "Sagre gastronomiche",
@@ -7267,6 +7375,38 @@
       "modified_at": "20261201T235951Z",
       "status": "CONFIRMED",
       "location": "Pistoia (PT), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Ognissanti in Festa",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/ognissanti-in-festa.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-18",
+          "2026-12-19"
+        ]
+      ],
+      "source_hash": "418a4070d05584ea44d2bf6b2d0ef9c8bd8c187f37dcb55537b1d7a3c36a4be5",
+      "modified_at": "20261205T142951Z",
+      "status": "CONFIRMED",
+      "location": "Firenze (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Il Villaggio di Babbo Natale",
+      "url": "https://www.sagretoscane.com/feste/pi/castellina-marittima/il-villaggio-di-babbo-natale-castellina.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-19",
+          "2026-12-19"
+        ]
+      ],
+      "source_hash": "9eb2deec4f68776622dd9cda217fb42d446a5a844e19fa8fb1d58d944fadd063",
+      "modified_at": "20261205T142951Z",
+      "status": "CONFIRMED",
+      "location": "Castellina Marittima (PI), Toscana, Italia",
       "note": ""
     },
     {
@@ -7333,6 +7473,22 @@
       "modified_at": "20261117T143900Z",
       "status": "CONFIRMED",
       "location": "Lucignano (AR), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Sapori & Colori",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/fiesole/sapori-colori.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-20",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "d5d0e17c40c1ed94c6837b80112e1db91c627769b1ec4579f2746ddf76e1a5d9",
+      "modified_at": "20261205T142951Z",
+      "status": "CONFIRMED",
+      "location": "Fiesole (FI), Toscana, Italia",
       "note": ""
     },
     {
@@ -7418,5 +7574,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261204T060541Z"
+  "updated_at": "20261205T142951Z"
 }

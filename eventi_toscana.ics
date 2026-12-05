@@ -4,7 +4,7 @@ PRODID:-//jazia//Eventi Toscana - calendario non ufficiale//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Eventi in Toscana
-X-WR-CALDESC:Ultima modifica dati: 2026-12-04. Fonte: SagreToscane.com. Cal
+X-WR-CALDESC:Ultima modifica dati: 2026-12-05. Fonte: SagreToscane.com. Cal
  endario non ufficiale.
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
@@ -5915,25 +5915,6 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
-UID:78fb5509ef0fe3297e8881252a3cb22c@sagre-toscana.jazia
-DTSTAMP:20261101T115417Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-SUMMARY;LANGUAGE=it:Curiosando e Riciclando
-LOCATION:Buggiano (PT)\, Toscana\, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/pt/buggiano/curiosando-e-riciclando.h
- tml\nLe date indicano i giorni della manifestazione\, non un’apertura di
-  24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sch
- eda originale.
-URL:https://www.sagretoscane.com/fiere-mercati/pt/buggiano/curiosando-e-ric
- iclando.html
-CATEGORIES:Fiere e Mercati
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
 UID:a36e62e35d9add417ea33822739e41ce@sagre-toscana.jazia
 DTSTAMP:20261012T131831Z
 DTSTART;VALUE=DATE:20261101
@@ -6668,25 +6649,6 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  cheda originale.
 URL:https://www.sagretoscane.com/fiere-mercati/fi/impruneta/bio-mercatino-m
  angiasano.html
-CATEGORIES:Fiere e Mercati
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
-UID:afa413d6ce655a13e4b12915d8267363@sagre-toscana.jazia
-DTSTAMP:20261030T112757Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY;LANGUAGE=it:Prato Antiquaria
-LOCATION:Prato (PO)\, Toscana\, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/po/prato/prato-antiquaria.html\nLe da
- te indicano i giorni della manifestazione\, non un’apertura di 24 ore. V
- erificare orari\, prenotazioni ed eventuali variazioni nella scheda origin
- ale.
-URL:https://www.sagretoscane.com/fiere-mercati/po/prato/prato-antiquaria.ht
- ml
 CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -7653,25 +7615,6 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
 URL:https://www.sagretoscane.com/rassegne/pt/monsummano/mont-olio-montevett
  olini.html
 CATEGORIES:Eventi enogastronomici
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
-UID:7856c84b9603e51357e271ebc13258a2@sagre-toscana.jazia
-DTSTAMP:20261030T112757Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY;LANGUAGE=it:Collezionare in Dalmazia
-LOCATION:Piazza Dalmazia\, Firenze (FI)\, Toscana\, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/fi/firenze/collezionare-in-dalmazia.h
- tml\nLe date indicano i giorni della manifestazione\, non un’apertura di
-  24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sch
- eda originale.
-URL:https://www.sagretoscane.com/fiere-mercati/fi/firenze/collezionare-in-d
- almazia.html
-CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -8790,6 +8733,44 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:119e57da379a399b68f218c5e3bbd282@sagre-toscana.jazia
+DTSTAMP:20261205T142951Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY;LANGUAGE=it:Mercatini di natale
+LOCATION:Seravezza (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/lu/seravezza/il-villaggio-di-babbo-na
+ tale.html\nLe date indicano i giorni della manifestazione\, non un’apert
+ ura di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nel
+ la scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/lu/seravezza/il-villaggio-di
+ -babbo-natale.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:6140af9baaeae5542c6797138d536a6c@sagre-toscana.jazia
+DTSTAMP:20261205T142951Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY;LANGUAGE=it:Mercatini di natale
+LOCATION:Seravezza (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/lu/seravezza/il-villaggio-di-babbo-na
+ tale.html\nLe date indicano i giorni della manifestazione\, non un’apert
+ ura di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nel
+ la scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/lu/seravezza/il-villaggio-di
+ -babbo-natale.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:87c7a2ac849c6f9cc7a88b8cbd7d9998@sagre-toscana.jazia
 DTSTAMP:20261130T170643Z
 DTSTART;VALUE=DATE:20261205
@@ -9076,6 +9057,44 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:8deb23c7899352dc0b451c168879be61@sagre-toscana.jazia
+DTSTAMP:20261205T142951Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261209
+SUMMARY;LANGUAGE=it:Festa dell'Amaretto Santacrocese
+LOCATION:Santa Croce sull'Arno (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/sagre/pi/santa-croce-sull-arno/festa-dell-amaretto-
+ santacrocese.html\nLe date indicano i giorni della manifestazione\, non un
+ ’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali variaz
+ ioni nella scheda originale.
+URL:https://www.sagretoscane.com/sagre/pi/santa-croce-sull-arno/festa-dell-
+ amaretto-santacrocese.html
+CATEGORIES:Sagre gastronomiche
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:29a8021393238616999f53d1950dff8d@sagre-toscana.jazia
+DTSTAMP:20261205T142951Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261227
+SUMMARY;LANGUAGE=it:Natale Biancoazzurro
+LOCATION:Castiglion Fiorentino (AR)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/ar/castiglion-fiorentino/natale-biancoazzurro
+ -castiglion-fiorentino.html\nLe date indicano i giorni della manifestazion
+ e\, non un’apertura di 24 ore. Verificare orari\, prenotazioni ed eventu
+ ali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/ar/castiglion-fiorentino/natale-bian
+ coazzurro-castiglion-fiorentino.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:dfb0d2557ad57688ec7abbcc3764232a@sagre-toscana.jazia
 DTSTAMP:20261123T161000Z
 DTSTART;VALUE=DATE:20261206
@@ -9221,6 +9240,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:2d3b6dceb28b83e3e03b29ed45fa32c8@sagre-toscana.jazia
+DTSTAMP:20261205T142951Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY;LANGUAGE=it:Collezionare in Dalmazia
+LOCATION:Piazza Dalmazia\, Firenze (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/fi/firenze/collezionare-in-dalmazia.h
+ tml\nLe date indicano i giorni della manifestazione\, non un’apertura di
+  24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sch
+ eda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/fi/firenze/collezionare-in-d
+ almazia.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:08067f3bc8f29582aad6dd195e9fb19e@sagre-toscana.jazia
 DTSTAMP:20261130T170643Z
 DTSTART;VALUE=DATE:20261206
@@ -9350,6 +9388,61 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  ariazioni nella scheda originale.
 URL:https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/mercati-della-
  terra-lunigiana-pontremoli.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:3cfe1622c716ba39d3894bd1e04b62b8@sagre-toscana.jazia
+DTSTAMP:20261205T142951Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY;LANGUAGE=it:Mercantico
+LOCATION:Cascina (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/pi/cascina/mercantico.html\nLe date i
+ ndicano i giorni della manifestazione\, non un’apertura di 24 ore. Verif
+ icare orari\, prenotazioni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/pi/cascina/mercantico.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:39e9a8cb7ca300a810f1216aeb62c734@sagre-toscana.jazia
+DTSTAMP:20261205T142951Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY;LANGUAGE=it:Mercatino del piccolo antiquariato e dell'artigianato
+LOCATION:San Miniato (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/pi/san-miniato/mercatino-piccolo-anti
+ quariato-e-artigianato-san-miniato.html\nLe date indicano i giorni della m
+ anifestazione\, non un’apertura di 24 ore. Verificare orari\, prenotazio
+ ni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/pi/san-miniato/mercatino-pic
+ colo-antiquariato-e-artigianato-san-miniato.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:22cafd0200117a9b74fc8f9caaaa90fd@sagre-toscana.jazia
+DTSTAMP:20261205T142951Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY;LANGUAGE=it:Curiosando e Riciclando
+LOCATION:Buggiano (PT)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/pt/buggiano/curiosando-e-riciclando.h
+ tml\nLe date indicano i giorni della manifestazione\, non un’apertura di
+  24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sch
+ eda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/pt/buggiano/curiosando-e-ric
+ iclando.html
 CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -9633,6 +9726,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
 URL:https://www.sagretoscane.com/fiere-mercati/si/buonconvento/l-angolo-del
  -collezionista-a-buonconvento.html
 CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:17b050d6c0041a98b938470e7bf85a4e@sagre-toscana.jazia
+DTSTAMP:20261205T142951Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY;LANGUAGE=it:Dicembrigia
+LOCATION:Castiglion Fiorentino (AR)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/rassegne/ar/castiglion-fiorentino/dicembrigia.html\
+ nLe date indicano i giorni della manifestazione\, non un’apertura di 24 
+ ore. Verificare orari\, prenotazioni ed eventuali variazioni nella scheda 
+ originale.
+URL:https://www.sagretoscane.com/rassegne/ar/castiglion-fiorentino/dicembri
+ gia.html
+CATEGORIES:Eventi enogastronomici
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -10054,6 +10166,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:dd86c0bbaff7de49af069c6e21f9c5c0@sagre-toscana.jazia
+DTSTAMP:20261205T142951Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY;LANGUAGE=it:Prato Antiquaria
+LOCATION:Prato (PO)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/po/prato/prato-antiquaria.html\nLe da
+ te indicano i giorni della manifestazione\, non un’apertura di 24 ore. V
+ erificare orari\, prenotazioni ed eventuali variazioni nella scheda origin
+ ale.
+URL:https://www.sagretoscane.com/fiere-mercati/po/prato/prato-antiquaria.ht
+ ml
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:ae5516314ea666ff08f3a3082c8a2e6f@sagre-toscana.jazia
 DTSTAMP:20261201T235951Z
 DTSTART;VALUE=DATE:20261213
@@ -10068,6 +10199,44 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
 URL:https://www.sagretoscane.com/sagre/pt/pistoia/sagra-della-polenta-e-del
  -cinghiale-pistoia.html
 CATEGORIES:Sagre gastronomiche
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:f69bd6bb9df3bdae685afeb5dd4c1d49@sagre-toscana.jazia
+DTSTAMP:20261205T142951Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY;LANGUAGE=it:Ognissanti in Festa
+LOCATION:Firenze (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/fi/firenze/ognissanti-in-festa.html\n
+ Le date indicano i giorni della manifestazione\, non un’apertura di 24 o
+ re. Verificare orari\, prenotazioni ed eventuali variazioni nella scheda o
+ riginale.
+URL:https://www.sagretoscane.com/fiere-mercati/fi/firenze/ognissanti-in-fes
+ ta.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:2b6ed53c71862df762383b1409115cd1@sagre-toscana.jazia
+DTSTAMP:20261205T142951Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY;LANGUAGE=it:Il Villaggio di Babbo Natale
+LOCATION:Castellina Marittima (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pi/castellina-marittima/il-villaggio-di-babbo
+ -natale-castellina.html\nLe date indicano i giorni della manifestazione\, 
+ non un’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali 
+ variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/pi/castellina-marittima/il-villaggio
+ -di-babbo-natale-castellina.html
+CATEGORIES:Feste e Folclore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -10143,6 +10312,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  ginale.
 URL:https://www.sagretoscane.com/fiere-mercati/ar/lucignano/fiera-del-ceppo
  .html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:8fe602cc446dfc8f8088a857ef47edff@sagre-toscana.jazia
+DTSTAMP:20261205T142951Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY;LANGUAGE=it:Sapori & Colori
+LOCATION:Fiesole (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/fi/fiesole/sapori-colori.html\nLe dat
+ e indicano i giorni della manifestazione\, non un’apertura di 24 ore. Ve
+ rificare orari\, prenotazioni ed eventuali variazioni nella scheda origina
+ le.
+URL:https://www.sagretoscane.com/fiere-mercati/fi/fiesole/sapori-colori.htm
+ l
 CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
