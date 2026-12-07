@@ -4,7 +4,7 @@ PRODID:-//jazia//Eventi Toscana - calendario non ufficiale//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Eventi in Toscana
-X-WR-CALDESC:Ultima modifica dati: 2026-12-06. Fonte: SagreToscane.com. Cal
+X-WR-CALDESC:Ultima modifica dati: 2026-12-07. Fonte: SagreToscane.com. Cal
  endario non ufficiale.
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
@@ -9826,6 +9826,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:fa542fb269ee0ea98f22a77544c4aaf1@sagre-toscana.jazia
+DTSTAMP:20261207T171403Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+SUMMARY;LANGUAGE=it:Natale a Valiano
+LOCATION:Montepulciano (SI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/si/montepulciano/natale-a-valiano.html\nLe da
+ te indicano i giorni della manifestazione\, non un’apertura di 24 ore. V
+ erificare orari\, prenotazioni ed eventuali variazioni nella scheda origin
+ ale.
+URL:https://www.sagretoscane.com/feste/si/montepulciano/natale-a-valiano.ht
+ ml
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:1a551ac153ffe151d06933fa959949a5@sagre-toscana.jazia
 DTSTAMP:20261126T152720Z
 DTSTART;VALUE=DATE:20261212
@@ -10185,6 +10204,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:536bc94bc77f37216c9aaccfd4d76954@sagre-toscana.jazia
+DTSTAMP:20261207T171403Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY;LANGUAGE=it:Il Mercatino da Forte dei Marmi
+LOCATION:Colle di Val d'Elsa (SI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/si/colle-val-d-elsa/mercatino-da-fort
+ e-dei-marmi-colle-di-val-d-elsa.html\nLe date indicano i giorni della mani
+ festazione\, non un’apertura di 24 ore. Verificare orari\, prenotazioni 
+ ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/si/colle-val-d-elsa/mercatin
+ o-da-forte-dei-marmi-colle-di-val-d-elsa.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:ae5516314ea666ff08f3a3082c8a2e6f@sagre-toscana.jazia
 DTSTAMP:20261201T235951Z
 DTSTART;VALUE=DATE:20261213
@@ -10407,6 +10445,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  iginale.
 URL:https://www.sagretoscane.com/feste/si/sinalunga/presepe-vivente-recitat
  o.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:56391ab8c16ca9b692ca9339bd1da583@sagre-toscana.jazia
+DTSTAMP:20261207T171403Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY;LANGUAGE=it:Presepe Vivente all'Abbazia di San Galgano
+LOCATION:Chiusdino (SI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/si/chiusdino/presepe-vivente-abbazia-di-san-g
+ algano.html\nLe date indicano i giorni della manifestazione\, non un’ape
+ rtura di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni n
+ ella scheda originale.
+URL:https://www.sagretoscane.com/feste/si/chiusdino/presepe-vivente-abbazia
+ -di-san-galgano.html
 CATEGORIES:Feste e Folclore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

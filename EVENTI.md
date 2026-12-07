@@ -1,6 +1,6 @@
 # Elenco degli appuntamenti
 
-Ultima modifica dati: 2026-12-06. 437 manifestazioni, 547 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
+Ultima modifica dati: 2026-12-07. 440 manifestazioni, 550 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
 
 | Evento | Dal | Al | Luogo | Stato |
 |---|---|---|---|---|
@@ -519,6 +519,7 @@ Ultima modifica dati: 2026-12-06. 437 manifestazioni, 547 appuntamenti/periodi. 
 | [Sagra della Polenta Dolce e del Baldino](https://www.sagretoscane.com/sagre/ar/talla/sagra-della-polenta-dolce-e-del-baldino.html) | 08/12/2026 | 08/12/2026 | Talla (AR), Toscana, Italia |  |
 | [Natale per File](https://www.sagretoscane.com/fiere-mercati/fi/firenze/natale-per-file.html) | 11/12/2026 | 13/12/2026 | Firenze (FI), Toscana, Italia |  |
 | [Natale a Serra](https://www.sagretoscane.com/feste/pt/marliana/natale-a-serra-pistoiese.html) | 12/12/2026 | 12/12/2026 | Marliana (PT), Toscana, Italia |  |
+| [Natale a Valiano](https://www.sagretoscane.com/feste/si/montepulciano/natale-a-valiano.html) | 12/12/2026 | 13/12/2026 | Montepulciano (SI), Toscana, Italia |  |
 | [Chi Cerca Trova - Mercato Svuotacantine](https://www.sagretoscane.com/fiere-mercati/fi/firenze/chi-cerca-trova-mercato-svuotacantine-firenze.html) | 12/12/2026 | 12/12/2026 | Firenze (FI), Toscana, Italia |  |
 | [Magia di Natale a San Casciano Val di Pesa](https://www.sagretoscane.com/fiere-mercati/fi/san-casciano-in-val-di-pesa/magia-di-natale-san-casciano-val-di-pesa.html) | 12/12/2026 | 13/12/2026 | San Casciano in Val di Pesa (FI), Toscana, Italia |  |
 | [Mercatini di Natale](https://www.sagretoscane.com/fiere-mercati/lu/castiglione-di-garfagnana/mercatini-di-natale-castiglione-di-garfagnana.html) | 12/12/2026 | 12/12/2026 | Castiglione di Garfagnana (LU), Toscana, Italia |  |
@@ -538,6 +539,7 @@ Ultima modifica dati: 2026-12-06. 437 manifestazioni, 547 appuntamenti/periodi. 
 | [Mercatini di Natale](https://www.sagretoscane.com/fiere-mercati/pi/guardistallo/natalissimo.html) | 13/12/2026 | 13/12/2026 | Guardistallo (PI), Toscana, Italia |  |
 | [Mercatino del Collezionismo](https://www.sagretoscane.com/fiere-mercati/pi/vicopisano/mercatino-del-collezionismo-vicopisano.html) | 13/12/2026 | 13/12/2026 | Vicopisano (PI), Toscana, Italia |  |
 | [Prato Antiquaria](https://www.sagretoscane.com/fiere-mercati/po/prato/prato-antiquaria.html) | 13/12/2026 | 13/12/2026 | Prato (PO), Toscana, Italia |  |
+| [Il Mercatino da Forte dei Marmi](https://www.sagretoscane.com/fiere-mercati/si/colle-val-d-elsa/mercatino-da-forte-dei-marmi-colle-di-val-d-elsa.html) | 13/12/2026 | 13/12/2026 | Colle di Val d'Elsa (SI), Toscana, Italia |  |
 | [Sagra della Polenta e del Cinghiale](https://www.sagretoscane.com/sagre/pt/pistoia/sagra-della-polenta-e-del-cinghiale-pistoia.html) | 13/12/2026 | 13/12/2026 | Pistoia (PT), Toscana, Italia |  |
 | [Ognissanti in Festa](https://www.sagretoscane.com/fiere-mercati/fi/firenze/ognissanti-in-festa.html) | 18/12/2026 | 19/12/2026 | Firenze (FI), Toscana, Italia |  |
 | [Il Villaggio di Babbo Natale](https://www.sagretoscane.com/feste/pi/castellina-marittima/il-villaggio-di-babbo-natale-castellina.html) | 19/12/2026 | 19/12/2026 | Castellina Marittima (PI), Toscana, Italia |  |
@@ -550,4 +552,5 @@ Ultima modifica dati: 2026-12-06. 437 manifestazioni, 547 appuntamenti/periodi. 
 | [Lugnano in soffitta](https://www.sagretoscane.com/fiere-mercati/pi/vicopisano/lugnano-in-soffitta.html) | 20/12/2026 | 20/12/2026 | Vicopisano (PI), Toscana, Italia |  |
 | [L'Angolo del Collezionista a Siena](https://www.sagretoscane.com/fiere-mercati/si/siena/l-angolo-del-collezionista-siena.html) | 20/12/2026 | 20/12/2026 | Piazza del Mercato, Siena (SI), Toscana, Italia |  |
 | [Presepe Vivente Recitato](https://www.sagretoscane.com/feste/si/sinalunga/presepe-vivente-recitato.html) | 26/12/2026 | 27/12/2026 | Sinalunga (SI), Toscana, Italia |  |
+| [Presepe Vivente all'Abbazia di San Galgano](https://www.sagretoscane.com/feste/si/chiusdino/presepe-vivente-abbazia-di-san-galgano.html) | 27/12/2026 | 27/12/2026 | Chiusdino (SI), Toscana, Italia |  |
 | [La Befana parte da Regnano](https://www.sagretoscane.com/feste/ms/casola-in-lunigiana/la-befana-parte-da-regnano.html) | 03/01/2027 | 03/01/2027 | Casola in Lunigiana (MS), Toscana, Italia |  |

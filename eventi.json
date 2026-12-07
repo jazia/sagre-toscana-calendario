@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-06",
+  "extracted_at": "2026-12-07",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -52,15 +52,7 @@
     },
     {
       "page": 13,
-      "count": 10
-    },
-    {
-      "page": 14,
-      "count": 10
-    },
-    {
-      "page": 15,
-      "count": 9
+      "count": 6
     }
   ],
   "events": [
@@ -7054,6 +7046,22 @@
       "note": ""
     },
     {
+      "name": "Natale a Valiano",
+      "url": "https://www.sagretoscane.com/feste/si/montepulciano/natale-a-valiano.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-12",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "db76d667abe7ddbcd06c601cf78f16216e4af2d2b12fd9e0bfb2e2bd728d1268",
+      "modified_at": "20261207T171403Z",
+      "status": "CONFIRMED",
+      "location": "Montepulciano (SI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Chi Cerca Trova - Mercato Svuotacantine",
       "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/chi-cerca-trova-mercato-svuotacantine-firenze.html",
       "category": "Fiere e Mercati",
@@ -7358,6 +7366,22 @@
       "note": ""
     },
     {
+      "name": "Il Mercatino da Forte dei Marmi",
+      "url": "https://www.sagretoscane.com/fiere-mercati/si/colle-val-d-elsa/mercatino-da-forte-dei-marmi-colle-di-val-d-elsa.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-13",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "02be4387a376f631e49bab9aad002e9c26fbd03101a5d556b787758bd02699e7",
+      "modified_at": "20261207T171403Z",
+      "status": "CONFIRMED",
+      "location": "Colle di Val d'Elsa (SI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Sagra della Polenta e del Cinghiale",
       "url": "https://www.sagretoscane.com/sagre/pt/pistoia/sagra-della-polenta-e-del-cinghiale-pistoia.html",
       "category": "Sagre gastronomiche",
@@ -7554,6 +7578,22 @@
       "note": ""
     },
     {
+      "name": "Presepe Vivente all'Abbazia di San Galgano",
+      "url": "https://www.sagretoscane.com/feste/si/chiusdino/presepe-vivente-abbazia-di-san-galgano.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-27",
+          "2026-12-27"
+        ]
+      ],
+      "source_hash": "1c908634263ec0aaadf57004f6d6aa62739140db5ca06c81d4e33e7197dd0dfd",
+      "modified_at": "20261207T171403Z",
+      "status": "CONFIRMED",
+      "location": "Chiusdino (SI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "La Befana parte da Regnano",
       "url": "https://www.sagretoscane.com/feste/ms/casola-in-lunigiana/la-befana-parte-da-regnano.html",
       "category": "Feste e Folclore",
@@ -7570,5 +7610,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261206T143119Z"
+  "updated_at": "20261207T171403Z"
 }
