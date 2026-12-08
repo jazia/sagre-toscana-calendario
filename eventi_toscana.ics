@@ -4,7 +4,7 @@ PRODID:-//jazia//Eventi Toscana - calendario non ufficiale//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Eventi in Toscana
-X-WR-CALDESC:Ultima modifica dati: 2026-12-07. Fonte: SagreToscane.com. Cal
+X-WR-CALDESC:Ultima modifica dati: 2026-12-08. Fonte: SagreToscane.com. Cal
  endario non ufficiale.
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
@@ -7054,25 +7054,6 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
-UID:95b9c20f4bb8b8d5f4b344976693a4e1@sagre-toscana.jazia
-DTSTAMP:20261112T135225Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261115
-SUMMARY;LANGUAGE=it:Brocantage 3.0
-LOCATION:Livorno (LI)\, Toscana\, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/li/livorno/brocantage-a-porta-a-mare.
- html\nLe date indicano i giorni della manifestazione\, non un’apertura d
- i 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sc
- heda originale.
-URL:https://www.sagretoscane.com/fiere-mercati/li/livorno/brocantage-a-port
- a-a-mare.html
-CATEGORIES:Fiere e Mercati
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
 UID:fe953b1103c6852890bc89f2ec3f1fa0@sagre-toscana.jazia
 DTSTAMP:20261029T113616Z
 DTSTART;VALUE=DATE:20261114
@@ -9674,6 +9655,44 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:e04495028046fe3cd5d2bd6e5a8c0994@sagre-toscana.jazia
+DTSTAMP:20261208T165318Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY;LANGUAGE=it:Brocantage
+LOCATION:Livorno (LI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/li/livorno/brocantage-a-porta-a-mare.
+ html\nLe date indicano i giorni della manifestazione\, non un’apertura d
+ i 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sc
+ heda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/li/livorno/brocantage-a-port
+ a-a-mare.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:5a89426847965fd550ceceab7e93885d@sagre-toscana.jazia
+DTSTAMP:20261208T165318Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY;LANGUAGE=it:Brocantage
+LOCATION:Livorno (LI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/li/livorno/brocantage-a-porta-a-mare.
+ html\nLe date indicano i giorni della manifestazione\, non un’apertura d
+ i 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sc
+ heda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/li/livorno/brocantage-a-port
+ a-a-mare.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:927a09b6794a3cb1c4b614e92c66ee85@sagre-toscana.jazia
 DTSTAMP:20261126T152720Z
 DTSTART;VALUE=DATE:20261208
@@ -9802,6 +9821,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
 URL:https://www.sagretoscane.com/fiere-mercati/fi/firenze/natale-per-file.h
  tml
 CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:1b3a04fb6bca841f30f00ff7db326e52@sagre-toscana.jazia
+DTSTAMP:20261208T165318Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+SUMMARY;LANGUAGE=it:Bico Winter Edition
+LOCATION:Cetona (SI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/sagre/si/cetona/bico-winter-edition-cetona.html\nLe
+  date indicano i giorni della manifestazione\, non un’apertura di 24 ore
+ . Verificare orari\, prenotazioni ed eventuali variazioni nella scheda ori
+ ginale.
+URL:https://www.sagretoscane.com/sagre/si/cetona/bico-winter-edition-cetona
+ .html
+CATEGORIES:Sagre gastronomiche
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC

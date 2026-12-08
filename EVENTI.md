@@ -1,6 +1,6 @@
 # Elenco degli appuntamenti
 
-Ultima modifica dati: 2026-12-07. 440 manifestazioni, 550 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
+Ultima modifica dati: 2026-12-08. 441 manifestazioni, 552 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
 
 | Evento | Dal | Al | Luogo | Stato |
 |---|---|---|---|---|
@@ -372,7 +372,6 @@ Ultima modifica dati: 2026-12-07. 440 manifestazioni, 550 appuntamenti/periodi. 
 | [Fiera del Vinile, del Fumetto e delle Carte da gioco](https://www.sagretoscane.com/fiere-mercati/ar/arezzo/fiera-del-vinile-del-fumetto-e-collezionismo.html) | 14/11/2026 | 15/11/2026 | Arezzo (AR), Toscana, Italia |  |
 | [Hand Made MMXXVI – Le Eccellenze Artigiane](https://www.sagretoscane.com/fiere-mercati/fi/firenze/hand-made-mmxxiiiv.html) | 14/11/2026 | 15/11/2026 | Firenze (FI), Toscana, Italia |  |
 | [Mercatino Vintage di AIL Firenze](https://www.sagretoscane.com/fiere-mercati/fi/firenze/mercatino-vintage-di-ail-firenze.html) | 14/11/2026 | 15/11/2026 | Firenze (FI), Toscana, Italia |  |
-| [Brocantage 3.0](https://www.sagretoscane.com/fiere-mercati/li/livorno/brocantage-a-porta-a-mare.html) | 14/11/2026 | 14/11/2026 | Livorno (LI), Toscana, Italia |  |
 | [Vintage Fest Pisa](https://www.sagretoscane.com/fiere-mercati/pi/pisa/pisa-vintage.html) | 14/11/2026 | 15/11/2026 | Pisa (PI), Toscana, Italia |  |
 | [Il Mercatino da Forte dei Marmi](https://www.sagretoscane.com/fiere-mercati/si/monteroni-darbia/mercatino-da-forte-dei-marmi-monteroni-d-arbia.html) | 14/11/2026 | 14/11/2026 | Monteroni dʼArbia (SI), Toscana, Italia |  |
 | [Prim.Olio](https://www.sagretoscane.com/rassegne/fi/bagno-a-ripoli/prim-olio.html) | 14/11/2026 | 15/11/2026 | Bagno a Ripoli (FI), Toscana, Italia |  |
@@ -511,6 +510,8 @@ Ultima modifica dati: 2026-12-07. 440 manifestazioni, 550 appuntamenti/periodi. 
 | [Mostra Scambio di cose vecchie e usate](https://www.sagretoscane.com/fiere-mercati/ar/castiglion-fiorentino/mostra-scambio-di-cose-vecchie-e-usate.html) | 08/12/2026 | 08/12/2026 | Castiglion Fiorentino (AR), Toscana, Italia |  |
 | [Fierucola dell'Immacolata](https://www.sagretoscane.com/fiere-mercati/fi/firenze/fierucola-di-santissima-annunziata.html) | 08/12/2026 | 08/12/2026 | Firenze (FI), Toscana, Italia |  |
 | [I Mercatini di Natale al Circolino](https://www.sagretoscane.com/fiere-mercati/fi/signa/i-mercatini-di-natale-al-circolino.html) | 08/12/2026 | 08/12/2026 | Signa (FI), Toscana, Italia |  |
+| [Brocantage](https://www.sagretoscane.com/fiere-mercati/li/livorno/brocantage-a-porta-a-mare.html) | 08/12/2026 | 08/12/2026 | Livorno (LI), Toscana, Italia |  |
+| [Brocantage](https://www.sagretoscane.com/fiere-mercati/li/livorno/brocantage-a-porta-a-mare.html) | 12/12/2026 | 12/12/2026 | Livorno (LI), Toscana, Italia |  |
 | [Mercatino di Natale](https://www.sagretoscane.com/fiere-mercati/pi/casale-marittimo/mercatini-di-natale-casale-marittimo.html) | 08/12/2026 | 08/12/2026 | Casale Marittimo (PI), Toscana, Italia |  |
 | [Natale a San Baronto](https://www.sagretoscane.com/fiere-mercati/pt/lamporecchio/natale-a-san-baronto.html) | 08/12/2026 | 08/12/2026 | Lamporecchio (PT), Toscana, Italia |  |
 | [L'Angolo del Collezionista a Buonconvento](https://www.sagretoscane.com/fiere-mercati/si/buonconvento/l-angolo-del-collezionista-a-buonconvento.html) | 08/12/2026 | 08/12/2026 | Buonconvento (SI), Toscana, Italia |  |
@@ -518,6 +519,7 @@ Ultima modifica dati: 2026-12-07. 440 manifestazioni, 550 appuntamenti/periodi. 
 | [Sagra della Ciaccia Fritta](https://www.sagretoscane.com/sagre/ar/cortona/sagra-della-ciaccia-fritta.html) | 08/12/2026 | 08/12/2026 | Cortona (AR), Toscana, Italia |  |
 | [Sagra della Polenta Dolce e del Baldino](https://www.sagretoscane.com/sagre/ar/talla/sagra-della-polenta-dolce-e-del-baldino.html) | 08/12/2026 | 08/12/2026 | Talla (AR), Toscana, Italia |  |
 | [Natale per File](https://www.sagretoscane.com/fiere-mercati/fi/firenze/natale-per-file.html) | 11/12/2026 | 13/12/2026 | Firenze (FI), Toscana, Italia |  |
+| [Bico Winter Edition](https://www.sagretoscane.com/sagre/si/cetona/bico-winter-edition-cetona.html) | 11/12/2026 | 13/12/2026 | Cetona (SI), Toscana, Italia |  |
 | [Natale a Serra](https://www.sagretoscane.com/feste/pt/marliana/natale-a-serra-pistoiese.html) | 12/12/2026 | 12/12/2026 | Marliana (PT), Toscana, Italia |  |
 | [Natale a Valiano](https://www.sagretoscane.com/feste/si/montepulciano/natale-a-valiano.html) | 12/12/2026 | 13/12/2026 | Montepulciano (SI), Toscana, Italia |  |
 | [Chi Cerca Trova - Mercato Svuotacantine](https://www.sagretoscane.com/fiere-mercati/fi/firenze/chi-cerca-trova-mercato-svuotacantine-firenze.html) | 12/12/2026 | 12/12/2026 | Firenze (FI), Toscana, Italia |  |
