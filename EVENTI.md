@@ -1,6 +1,6 @@
 # Elenco degli appuntamenti
 
-Ultima modifica dati: 2026-12-08. 441 manifestazioni, 552 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
+Ultima modifica dati: 2026-12-09. 447 manifestazioni, 558 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
 
 | Evento | Dal | Al | Luogo | Stato |
 |---|---|---|---|---|
@@ -350,7 +350,6 @@ Ultima modifica dati: 2026-12-08. 441 manifestazioni, 552 appuntamenti/periodi. 
 | [Fiera d'Autunno a Camucia](https://www.sagretoscane.com/fiere-mercati/ar/cortona/fiera-d-autunno-camucia.html) | 08/11/2026 | 08/11/2026 | Cortona (AR), Toscana, Italia |  |
 | [Il Mercato del Forte 2.0.](https://www.sagretoscane.com/fiere-mercati/fi/bagno-a-ripoli/il-mercato-del-forte-bagno-a-ripoli.html) | 08/11/2026 | 08/11/2026 | Bagno a Ripoli (FI), Toscana, Italia |  |
 | [Empolissima d'Inverno](https://www.sagretoscane.com/fiere-mercati/fi/empoli/empolissima-d-inverno.html) | 08/11/2026 | 08/11/2026 | Empoli (FI), Toscana, Italia |  |
-| [Bio Mercato Mangiasano](https://www.sagretoscane.com/fiere-mercati/fi/impruneta/bio-mercatino-mangiasano.html) | 08/11/2026 | 08/11/2026 | Impruneta (FI), Toscana, Italia |  |
 | [Fiera di San Leonardo](https://www.sagretoscane.com/fiere-mercati/si/torrita-di-siena/fiera-di-san-leonardo.html) | 08/11/2026 | 08/11/2026 | Torrita di Siena (SI), Toscana, Italia |  |
 | [Oleum – L'olio di mare](https://www.sagretoscane.com/rassegne/li/san-vincenzo/oleum-l-olio-di-mare.html) | 08/11/2026 | 08/11/2026 | San Vincenzo (LI), Toscana, Italia |  |
 | [Casole DiVino](https://www.sagretoscane.com/rassegne/si/casole-delsa/casole-divino.html) | 08/11/2026 | 08/11/2026 | Casole dʼElsa (SI), Toscana, Italia |  |
@@ -534,9 +533,13 @@ Ultima modifica dati: 2026-12-08. 441 manifestazioni, 552 appuntamenti/periodi. 
 | [Festa di Natale a Montopoli](https://www.sagretoscane.com/feste/pi/montopoli-in-val-darno/festa-di-natale-a-montopoli.html) | 13/12/2026 | 13/12/2026 | Montopoli in Val dʼArno (PI), Toscana, Italia |  |
 | [Merry Palaia](https://www.sagretoscane.com/feste/pi/palaia/merry-palaia.html) | 13/12/2026 | 13/12/2026 | Palaia (PI), Toscana, Italia |  |
 | [Presepe Vivente](https://www.sagretoscane.com/feste/pi/santa-maria-a-monte/presepe-vivente-santa-maria-a-monte.html) | 13/12/2026 | 13/12/2026 | Santa Maria a Monte (PI), Toscana, Italia |  |
+| [Boboli Christmas](https://www.sagretoscane.com/fiere-mercati/fi/firenze/boboli-christmas-firenze.html) | 13/12/2026 | 13/12/2026 | Firenze (FI), Toscana, Italia |  |
+| [Bio Mercato Mangiasano](https://www.sagretoscane.com/fiere-mercati/fi/impruneta/bio-mercatino-mangiasano.html) | 13/12/2026 | 13/12/2026 | Impruneta (FI), Toscana, Italia |  |
 | [Mercatini di Natale](https://www.sagretoscane.com/fiere-mercati/gr/gavorrano/mercatini-di-natale-gavorrano.html) | 13/12/2026 | 13/12/2026 | Gavorrano (GR), Toscana, Italia |  |
 | [Mercatino Natalizio - Natale tra le Vie di Altopascio](https://www.sagretoscane.com/fiere-mercati/lu/altopascio/mercatino-natale-altopascio.html) | 13/12/2026 | 13/12/2026 | Altopascio (LU), Toscana, Italia |  |
 | [Mercatino di Natale](https://www.sagretoscane.com/fiere-mercati/lu/barga/mercatino-di-natale-mologno.html) | 13/12/2026 | 13/12/2026 | Barga (LU), Toscana, Italia |  |
+| [Un po' di tutto](https://www.sagretoscane.com/fiere-mercati/lu/capannori/mercatino-del-riuso-lammari.html) | 13/12/2026 | 13/12/2026 | Capannori (LU), Toscana, Italia |  |
+| [Mercatino del riuso a Porcari](https://www.sagretoscane.com/fiere-mercati/lu/porcari/fiera-del-riuso-porcari.html) | 13/12/2026 | 13/12/2026 | Porcari (LU), Toscana, Italia |  |
 | [Mercatini di Natale](https://www.sagretoscane.com/fiere-mercati/ms/filattiera/mercatini-di-natale-filattiera.html) | 13/12/2026 | 13/12/2026 | Filattiera (MS), Toscana, Italia |  |
 | [Mercatini di Natale](https://www.sagretoscane.com/fiere-mercati/pi/guardistallo/natalissimo.html) | 13/12/2026 | 13/12/2026 | Guardistallo (PI), Toscana, Italia |  |
 | [Mercatino del Collezionismo](https://www.sagretoscane.com/fiere-mercati/pi/vicopisano/mercatino-del-collezionismo-vicopisano.html) | 13/12/2026 | 13/12/2026 | Vicopisano (PI), Toscana, Italia |  |
@@ -548,11 +551,14 @@ Ultima modifica dati: 2026-12-08. 441 manifestazioni, 552 appuntamenti/periodi. 
 | [Natale alle Finestre](https://www.sagretoscane.com/feste/si/sinalunga/natale-alle-finestre.html) | 19/12/2026 | 19/12/2026 | Sinalunga (SI), Toscana, Italia |  |
 | [Florence Cards Show](https://www.sagretoscane.com/fiere-mercati/fi/firenze/florence-cards-show.html) | 19/12/2026 | 20/12/2026 | Firenze (FI), Toscana, Italia |  |
 | [L'Angolo del Collezionista a Grosseto](https://www.sagretoscane.com/fiere-mercati/gr/grosseto/l-angolo-del-collezionista-grosseto.html) | 19/12/2026 | 19/12/2026 | Grosseto (GR), Toscana, Italia |  |
+| [Un Natale nel Medioevo](https://www.sagretoscane.com/feste/lu/fabbriche-di-vergemoli/un-natale-nel-medioevo-fabbriche-di-vallico.html) | 20/12/2026 | 20/12/2026 | Fabbriche di Vergemoli (LU), Toscana, Italia |  |
 | [Antica fiera del Ceppo](https://www.sagretoscane.com/fiere-mercati/ar/lucignano/fiera-del-ceppo.html) | 20/12/2026 | 20/12/2026 | Lucignano (AR), Toscana, Italia |  |
 | [Sapori & Colori](https://www.sagretoscane.com/fiere-mercati/fi/fiesole/sapori-colori.html) | 20/12/2026 | 20/12/2026 | Fiesole (FI), Toscana, Italia |  |
 | [Castiglioncello in Fiera](https://www.sagretoscane.com/fiere-mercati/li/rosignano-marittimo/castiglioncello-in-fiera.html) | 20/12/2026 | 20/12/2026 | Rosignano Marittimo (LI), Toscana, Italia |  |
 | [Lugnano in soffitta](https://www.sagretoscane.com/fiere-mercati/pi/vicopisano/lugnano-in-soffitta.html) | 20/12/2026 | 20/12/2026 | Vicopisano (PI), Toscana, Italia |  |
 | [L'Angolo del Collezionista a Siena](https://www.sagretoscane.com/fiere-mercati/si/siena/l-angolo-del-collezionista-siena.html) | 20/12/2026 | 20/12/2026 | Piazza del Mercato, Siena (SI), Toscana, Italia |  |
+| [Presepe Vivente a Basati](https://www.sagretoscane.com/feste/lu/seravezza/presepe-vivente-basati.html) | 26/12/2026 | 27/12/2026 | Seravezza (LU), Toscana, Italia |  |
 | [Presepe Vivente Recitato](https://www.sagretoscane.com/feste/si/sinalunga/presepe-vivente-recitato.html) | 26/12/2026 | 27/12/2026 | Sinalunga (SI), Toscana, Italia |  |
+| [Presepe Vivente Medievale](https://www.sagretoscane.com/feste/lu/villa-basilica/presepe-vivente-medievale.html) | 27/12/2026 | 27/12/2026 | Villa Basilica (LU), Toscana, Italia |  |
 | [Presepe Vivente all'Abbazia di San Galgano](https://www.sagretoscane.com/feste/si/chiusdino/presepe-vivente-abbazia-di-san-galgano.html) | 27/12/2026 | 27/12/2026 | Chiusdino (SI), Toscana, Italia |  |
 | [La Befana parte da Regnano](https://www.sagretoscane.com/feste/ms/casola-in-lunigiana/la-befana-parte-da-regnano.html) | 03/01/2027 | 03/01/2027 | Casola in Lunigiana (MS), Toscana, Italia |  |

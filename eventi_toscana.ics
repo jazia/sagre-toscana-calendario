@@ -4,7 +4,7 @@ PRODID:-//jazia//Eventi Toscana - calendario non ufficiale//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Eventi in Toscana
-X-WR-CALDESC:Ultima modifica dati: 2026-12-08. Fonte: SagreToscane.com. Cal
+X-WR-CALDESC:Ultima modifica dati: 2026-12-09. Fonte: SagreToscane.com. Cal
  endario non ufficiale.
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
@@ -6636,25 +6636,6 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
-UID:67ac406a7e2e270959e9b25325abba55@sagre-toscana.jazia
-DTSTAMP:20261107T114826Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY;LANGUAGE=it:Bio Mercato Mangiasano
-LOCATION:Impruneta (FI)\, Toscana\, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/fi/impruneta/bio-mercatino-mangiasano
- .html\nLe date indicano i giorni della manifestazione\, non un’apertura 
- di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella s
- cheda originale.
-URL:https://www.sagretoscane.com/fiere-mercati/fi/impruneta/bio-mercatino-m
- angiasano.html
-CATEGORIES:Fiere e Mercati
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
 UID:c702fb6ad20e5e8844512a013b324d7e@sagre-toscana.jazia
 DTSTAMP:20261107T114826Z
 DTSTART;VALUE=DATE:20261108
@@ -10109,6 +10090,44 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:a8856f6a07647ccdfe9e2af0aba6b23f@sagre-toscana.jazia
+DTSTAMP:20261209T190625Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY;LANGUAGE=it:Boboli Christmas
+LOCATION:Firenze (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/fi/firenze/boboli-christmas-firenze.h
+ tml\nLe date indicano i giorni della manifestazione\, non un’apertura di
+  24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sch
+ eda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/fi/firenze/boboli-christmas-
+ firenze.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:49a8cc40bdfe080095227648ba91e288@sagre-toscana.jazia
+DTSTAMP:20261209T190625Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY;LANGUAGE=it:Bio Mercato Mangiasano
+LOCATION:Impruneta (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/fi/impruneta/bio-mercatino-mangiasano
+ .html\nLe date indicano i giorni della manifestazione\, non un’apertura 
+ di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella s
+ cheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/fi/impruneta/bio-mercatino-m
+ angiasano.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:10e81c6fe43941cc0f88df2728e93de4@sagre-toscana.jazia
 DTSTAMP:20261201T235951Z
 DTSTART;VALUE=DATE:20261213
@@ -10160,6 +10179,44 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  heda originale.
 URL:https://www.sagretoscane.com/fiere-mercati/lu/barga/mercatino-di-natale
  -mologno.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:0a4b0e59797ce3315da359ef1119ff2d@sagre-toscana.jazia
+DTSTAMP:20261209T190625Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY;LANGUAGE=it:Un po' di tutto
+LOCATION:Capannori (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/lu/capannori/mercatino-del-riuso-lamm
+ ari.html\nLe date indicano i giorni della manifestazione\, non un’apertu
+ ra di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nell
+ a scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/lu/capannori/mercatino-del-r
+ iuso-lammari.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:2f747501e40f99e862f432ccc151c46e@sagre-toscana.jazia
+DTSTAMP:20261209T190625Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY;LANGUAGE=it:Mercatino del riuso a Porcari
+LOCATION:Porcari (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/lu/porcari/fiera-del-riuso-porcari.ht
+ ml\nLe date indicano i giorni della manifestazione\, non un’apertura di 
+ 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sche
+ da originale.
+URL:https://www.sagretoscane.com/fiere-mercati/lu/porcari/fiera-del-riuso-p
+ orcari.html
 CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -10375,6 +10432,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:151e68615dec50e13d09e41606dc73c9@sagre-toscana.jazia
+DTSTAMP:20261209T190625Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY;LANGUAGE=it:Un Natale nel Medioevo
+LOCATION:Fabbriche di Vergemoli (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/lu/fabbriche-di-vergemoli/un-natale-nel-medio
+ evo-fabbriche-di-vallico.html\nLe date indicano i giorni della manifestazi
+ one\, non un’apertura di 24 ore. Verificare orari\, prenotazioni ed even
+ tuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/lu/fabbriche-di-vergemoli/un-natale-
+ nel-medioevo-fabbriche-di-vallico.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:1d412211a1e111d32c76b55088c253e3@sagre-toscana.jazia
 DTSTAMP:20261117T143900Z
 DTSTART;VALUE=DATE:20261220
@@ -10470,6 +10546,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:9935c175c402472f596d87bcc00e6935@sagre-toscana.jazia
+DTSTAMP:20261209T190625Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261228
+SUMMARY;LANGUAGE=it:Presepe Vivente a Basati
+LOCATION:Seravezza (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/lu/seravezza/presepe-vivente-basati.html\nLe 
+ date indicano i giorni della manifestazione\, non un’apertura di 24 ore.
+  Verificare orari\, prenotazioni ed eventuali variazioni nella scheda orig
+ inale.
+URL:https://www.sagretoscane.com/feste/lu/seravezza/presepe-vivente-basati.
+ html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:4b3e08183c2a9ae316e9d42538f6e6fa@sagre-toscana.jazia
 DTSTAMP:20261126T152720Z
 DTSTART;VALUE=DATE:20261226
@@ -10483,6 +10578,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  iginale.
 URL:https://www.sagretoscane.com/feste/si/sinalunga/presepe-vivente-recitat
  o.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:194df4781fcb287cf60ecbbc87fd31ed@sagre-toscana.jazia
+DTSTAMP:20261209T190625Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY;LANGUAGE=it:Presepe Vivente Medievale
+LOCATION:Villa Basilica (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/lu/villa-basilica/presepe-vivente-medievale.h
+ tml\nLe date indicano i giorni della manifestazione\, non un’apertura di
+  24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sch
+ eda originale.
+URL:https://www.sagretoscane.com/feste/lu/villa-basilica/presepe-vivente-me
+ dievale.html
 CATEGORIES:Feste e Folclore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

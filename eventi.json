@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-08",
+  "extracted_at": "2026-12-09",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -44,14 +44,6 @@
     },
     {
       "page": 11,
-      "count": 10
-    },
-    {
-      "page": 12,
-      "count": 10
-    },
-    {
-      "page": 13,
       "count": 10
     }
   ],
@@ -4470,22 +4462,6 @@
       "note": ""
     },
     {
-      "name": "Bio Mercato Mangiasano",
-      "url": "https://www.sagretoscane.com/fiere-mercati/fi/impruneta/bio-mercatino-mangiasano.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-11-08",
-          "2026-11-08"
-        ]
-      ],
-      "source_hash": "4065bc617a99e17bfaa0466484ff78af090138093a8e9c4eb04d7152555f2a44",
-      "modified_at": "20261107T114826Z",
-      "status": "CONFIRMED",
-      "location": "Impruneta (FI), Toscana, Italia",
-      "note": ""
-    },
-    {
       "name": "Fiera di San Leonardo",
       "url": "https://www.sagretoscane.com/fiere-mercati/si/torrita-di-siena/fiera-di-san-leonardo.html",
       "category": "Fiere e Mercati",
@@ -7274,6 +7250,38 @@
       "note": ""
     },
     {
+      "name": "Boboli Christmas",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/boboli-christmas-firenze.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-13",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "db616546b7cda40b7d9c58d3db6815ab088d3047bc1dcf451a22e85556514fc3",
+      "modified_at": "20261209T190625Z",
+      "status": "CONFIRMED",
+      "location": "Firenze (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Bio Mercato Mangiasano",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/impruneta/bio-mercatino-mangiasano.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-13",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "a55b6935c340c9d5a2fd8f0c42f6929e03aafe97b5ad3870465bb79a761dd281",
+      "modified_at": "20261209T190625Z",
+      "status": "CONFIRMED",
+      "location": "Impruneta (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Mercatini di Natale",
       "url": "https://www.sagretoscane.com/fiere-mercati/gr/gavorrano/mercatini-di-natale-gavorrano.html",
       "category": "Fiere e Mercati",
@@ -7319,6 +7327,38 @@
       "modified_at": "20261127T151713Z",
       "status": "CONFIRMED",
       "location": "Barga (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Un po' di tutto",
+      "url": "https://www.sagretoscane.com/fiere-mercati/lu/capannori/mercatino-del-riuso-lammari.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-13",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "1672eeb9773cff65f85eb3833c52b29a7f43f822aa9bfecbc0d1a806c7212699",
+      "modified_at": "20261209T190625Z",
+      "status": "CONFIRMED",
+      "location": "Capannori (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Mercatino del riuso a Porcari",
+      "url": "https://www.sagretoscane.com/fiere-mercati/lu/porcari/fiera-del-riuso-porcari.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-13",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "bdc15fe553cc510bacbf271aa14789a45fef6c1e726523a09e7502412037ec5c",
+      "modified_at": "20261209T190625Z",
+      "status": "CONFIRMED",
+      "location": "Porcari (LU), Toscana, Italia",
       "note": ""
     },
     {
@@ -7500,6 +7540,22 @@
       "status": "CONFIRMED"
     },
     {
+      "name": "Un Natale nel Medioevo",
+      "url": "https://www.sagretoscane.com/feste/lu/fabbriche-di-vergemoli/un-natale-nel-medioevo-fabbriche-di-vallico.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-20",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "36dc609c8d319332762980d48d9c1cb56a3bf5ad5315f068cb16c8962e94de55",
+      "modified_at": "20261209T190625Z",
+      "status": "CONFIRMED",
+      "location": "Fabbriche di Vergemoli (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Antica fiera del Ceppo",
       "url": "https://www.sagretoscane.com/fiere-mercati/ar/lucignano/fiera-del-ceppo.html",
       "category": "Fiere e Mercati",
@@ -7582,6 +7638,22 @@
       "status": "CONFIRMED"
     },
     {
+      "name": "Presepe Vivente a Basati",
+      "url": "https://www.sagretoscane.com/feste/lu/seravezza/presepe-vivente-basati.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-26",
+          "2026-12-27"
+        ]
+      ],
+      "source_hash": "315afc43535ddf1422d483de77ae57cfa227e6cd8ca018abf7b790321e9e7ca2",
+      "modified_at": "20261209T190625Z",
+      "status": "CONFIRMED",
+      "location": "Seravezza (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Presepe Vivente Recitato",
       "url": "https://www.sagretoscane.com/feste/si/sinalunga/presepe-vivente-recitato.html",
       "category": "Feste e Folclore",
@@ -7595,6 +7667,22 @@
       "modified_at": "20261126T152720Z",
       "status": "CONFIRMED",
       "location": "Sinalunga (SI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Presepe Vivente Medievale",
+      "url": "https://www.sagretoscane.com/feste/lu/villa-basilica/presepe-vivente-medievale.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-27",
+          "2026-12-27"
+        ]
+      ],
+      "source_hash": "e2eff567a56c3737e1d6dd1b3f555ce855afb2b3134689208cbf1e792eda4066",
+      "modified_at": "20261209T190625Z",
+      "status": "CONFIRMED",
+      "location": "Villa Basilica (LU), Toscana, Italia",
       "note": ""
     },
     {
@@ -7630,5 +7718,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261208T165318Z"
+  "updated_at": "20261209T190625Z"
 }
