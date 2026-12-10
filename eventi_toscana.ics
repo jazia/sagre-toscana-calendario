@@ -4,7 +4,7 @@ PRODID:-//jazia//Eventi Toscana - calendario non ufficiale//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Eventi in Toscana
-X-WR-CALDESC:Ultima modifica dati: 2026-12-09. Fonte: SagreToscane.com. Cal
+X-WR-CALDESC:Ultima modifica dati: 2026-12-10. Fonte: SagreToscane.com. Cal
  endario non ufficiale.
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
@@ -9279,26 +9279,6 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
-UID:8682b11fa6a4ea5102cd4aacf0be7f37@sagre-toscana.jazia
-DTSTAMP:20261111T124802Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY;LANGUAGE=it:Collezionisti in Piazza
-LOCATION:Centro storico di Scarperia\, Scarperia e San Piero (FI)\, Toscana
- \, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/fi/scarperia-e-san-piero/collezionist
- i-in-piazza.html\nLe date indicano i giorni della manifestazione\, non un
- ’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali variaz
- ioni nella scheda originale.
-URL:https://www.sagretoscane.com/fiere-mercati/fi/scarperia-e-san-piero/col
- lezionisti-in-piazza.html
-CATEGORIES:Fiere e Mercati
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
 UID:3534755d582da08f87bf6bcac48258ca@sagre-toscana.jazia
 DTSTAMP:20261122T132703Z
 DTSTART;VALUE=DATE:20261206
@@ -10483,6 +10463,26 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  le.
 URL:https://www.sagretoscane.com/fiere-mercati/fi/fiesole/sapori-colori.htm
  l
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:3b316cf634278b8d9a78346c60e6533d@sagre-toscana.jazia
+DTSTAMP:20261210T210000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY;LANGUAGE=it:Collezionisti in Piazza
+LOCATION:Centro storico di Scarperia\, Scarperia e San Piero (FI)\, Toscana
+ \, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/fi/scarperia-e-san-piero/collezionist
+ i-in-piazza.html\nLe date indicano i giorni della manifestazione\, non un
+ ’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali variaz
+ ioni nella scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/fi/scarperia-e-san-piero/col
+ lezionisti-in-piazza.html
 CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

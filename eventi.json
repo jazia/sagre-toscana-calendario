@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-09",
+  "extracted_at": "2026-12-10",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -45,6 +45,10 @@
     {
       "page": 11,
       "count": 10
+    },
+    {
+      "page": 12,
+      "count": 1
     }
   ],
   "events": [
@@ -6570,24 +6574,6 @@
       "note": ""
     },
     {
-      "id": 40,
-      "name": "Collezionisti in Piazza",
-      "location": "Centro storico di Scarperia, Scarperia e San Piero (FI), Toscana, Italia",
-      "category": "Fiere e Mercati",
-      "url": "https://www.sagretoscane.com/fiere-mercati/fi/scarperia-e-san-piero/collezionisti-in-piazza.html",
-      "source_page": 4,
-      "periods": [
-        [
-          "2026-12-06",
-          "2026-12-06"
-        ]
-      ],
-      "note": "",
-      "source_hash": "7d77c6c6151f9dc910a7b21f6aa012e27c888ec28a2f4c41a57c74e0225455a3",
-      "modified_at": "20261111T124802Z",
-      "status": "CONFIRMED"
-    },
-    {
       "name": "Mercatini di Natale",
       "url": "https://www.sagretoscane.com/fiere-mercati/gr/gavorrano/mercatini-di-natale-caldana.html",
       "category": "Fiere e Mercati",
@@ -7588,6 +7574,24 @@
       "note": ""
     },
     {
+      "id": 40,
+      "name": "Collezionisti in Piazza",
+      "location": "Centro storico di Scarperia, Scarperia e San Piero (FI), Toscana, Italia",
+      "category": "Fiere e Mercati",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/scarperia-e-san-piero/collezionisti-in-piazza.html",
+      "source_page": 4,
+      "periods": [
+        [
+          "2026-12-20",
+          "2026-12-20"
+        ]
+      ],
+      "note": "",
+      "source_hash": "05653fce8b95a20277fde2457173c101aaf051a59e0a3ad2e2e5f717eff62fd2",
+      "modified_at": "20261210T210000Z",
+      "status": "CONFIRMED"
+    },
+    {
       "name": "Castiglioncello in Fiera",
       "url": "https://www.sagretoscane.com/fiere-mercati/li/rosignano-marittimo/castiglioncello-in-fiera.html",
       "category": "Fiere e Mercati",
@@ -7718,5 +7722,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261209T190625Z"
+  "updated_at": "20261210T210000Z"
 }
