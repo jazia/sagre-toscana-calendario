@@ -13,6 +13,7 @@ Le schede ambigue nuove non entrano nel feed; per quelle già pubblicate resta l
 - [La Baita di Babbo Natale](https://www.sagretoscane.com/feste/pt/montecatini-terme/la-baita-di-babbo-natale.html): Rassegna lunga: serve controllo del programma.
 - [Presepe Vivente di Equi Terme](https://www.sagretoscane.com/feste/ms/fivizzano/presepe-vivente-2.html): Giorni effettivi non ricavabili con certezza dal testo.
 - [La Torre di Babbo Natale e i suoi Mercatini](https://www.sagretoscane.com/feste/ar/castiglion-fiorentino/natale-castiglionese.html): Weekend non enumerati chiaramente.
+- [Capodanno a Pitigliano](https://www.sagretoscane.com/feste/gr/pitigliano/capodanno-a-pitigliano.html): Intervallo a cavallo di due anni da verificare.
 - [Natale a Castellina in Chianti](https://www.sagretoscane.com/feste/si/castellina-in-chianti/natale-a-castellina-in-chianti.html): Intervallo a cavallo di due anni da verificare.
 - [Dicembre in Festa](https://www.sagretoscane.com/feste/li/san-vincenzo/dicembre-in-festa.html): Intervallo a cavallo di due anni da verificare.
 - [Natale a San Quirico Valleriana](https://www.sagretoscane.com/feste/pt/pescia/natale-in-valleriana.html): Intervallo a cavallo di due anni da verificare.
@@ -42,6 +43,7 @@ Le schede ambigue nuove non entrano nel feed; per quelle già pubblicate resta l
 - [Natale a Buonconvento](https://www.sagretoscane.com/fiere-mercati/si/buonconvento/natale-a-buonconvento.html): Intervallo a cavallo di due anni da verificare.
 - [Praesepium il Presepe Vivente](https://www.sagretoscane.com/feste/si/casole-delsa/presepe-vivente.html): Intervallo a cavallo di due anni da verificare.
 - [Natale a Firenze](https://www.sagretoscane.com/feste/fi/firenze/natale-a-firenze.html): Intervallo a cavallo di due anni da verificare.
+- [Presepe Vivente al Cinquale di Montignoso](https://www.sagretoscane.com/feste/ms/montignoso/presepe-vivente-cinquale.html): Intervallo a cavallo di due anni da verificare.
 - [Natale a Montepulciano](https://www.sagretoscane.com/fiere-mercati/si/montepulciano/natale-a-montepulciano.html): Intervallo a cavallo di due anni da verificare.
 - [Natale a Pitigliano](https://www.sagretoscane.com/feste/gr/pitigliano/natale-a-pitigliano.html): Intervallo a cavallo di due anni da verificare.
 - [Monte Christmas - Natale a Montespertoli](https://www.sagretoscane.com/feste/fi/montespertoli/monte-christmas.html): Intervallo a cavallo di due anni da verificare.

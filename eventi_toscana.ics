@@ -4,7 +4,7 @@ PRODID:-//jazia//Eventi Toscana - calendario non ufficiale//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Eventi in Toscana
-X-WR-CALDESC:Ultima modifica dati: 2026-12-10. Fonte: SagreToscane.com. Cal
+X-WR-CALDESC:Ultima modifica dati: 2026-12-11. Fonte: SagreToscane.com. Cal
  endario non ufficiale.
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
@@ -10546,6 +10546,44 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:05af366a9473b9837376aff960f2ddfe@sagre-toscana.jazia
+DTSTAMP:20261211T220638Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY;LANGUAGE=it:Fiaccolata di Natale sulla via Francigena
+LOCATION:Monteriggioni (SI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/si/monteriggioni/fiaccolata-di-natale-sulla-v
+ ia-francigena.html\nLe date indicano i giorni della manifestazione\, non u
+ n’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali varia
+ zioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/si/monteriggioni/fiaccolata-di-natal
+ e-sulla-via-francigena.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:71a5e0c7ad3ecd85af37c5252ffcd7c0@sagre-toscana.jazia
+DTSTAMP:20261211T220638Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY;LANGUAGE=it:Presepe Vivente di Nocchi
+LOCATION:Camaiore (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/lu/camaiore/presepe-vivente-di-nocchi.html\nL
+ e date indicano i giorni della manifestazione\, non un’apertura di 24 or
+ e. Verificare orari\, prenotazioni ed eventuali variazioni nella scheda or
+ iginale.
+URL:https://www.sagretoscane.com/feste/lu/camaiore/presepe-vivente-di-nocch
+ i.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:9935c175c402472f596d87bcc00e6935@sagre-toscana.jazia
 DTSTAMP:20261209T190625Z
 DTSTART;VALUE=DATE:20261226
@@ -10616,6 +10654,59 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  ella scheda originale.
 URL:https://www.sagretoscane.com/feste/si/chiusdino/presepe-vivente-abbazia
  -di-san-galgano.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:191fd5f846422ba18f55e3b109dba918@sagre-toscana.jazia
+DTSTAMP:20261211T220638Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY;LANGUAGE=it:Presepe Vivente di San Regolo
+LOCATION:Gaiole in Chianti (SI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/si/gaiole-in-chianti/presepe-vivente-di-san-r
+ egolo.html\nLe date indicano i giorni della manifestazione\, non un’aper
+ tura di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni ne
+ lla scheda originale.
+URL:https://www.sagretoscane.com/feste/si/gaiole-in-chianti/presepe-vivente
+ -di-san-regolo.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:a6dfbce70ed7db2704a9056479e6aceb@sagre-toscana.jazia
+DTSTAMP:20261211T220638Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY;LANGUAGE=it:La Notte della Luce
+LOCATION:Sorano (GR)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/gr/sorano/notte-della-luce.html\nLe date indi
+ cano i giorni della manifestazione\, non un’apertura di 24 ore. Verifica
+ re orari\, prenotazioni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/gr/sorano/notte-della-luce.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:fc738b2b2e1cf8e857a46fa52acfa062@sagre-toscana.jazia
+DTSTAMP:20261211T220638Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY;LANGUAGE=it:Focarone
+LOCATION:Pescia (PT)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pt/pescia/focarone.html\nLe date indicano i g
+ iorni della manifestazione\, non un’apertura di 24 ore. Verificare orari
+ \, prenotazioni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/pt/pescia/focarone.html
 CATEGORIES:Feste e Folclore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

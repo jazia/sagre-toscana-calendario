@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-10",
+  "extracted_at": "2026-12-11",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -48,7 +48,7 @@
     },
     {
       "page": 12,
-      "count": 1
+      "count": 8
     }
   ],
   "events": [
@@ -7642,6 +7642,38 @@
       "status": "CONFIRMED"
     },
     {
+      "name": "Fiaccolata di Natale sulla via Francigena",
+      "url": "https://www.sagretoscane.com/feste/si/monteriggioni/fiaccolata-di-natale-sulla-via-francigena.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-24",
+          "2026-12-24"
+        ]
+      ],
+      "source_hash": "6098c22b06adb66d286395c881f1d388a29d6280c442427b622ea9dc5702fab8",
+      "modified_at": "20261211T220638Z",
+      "status": "CONFIRMED",
+      "location": "Monteriggioni (SI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Presepe Vivente di Nocchi",
+      "url": "https://www.sagretoscane.com/feste/lu/camaiore/presepe-vivente-di-nocchi.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-26",
+          "2026-12-26"
+        ]
+      ],
+      "source_hash": "b11e310410a4b94c42ece42504419d82306f0512a4dc38a92837c9d13a7330f8",
+      "modified_at": "20261211T220638Z",
+      "status": "CONFIRMED",
+      "location": "Camaiore (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Presepe Vivente a Basati",
       "url": "https://www.sagretoscane.com/feste/lu/seravezza/presepe-vivente-basati.html",
       "category": "Feste e Folclore",
@@ -7706,6 +7738,54 @@
       "note": ""
     },
     {
+      "name": "Presepe Vivente di San Regolo",
+      "url": "https://www.sagretoscane.com/feste/si/gaiole-in-chianti/presepe-vivente-di-san-regolo.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-27",
+          "2026-12-27"
+        ]
+      ],
+      "source_hash": "de3418d1a8db50da34f623e6d999d88936dcaa5ffaa2d140f43e416432227312",
+      "modified_at": "20261211T220638Z",
+      "status": "CONFIRMED",
+      "location": "Gaiole in Chianti (SI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "La Notte della Luce",
+      "url": "https://www.sagretoscane.com/feste/gr/sorano/notte-della-luce.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-30",
+          "2026-12-30"
+        ]
+      ],
+      "source_hash": "b7c09b6d547789a45fba4bb232c459d4b2997a66300b104e60b8a59548ea1a46",
+      "modified_at": "20261211T220638Z",
+      "status": "CONFIRMED",
+      "location": "Sorano (GR), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Focarone",
+      "url": "https://www.sagretoscane.com/feste/pt/pescia/focarone.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-30",
+          "2026-12-30"
+        ]
+      ],
+      "source_hash": "d4be3e4e064509e82352d7d45ec832585ce2121118c45155759c8f38b5416c23",
+      "modified_at": "20261211T220638Z",
+      "status": "CONFIRMED",
+      "location": "Pescia (PT), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "La Befana parte da Regnano",
       "url": "https://www.sagretoscane.com/feste/ms/casola-in-lunigiana/la-befana-parte-da-regnano.html",
       "category": "Feste e Folclore",
@@ -7722,5 +7802,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261210T210000Z"
+  "updated_at": "20261211T220638Z"
 }
