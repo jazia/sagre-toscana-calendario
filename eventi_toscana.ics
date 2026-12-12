@@ -4,7 +4,7 @@ PRODID:-//jazia//Eventi Toscana - calendario non ufficiale//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Eventi in Toscana
-X-WR-CALDESC:Ultima modifica dati: 2026-12-11. Fonte: SagreToscane.com. Cal
+X-WR-CALDESC:Ultima modifica dati: 2026-12-12. Fonte: SagreToscane.com. Cal
  endario non ufficiale.
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
@@ -7941,25 +7941,6 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
-UID:f231ed6f3b2eea09756ca9fd63dfa1a4@sagre-toscana.jazia
-DTSTAMP:20261120T140838Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261130
-SUMMARY;LANGUAGE=it:Mercatino di Piazza dei Ciompi
-LOCATION:Firenze (FI)\, Toscana\, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/fi/firenze/mercatino-di-piazza-dei-ci
- ompi.html\nLe date indicano i giorni della manifestazione\, non un’apert
- ura di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nel
- la scheda originale.
-URL:https://www.sagretoscane.com/fiere-mercati/fi/firenze/mercatino-di-piaz
- za-dei-ciompi.html
-CATEGORIES:Fiere e Mercati
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
 UID:b0d28dc89853f8e687a54c6dd70f8c3c@sagre-toscana.jazia
 DTSTAMP:20261119T143045Z
 DTSTART;VALUE=DATE:20261128
@@ -8841,25 +8822,6 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  iginale.
 URL:https://www.sagretoscane.com/fiere-mercati/si/pienza/mercatini-nell-art
  e.html
-CATEGORIES:Fiere e Mercati
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
-UID:d466453e489e13cdce36cf3b102d4ae5@sagre-toscana.jazia
-DTSTAMP:20261129T142325Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY;LANGUAGE=it:Mercatini in Val d'Orcia
-LOCATION:San Quirico dʼOrcia (SI)\, Toscana\, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/si/san-quirico-dorcia/mercatini-in-va
- l-d-orcia-san-quirico-d-orcia.html\nLe date indicano i giorni della manife
- stazione\, non un’apertura di 24 ore. Verificare orari\, prenotazioni ed
-  eventuali variazioni nella scheda originale.
-URL:https://www.sagretoscane.com/fiere-mercati/si/san-quirico-dorcia/mercat
- ini-in-val-d-orcia-san-quirico-d-orcia.html
 CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -10070,6 +10032,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:1a9c5df1e637835c062992988148b853@sagre-toscana.jazia
+DTSTAMP:20261212T205231Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY;LANGUAGE=it:Fiera di Santa Lucia
+LOCATION:Barberino Tavarnelle (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/fi/barberino-tavarnelle/fiera-di-sant
+ a-lucia-barberino-tavarnelle.html\nLe date indicano i giorni della manifes
+ tazione\, non un’apertura di 24 ore. Verificare orari\, prenotazioni ed 
+ eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/fi/barberino-tavarnelle/fier
+ a-di-santa-lucia-barberino-tavarnelle.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:a8856f6a07647ccdfe9e2af0aba6b23f@sagre-toscana.jazia
 DTSTAMP:20261209T190625Z
 DTSTART;VALUE=DATE:20261213
@@ -10317,6 +10298,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:50c744d7055ae009d2d3539f935f7513@sagre-toscana.jazia
+DTSTAMP:20261212T205231Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261221
+SUMMARY;LANGUAGE=it:Natale tra le mura
+LOCATION:Lastra a Signa (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/fi/lastra-a-signa/natale-tra-le-mura-lastra-a
+ -signa.html\nLe date indicano i giorni della manifestazione\, non un’ape
+ rtura di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni n
+ ella scheda originale.
+URL:https://www.sagretoscane.com/feste/fi/lastra-a-signa/natale-tra-le-mura
+ -lastra-a-signa.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:f69bd6bb9df3bdae685afeb5dd4c1d49@sagre-toscana.jazia
 DTSTAMP:20261205T142951Z
 DTSTART;VALUE=DATE:20261218
@@ -10393,6 +10393,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:f667ba81c3d50a197006828355f40922@sagre-toscana.jazia
+DTSTAMP:20261212T205231Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+SUMMARY;LANGUAGE=it:Mercatino di Piazza dei Ciompi
+LOCATION:Firenze (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/fi/firenze/mercatino-di-piazza-dei-ci
+ ompi.html\nLe date indicano i giorni della manifestazione\, non un’apert
+ ura di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nel
+ la scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/fi/firenze/mercatino-di-piaz
+ za-dei-ciompi.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:39790ab561453d80cc0868ddb6edcbee@sagre-toscana.jazia
 DTSTAMP:20261122T132703Z
 DTSTART;VALUE=DATE:20261219
@@ -10407,6 +10426,23 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
 URL:https://www.sagretoscane.com/fiere-mercati/gr/grosseto/l-angolo-del-col
  lezionista-grosseto.html
 CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:6c012a1e1e36e76b93d85b19f3eeaaaa@sagre-toscana.jazia
+DTSTAMP:20261212T205231Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY;LANGUAGE=it:Natale a Terontola
+LOCATION:Cortona (AR)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/ar/cortona/natale-a-terontola.html\nLe date i
+ ndicano i giorni della manifestazione\, non un’apertura di 24 ore. Verif
+ icare orari\, prenotazioni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/ar/cortona/natale-a-terontola.html
+CATEGORIES:Feste e Folclore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -10674,6 +10710,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
 URL:https://www.sagretoscane.com/feste/si/gaiole-in-chianti/presepe-vivente
  -di-san-regolo.html
 CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:bef52bb6836f59e6cdbc8c922098f0ae@sagre-toscana.jazia
+DTSTAMP:20261212T205231Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY;LANGUAGE=it:Mercatini in Val d'Orcia
+LOCATION:San Quirico dʼOrcia (SI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/si/san-quirico-dorcia/mercatini-in-va
+ l-d-orcia-san-quirico-d-orcia.html\nLe date indicano i giorni della manife
+ stazione\, non un’apertura di 24 ore. Verificare orari\, prenotazioni ed
+  eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/si/san-quirico-dorcia/mercat
+ ini-in-val-d-orcia-san-quirico-d-orcia.html
+CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC

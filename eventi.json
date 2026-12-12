@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-11",
+  "extracted_at": "2026-12-12",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -48,7 +48,11 @@
     },
     {
       "page": 12,
-      "count": 8
+      "count": 10
+    },
+    {
+      "page": 13,
+      "count": 7
     }
   ],
   "events": [
@@ -5512,22 +5516,6 @@
       "note": ""
     },
     {
-      "name": "Mercatino di Piazza dei Ciompi",
-      "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/mercatino-di-piazza-dei-ciompi.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-11-28",
-          "2026-11-29"
-        ]
-      ],
-      "source_hash": "074c200ae3edb9d382d453d4eb4dbbe1c4e5d7ca1af095456113769bbb8207e3",
-      "modified_at": "20261120T140838Z",
-      "status": "CONFIRMED",
-      "location": "Firenze (FI), Toscana, Italia",
-      "note": ""
-    },
-    {
       "name": "Camaiore Antiqua",
       "url": "https://www.sagretoscane.com/fiere-mercati/lu/camaiore/camaiore-antiqua.html",
       "category": "Fiere e Mercati",
@@ -6231,22 +6219,6 @@
       "modified_at": "20261122T132703Z",
       "status": "CONFIRMED",
       "location": "Pienza (SI), Toscana, Italia",
-      "note": ""
-    },
-    {
-      "name": "Mercatini in Val d'Orcia",
-      "url": "https://www.sagretoscane.com/fiere-mercati/si/san-quirico-dorcia/mercatini-in-val-d-orcia-san-quirico-d-orcia.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-12-05",
-          "2026-12-05"
-        ]
-      ],
-      "source_hash": "f87d4cbb9f06bd2ae712976d1634fb30414ba28b2007b08ac8fbe2f4bbd406af",
-      "modified_at": "20261129T142325Z",
-      "status": "CONFIRMED",
-      "location": "San Quirico dʼOrcia (SI), Toscana, Italia",
       "note": ""
     },
     {
@@ -7236,6 +7208,22 @@
       "note": ""
     },
     {
+      "name": "Fiera di Santa Lucia",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/barberino-tavarnelle/fiera-di-santa-lucia-barberino-tavarnelle.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-13",
+          "2026-12-13"
+        ]
+      ],
+      "source_hash": "971b0c1fb7fec39c73be780840d924d6908c838e5172145d2d862811f389719b",
+      "modified_at": "20261212T205231Z",
+      "status": "CONFIRMED",
+      "location": "Barberino Tavarnelle (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Boboli Christmas",
       "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/boboli-christmas-firenze.html",
       "category": "Fiere e Mercati",
@@ -7444,6 +7432,22 @@
       "note": ""
     },
     {
+      "name": "Natale tra le mura",
+      "url": "https://www.sagretoscane.com/feste/fi/lastra-a-signa/natale-tra-le-mura-lastra-a-signa.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-17",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "628e598b1f43f70cc79114c76de1301b28b43bb1cf6bc871324b6e7a11330b86",
+      "modified_at": "20261212T205231Z",
+      "status": "CONFIRMED",
+      "location": "Lastra a Signa (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Ognissanti in Festa",
       "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/ognissanti-in-festa.html",
       "category": "Fiere e Mercati",
@@ -7508,6 +7512,22 @@
       "note": ""
     },
     {
+      "name": "Mercatino di Piazza dei Ciompi",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/mercatino-di-piazza-dei-ciompi.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-19",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "4d5914925b3519fda588297d5666099a7d438c34642932778c25dfab7814980d",
+      "modified_at": "20261212T205231Z",
+      "status": "CONFIRMED",
+      "location": "Firenze (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "id": 94,
       "name": "L'Angolo del Collezionista a Grosseto",
       "location": "Grosseto (GR), Toscana, Italia",
@@ -7524,6 +7544,22 @@
       "source_hash": "8aecbf17b1f66ee258a62a3ce1b6e2a93b075200309a747fb0b4956ec0e4f22a",
       "modified_at": "20261122T132703Z",
       "status": "CONFIRMED"
+    },
+    {
+      "name": "Natale a Terontola",
+      "url": "https://www.sagretoscane.com/feste/ar/cortona/natale-a-terontola.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-20",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "48c8014761ea843893d4a60b01c22165925694363ab6f873b756801c8b3c06b9",
+      "modified_at": "20261212T205231Z",
+      "status": "CONFIRMED",
+      "location": "Cortona (AR), Toscana, Italia",
+      "note": ""
     },
     {
       "name": "Un Natale nel Medioevo",
@@ -7754,6 +7790,22 @@
       "note": ""
     },
     {
+      "name": "Mercatini in Val d'Orcia",
+      "url": "https://www.sagretoscane.com/fiere-mercati/si/san-quirico-dorcia/mercatini-in-val-d-orcia-san-quirico-d-orcia.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-27",
+          "2026-12-27"
+        ]
+      ],
+      "source_hash": "c6912b18130e9c8b276a9bfdf65d2796449f24ddc17f93a11d06b7374a458d2c",
+      "modified_at": "20261212T205231Z",
+      "status": "CONFIRMED",
+      "location": "San Quirico dʼOrcia (SI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "La Notte della Luce",
       "url": "https://www.sagretoscane.com/feste/gr/sorano/notte-della-luce.html",
       "category": "Feste e Folclore",
@@ -7802,5 +7854,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261211T220638Z"
+  "updated_at": "20261212T205231Z"
 }
