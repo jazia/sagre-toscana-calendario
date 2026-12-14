@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-13",
+  "extracted_at": "2026-12-14",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -44,15 +44,7 @@
     },
     {
       "page": 11,
-      "count": 10
-    },
-    {
-      "page": 12,
-      "count": 10
-    },
-    {
-      "page": 13,
-      "count": 3
+      "count": 1
     }
   ],
   "events": [
@@ -5182,22 +5174,6 @@
       "note": ""
     },
     {
-      "name": "Mercatino del vintage",
-      "url": "https://www.sagretoscane.com/fiere-mercati/ms/aulla/mercatino-del-vintage.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-11-21",
-          "2026-11-21"
-        ]
-      ],
-      "source_hash": "98ea4cd5c8695290072fd40cd69b0d21c5d8af207f96cb8030a7e84b9287a03c",
-      "modified_at": "20261117T143900Z",
-      "status": "CONFIRMED",
-      "location": "Aulla (MS), Toscana, Italia",
-      "note": ""
-    },
-    {
       "name": "Il Sabato nel Villaggio",
       "url": "https://www.sagretoscane.com/fiere-mercati/si/castellina-in-chianti/il-sabato-nel-villaggio-castellina-in-chianti.html",
       "category": "Fiere e Mercati",
@@ -5725,22 +5701,6 @@
       "modified_at": "20261127T151713Z",
       "status": "CONFIRMED",
       "location": "Montemignaio (AR), Toscana, Italia",
-      "note": ""
-    },
-    {
-      "name": "Mercato della Terra a Fiesole",
-      "url": "https://www.sagretoscane.com/fiere-mercati/fi/fiesole/mercato-della-terra-fiesole.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-11-29",
-          "2026-11-29"
-        ]
-      ],
-      "source_hash": "a881387cd4081eb04323b3a6767f688a6e3e5194b3dee33e767dd1a79452561b",
-      "modified_at": "20261124T155859Z",
-      "status": "CONFIRMED",
-      "location": "Fiesole (FI), Toscana, Italia",
       "note": ""
     },
     {
@@ -6625,22 +6585,6 @@
       "modified_at": "20261205T142951Z",
       "status": "CONFIRMED",
       "location": "San Miniato (PI), Toscana, Italia",
-      "note": ""
-    },
-    {
-      "name": "Curiosando e Riciclando",
-      "url": "https://www.sagretoscane.com/fiere-mercati/pt/buggiano/curiosando-e-riciclando.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-12-06",
-          "2026-12-06"
-        ]
-      ],
-      "source_hash": "f4b415ade673aeaaf096f78491f8172171f1a1e23149ad6f8e1a07836df57468",
-      "modified_at": "20261205T142951Z",
-      "status": "CONFIRMED",
-      "location": "Buggiano (PT), Toscana, Italia",
       "note": ""
     },
     {
@@ -7546,6 +7490,22 @@
       "status": "CONFIRMED"
     },
     {
+      "name": "Mercatino del vintage",
+      "url": "https://www.sagretoscane.com/fiere-mercati/ms/aulla/mercatino-del-vintage.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-19",
+          "2026-12-19"
+        ]
+      ],
+      "source_hash": "653460087f0b58d81c799c23c25a697e52ed2edbedf4be1c551952b4db76a683",
+      "modified_at": "20261214T225541Z",
+      "status": "CONFIRMED",
+      "location": "Aulla (MS), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Natale a Terontola",
       "url": "https://www.sagretoscane.com/feste/ar/cortona/natale-a-terontola.html",
       "category": "Feste e Folclore",
@@ -7578,6 +7538,22 @@
       "note": ""
     },
     {
+      "name": "Rombo di Natale",
+      "url": "https://www.sagretoscane.com/feste/lu/viareggio/rombo-di-natale.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-20",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "f9dfb62954915bf351f3070223921f66320aadf5d3ae66983a984e094fa01e98",
+      "modified_at": "20261214T225541Z",
+      "status": "CONFIRMED",
+      "location": "Viareggio (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Antica fiera del Ceppo",
       "url": "https://www.sagretoscane.com/fiere-mercati/ar/lucignano/fiera-del-ceppo.html",
       "category": "Fiere e Mercati",
@@ -7594,6 +7570,22 @@
       "note": ""
     },
     {
+      "name": "Mercato della Terra a Fiesole",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/fiesole/mercato-della-terra-fiesole.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-20",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "12708a0784b7f621fe6d2000b9afa3ebc8090d04a12542fdc2c37b9a7fd7d43b",
+      "modified_at": "20261214T225541Z",
+      "status": "CONFIRMED",
+      "location": "Fiesole (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Sapori & Colori",
       "url": "https://www.sagretoscane.com/fiere-mercati/fi/fiesole/sapori-colori.html",
       "category": "Fiere e Mercati",
@@ -7607,6 +7599,22 @@
       "modified_at": "20261205T142951Z",
       "status": "CONFIRMED",
       "location": "Fiesole (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "La Fierucola di Natale",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/la-fierucola-del-natale.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-20",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "59397c3c6a98462cdb7883d318bc93a7e1510943ecb59e28ffae8fb92d8e7ba0",
+      "modified_at": "20261214T225541Z",
+      "status": "CONFIRMED",
+      "location": "Firenze (FI), Toscana, Italia",
       "note": ""
     },
     {
@@ -7657,6 +7665,22 @@
       "modified_at": "20261130T170643Z",
       "status": "CONFIRMED",
       "location": "Vicopisano (PI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Curiosando e Riciclando",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pt/buggiano/curiosando-e-riciclando.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-20",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "101bb7ef04b4624de98d16a4f35716ef3293f39dc569847ab15ea61cba828fda",
+      "modified_at": "20261214T225541Z",
+      "status": "CONFIRMED",
+      "location": "Buggiano (PT), Toscana, Italia",
       "note": ""
     },
     {
@@ -7815,8 +7839,8 @@
           "2026-12-30"
         ]
       ],
-      "source_hash": "b7c09b6d547789a45fba4bb232c459d4b2997a66300b104e60b8a59548ea1a46",
-      "modified_at": "20261211T220638Z",
+      "source_hash": "175fc795d7837aa2ff64b1e1f75b634e3dde2066a4dd48dbf31054b55f4aca87",
+      "modified_at": "20261214T225541Z",
       "status": "CONFIRMED",
       "location": "Sorano (GR), Toscana, Italia",
       "note": ""
@@ -7854,5 +7878,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261213T200339Z"
+  "updated_at": "20261214T225541Z"
 }
