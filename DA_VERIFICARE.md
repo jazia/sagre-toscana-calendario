@@ -15,6 +15,7 @@ Le schede ambigue nuove non entrano nel feed; per quelle già pubblicate resta l
 - [La Torre di Babbo Natale e i suoi Mercatini](https://www.sagretoscane.com/feste/ar/castiglion-fiorentino/natale-castiglionese.html): Weekend non enumerati chiaramente.
 - [Capodanno a Pitigliano](https://www.sagretoscane.com/feste/gr/pitigliano/capodanno-a-pitigliano.html): Intervallo a cavallo di due anni da verificare.
 - [Natale a Castellina in Chianti](https://www.sagretoscane.com/feste/si/castellina-in-chianti/natale-a-castellina-in-chianti.html): Intervallo a cavallo di due anni da verificare.
+- [Presepe Vivente di Gracciano](https://www.sagretoscane.com/feste/si/montepulciano/presepe-vivente-gracciano-di-montepulciano.html): Intervallo a cavallo di due anni da verificare.
 - [Dicembre in Festa](https://www.sagretoscane.com/feste/li/san-vincenzo/dicembre-in-festa.html): Intervallo a cavallo di due anni da verificare.
 - [Natale a San Quirico Valleriana](https://www.sagretoscane.com/feste/pt/pescia/natale-in-valleriana.html): Intervallo a cavallo di due anni da verificare.
 - [Festeggiamo insieme a Montemerano](https://www.sagretoscane.com/feste/gr/manciano/festeggiamo-insieme-a-montemerano.html): Intervallo a cavallo di due anni da verificare.
@@ -38,6 +39,7 @@ Le schede ambigue nuove non entrano nel feed; per quelle già pubblicate resta l
 - [Presepe Vivente di Porto Ercole](https://www.sagretoscane.com/feste/gr/monte-argentario/presepe-vivente-di-porto-ercole.html): Intervallo a cavallo di due anni da verificare.
 - [Abbadia Città delle Fiaccole](https://www.sagretoscane.com/feste/si/abbadia-san-salvatore/natale-di-abbadia-san-salvatore.html): Intervallo a cavallo di due anni da verificare.
 - [Presepe Vivente a Le Ville](https://www.sagretoscane.com/feste/ar/monterchi/presepe-vivente-a-le-ville.html): Intervallo a cavallo di due anni da verificare.
+- [Presepe Vivente a Londa](https://www.sagretoscane.com/feste/fi/londa/presepe-vivente-a-londa.html): Intervallo a cavallo di due anni da verificare.
 - [È festa a Castelnuovo Berardenga](https://www.sagretoscane.com/feste/si/castelnuovo-berardenga/e-festa-castelnuovo-berardenga.html): Intervallo a cavallo di due anni da verificare.
 - [Christmas Village – Abetone](https://www.sagretoscane.com/feste/pt/abetone-cutigliano/christmas-village-abetone.html): Intervallo a cavallo di due anni da verificare.
 - [Natale di luce](https://www.sagretoscane.com/feste/gr/arcidosso/natale-di-luce-arcidosso.html): Intervallo a cavallo di due anni da verificare.

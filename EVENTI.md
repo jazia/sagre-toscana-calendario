@@ -1,6 +1,6 @@
 # Elenco degli appuntamenti
 
-Ultima modifica dati: 2026-12-14. 457 manifestazioni, 568 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
+Ultima modifica dati: 2026-12-16. 458 manifestazioni, 569 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
 
 | Evento | Dal | Al | Luogo | Stato |
 |---|---|---|---|---|
@@ -562,6 +562,7 @@ Ultima modifica dati: 2026-12-14. 457 manifestazioni, 568 appuntamenti/periodi. 
 | [Curiosando e Riciclando](https://www.sagretoscane.com/fiere-mercati/pt/buggiano/curiosando-e-riciclando.html) | 20/12/2026 | 20/12/2026 | Buggiano (PT), Toscana, Italia |  |
 | [L'Angolo del Collezionista a Siena](https://www.sagretoscane.com/fiere-mercati/si/siena/l-angolo-del-collezionista-siena.html) | 20/12/2026 | 20/12/2026 | Piazza del Mercato, Siena (SI), Toscana, Italia |  |
 | [Fiaccolata di Natale sulla via Francigena](https://www.sagretoscane.com/feste/si/monteriggioni/fiaccolata-di-natale-sulla-via-francigena.html) | 24/12/2026 | 24/12/2026 | Monteriggioni (SI), Toscana, Italia |  |
+| [Festa del Fusigno](https://www.sagretoscane.com/sagre/fi/londa/festa-del-fusigno.html) | 24/12/2026 | 24/12/2026 | Londa (FI), Toscana, Italia |  |
 | [Presepe Vivente di Nocchi](https://www.sagretoscane.com/feste/lu/camaiore/presepe-vivente-di-nocchi.html) | 26/12/2026 | 26/12/2026 | Camaiore (LU), Toscana, Italia |  |
 | [Presepe Vivente a Basati](https://www.sagretoscane.com/feste/lu/seravezza/presepe-vivente-basati.html) | 26/12/2026 | 27/12/2026 | Seravezza (LU), Toscana, Italia |  |
 | [Presepe Vivente Recitato](https://www.sagretoscane.com/feste/si/sinalunga/presepe-vivente-recitato.html) | 26/12/2026 | 27/12/2026 | Sinalunga (SI), Toscana, Italia |  |

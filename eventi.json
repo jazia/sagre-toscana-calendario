@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-14",
+  "extracted_at": "2026-12-16",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "page": 11,
-      "count": 1
+      "count": 4
     }
   ],
   "events": [
@@ -7718,6 +7718,22 @@
       "note": ""
     },
     {
+      "name": "Festa del Fusigno",
+      "url": "https://www.sagretoscane.com/sagre/fi/londa/festa-del-fusigno.html",
+      "category": "Sagre gastronomiche",
+      "periods": [
+        [
+          "2026-12-24",
+          "2026-12-24"
+        ]
+      ],
+      "source_hash": "95ecca4878b15ad61a02efbf72185f2908d04ef0f7ffaec2db13b11f7c9a0ca2",
+      "modified_at": "20261216T012159Z",
+      "status": "CONFIRMED",
+      "location": "Londa (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Presepe Vivente di Nocchi",
       "url": "https://www.sagretoscane.com/feste/lu/camaiore/presepe-vivente-di-nocchi.html",
       "category": "Feste e Folclore",
@@ -7878,5 +7894,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261214T225541Z"
+  "updated_at": "20261216T012159Z"
 }
