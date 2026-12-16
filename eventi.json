@@ -44,7 +44,7 @@
     },
     {
       "page": 11,
-      "count": 4
+      "count": 9
     }
   ],
   "events": [
@@ -7711,8 +7711,8 @@
           "2026-12-24"
         ]
       ],
-      "source_hash": "6098c22b06adb66d286395c881f1d388a29d6280c442427b622ea9dc5702fab8",
-      "modified_at": "20261211T220638Z",
+      "source_hash": "6ee9c43968969fe5e7e17c856f02c2bbe7ed8942482bba3d08655ea658df3699",
+      "modified_at": "20261216T160615Z",
       "status": "CONFIRMED",
       "location": "Monteriggioni (SI), Toscana, Italia",
       "note": ""
@@ -7892,7 +7892,23 @@
       "status": "CONFIRMED",
       "location": "Casola in Lunigiana (MS), Toscana, Italia",
       "note": ""
+    },
+    {
+      "name": "Birraio dell'Anno",
+      "url": "https://www.sagretoscane.com/rassegne/fi/firenze/birraio-dell-anno.html",
+      "category": "Eventi enogastronomici",
+      "periods": [
+        [
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      ],
+      "source_hash": "4c1d925a0e6d7063891eae47da58c603d1554d1d42ff91192ed610c72e72264b",
+      "modified_at": "20261216T160615Z",
+      "status": "CONFIRMED",
+      "location": "Firenze (FI), Toscana, Italia",
+      "note": ""
     }
   ],
-  "updated_at": "20261216T012159Z"
+  "updated_at": "20261216T160615Z"
 }

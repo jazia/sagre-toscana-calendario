@@ -1,6 +1,6 @@
 # Elenco degli appuntamenti
 
-Ultima modifica dati: 2026-12-16. 458 manifestazioni, 569 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
+Ultima modifica dati: 2026-12-16. 459 manifestazioni, 570 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
 
 | Evento | Dal | Al | Luogo | Stato |
 |---|---|---|---|---|
@@ -573,3 +573,4 @@ Ultima modifica dati: 2026-12-16. 458 manifestazioni, 569 appuntamenti/periodi. 
 | [La Notte della Luce](https://www.sagretoscane.com/feste/gr/sorano/notte-della-luce.html) | 30/12/2026 | 30/12/2026 | Sorano (GR), Toscana, Italia |  |
 | [Focarone](https://www.sagretoscane.com/feste/pt/pescia/focarone.html) | 30/12/2026 | 30/12/2026 | Pescia (PT), Toscana, Italia |  |
 | [La Befana parte da Regnano](https://www.sagretoscane.com/feste/ms/casola-in-lunigiana/la-befana-parte-da-regnano.html) | 03/01/2027 | 03/01/2027 | Casola in Lunigiana (MS), Toscana, Italia |  |
+| [Birraio dell'Anno](https://www.sagretoscane.com/rassegne/fi/firenze/birraio-dell-anno.html) | 23/01/2027 | 24/01/2027 | Firenze (FI), Toscana, Italia |  |

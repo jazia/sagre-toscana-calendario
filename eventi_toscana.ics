@@ -10619,7 +10619,7 @@ CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
 UID:05af366a9473b9837376aff960f2ddfe@sagre-toscana.jazia
-DTSTAMP:20261211T220638Z
+DTSTAMP:20261216T160615Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY;LANGUAGE=it:Fiaccolata di Natale sulla via Francigena
@@ -10835,6 +10835,24 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
 URL:https://www.sagretoscane.com/feste/ms/casola-in-lunigiana/la-befana-par
  te-da-regnano.html
 CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:0b19ea17deda374a45d873575983e1cc@sagre-toscana.jazia
+DTSTAMP:20261216T160615Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY;LANGUAGE=it:Birraio dell'Anno
+LOCATION:Firenze (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/rassegne/fi/firenze/birraio-dell-anno.html\nLe date
+  indicano i giorni della manifestazione\, non un’apertura di 24 ore. Ver
+ ificare orari\, prenotazioni ed eventuali variazioni nella scheda original
+ e.
+URL:https://www.sagretoscane.com/rassegne/fi/firenze/birraio-dell-anno.html
+CATEGORIES:Eventi enogastronomici
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
