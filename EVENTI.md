@@ -1,6 +1,6 @@
 # Elenco degli appuntamenti
 
-Ultima modifica dati: 2026-12-16. 459 manifestazioni, 570 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
+Ultima modifica dati: 2026-12-17. 462 manifestazioni, 574 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
 
 | Evento | Dal | Al | Luogo | Stato |
 |---|---|---|---|---|
@@ -543,15 +543,19 @@ Ultima modifica dati: 2026-12-16. 459 manifestazioni, 570 appuntamenti/periodi. 
 | [Sagra della Polenta e del Cinghiale](https://www.sagretoscane.com/sagre/pt/pistoia/sagra-della-polenta-e-del-cinghiale-pistoia.html) | 13/12/2026 | 13/12/2026 | Pistoia (PT), Toscana, Italia |  |
 | [Natale tra le mura](https://www.sagretoscane.com/feste/fi/lastra-a-signa/natale-tra-le-mura-lastra-a-signa.html) | 17/12/2026 | 20/12/2026 | Lastra a Signa (FI), Toscana, Italia |  |
 | [Ognissanti in Festa](https://www.sagretoscane.com/fiere-mercati/fi/firenze/ognissanti-in-festa.html) | 18/12/2026 | 19/12/2026 | Firenze (FI), Toscana, Italia |  |
+| [Mercatino di Natale e Casetta di Babbo Natale](https://www.sagretoscane.com/feste/gr/roccastrada/mercatino-di-natale-e-casetta-di-babbo-natale-ribolla.html) | 19/12/2026 | 19/12/2026 | Roccastrada (GR), Toscana, Italia |  |
 | [Il Villaggio di Babbo Natale](https://www.sagretoscane.com/feste/pi/castellina-marittima/il-villaggio-di-babbo-natale-castellina.html) | 19/12/2026 | 19/12/2026 | Castellina Marittima (PI), Toscana, Italia |  |
 | [Natale alle Finestre](https://www.sagretoscane.com/feste/si/sinalunga/natale-alle-finestre.html) | 19/12/2026 | 19/12/2026 | Sinalunga (SI), Toscana, Italia |  |
 | [Florence Cards Show](https://www.sagretoscane.com/fiere-mercati/fi/firenze/florence-cards-show.html) | 19/12/2026 | 20/12/2026 | Firenze (FI), Toscana, Italia |  |
 | [Mercatino di Piazza dei Ciompi](https://www.sagretoscane.com/fiere-mercati/fi/firenze/mercatino-di-piazza-dei-ciompi.html) | 19/12/2026 | 20/12/2026 | Firenze (FI), Toscana, Italia |  |
 | [L'Angolo del Collezionista a Grosseto](https://www.sagretoscane.com/fiere-mercati/gr/grosseto/l-angolo-del-collezionista-grosseto.html) | 19/12/2026 | 19/12/2026 | Grosseto (GR), Toscana, Italia |  |
 | [Mercatino del vintage](https://www.sagretoscane.com/fiere-mercati/ms/aulla/mercatino-del-vintage.html) | 19/12/2026 | 19/12/2026 | Aulla (MS), Toscana, Italia |  |
+| [Presepi nel Borgo](https://www.sagretoscane.com/feste/ar/castiglion-fibocchi/presepi-nel-borgo-gello-biscardo.html) | 20/12/2026 | 20/12/2026 | Castiglion Fibocchi (AR), Toscana, Italia |  |
+| [Presepi nel Borgo](https://www.sagretoscane.com/feste/ar/castiglion-fibocchi/presepi-nel-borgo-gello-biscardo.html) | 27/12/2026 | 27/12/2026 | Castiglion Fibocchi (AR), Toscana, Italia |  |
 | [Natale a Terontola](https://www.sagretoscane.com/feste/ar/cortona/natale-a-terontola.html) | 20/12/2026 | 20/12/2026 | Cortona (AR), Toscana, Italia |  |
 | [Un Natale nel Medioevo](https://www.sagretoscane.com/feste/lu/fabbriche-di-vergemoli/un-natale-nel-medioevo-fabbriche-di-vallico.html) | 20/12/2026 | 20/12/2026 | Fabbriche di Vergemoli (LU), Toscana, Italia |  |
 | [Rombo di Natale](https://www.sagretoscane.com/feste/lu/viareggio/rombo-di-natale.html) | 20/12/2026 | 20/12/2026 | Viareggio (LU), Toscana, Italia |  |
+| [Natale a Murlo](https://www.sagretoscane.com/feste/si/murlo/natale-a-murlo.html) | 20/12/2026 | 20/12/2026 | Murlo (SI), Toscana, Italia |  |
 | [Antica fiera del Ceppo](https://www.sagretoscane.com/fiere-mercati/ar/lucignano/fiera-del-ceppo.html) | 20/12/2026 | 20/12/2026 | Lucignano (AR), Toscana, Italia |  |
 | [Mercato della Terra a Fiesole](https://www.sagretoscane.com/fiere-mercati/fi/fiesole/mercato-della-terra-fiesole.html) | 20/12/2026 | 20/12/2026 | Fiesole (FI), Toscana, Italia |  |
 | [Sapori & Colori](https://www.sagretoscane.com/fiere-mercati/fi/fiesole/sapori-colori.html) | 20/12/2026 | 20/12/2026 | Fiesole (FI), Toscana, Italia |  |

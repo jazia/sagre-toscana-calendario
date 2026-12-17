@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-16",
+  "extracted_at": "2026-12-17",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -44,7 +44,11 @@
     },
     {
       "page": 11,
-      "count": 9
+      "count": 10
+    },
+    {
+      "page": 12,
+      "count": 2
     }
   ],
   "events": [
@@ -7408,6 +7412,22 @@
       "note": ""
     },
     {
+      "name": "Mercatino di Natale e Casetta di Babbo Natale",
+      "url": "https://www.sagretoscane.com/feste/gr/roccastrada/mercatino-di-natale-e-casetta-di-babbo-natale-ribolla.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-19",
+          "2026-12-19"
+        ]
+      ],
+      "source_hash": "761f64e08edecfc130dd48d7fb92a1e7f038cf8caee0423e0949092c7fd2789a",
+      "modified_at": "20261217T114630Z",
+      "status": "CONFIRMED",
+      "location": "Roccastrada (GR), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Il Villaggio di Babbo Natale",
       "url": "https://www.sagretoscane.com/feste/pi/castellina-marittima/il-villaggio-di-babbo-natale-castellina.html",
       "category": "Feste e Folclore",
@@ -7506,6 +7526,26 @@
       "note": ""
     },
     {
+      "name": "Presepi nel Borgo",
+      "url": "https://www.sagretoscane.com/feste/ar/castiglion-fibocchi/presepi-nel-borgo-gello-biscardo.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-20",
+          "2026-12-20"
+        ],
+        [
+          "2026-12-27",
+          "2026-12-27"
+        ]
+      ],
+      "source_hash": "0fa10c1580b7e3d79b10ec10154669140dae714c67a58465a2fdcf744d50f018",
+      "modified_at": "20261217T114630Z",
+      "status": "CONFIRMED",
+      "location": "Castiglion Fibocchi (AR), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Natale a Terontola",
       "url": "https://www.sagretoscane.com/feste/ar/cortona/natale-a-terontola.html",
       "category": "Feste e Folclore",
@@ -7551,6 +7591,22 @@
       "modified_at": "20261214T225541Z",
       "status": "CONFIRMED",
       "location": "Viareggio (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Natale a Murlo",
+      "url": "https://www.sagretoscane.com/feste/si/murlo/natale-a-murlo.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-20",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "c54e29fbb33f51a1a1ca94657cae131a4807f7243467250c9d17e6fa5d819550",
+      "modified_at": "20261217T114630Z",
+      "status": "CONFIRMED",
+      "location": "Murlo (SI), Toscana, Italia",
       "note": ""
     },
     {
@@ -7910,5 +7966,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261216T160615Z"
+  "updated_at": "20261217T114630Z"
 }

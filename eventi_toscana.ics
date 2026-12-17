@@ -4,7 +4,7 @@ PRODID:-//jazia//Eventi Toscana - calendario non ufficiale//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Eventi in Toscana
-X-WR-CALDESC:Ultima modifica dati: 2026-12-16. Fonte: SagreToscane.com. Cal
+X-WR-CALDESC:Ultima modifica dati: 2026-12-17. Fonte: SagreToscane.com. Cal
  endario non ufficiale.
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
@@ -10279,6 +10279,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:cfa16d5f15c0c08eda075d2308817ad7@sagre-toscana.jazia
+DTSTAMP:20261217T114630Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY;LANGUAGE=it:Mercatino di Natale e Casetta di Babbo Natale
+LOCATION:Roccastrada (GR)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/gr/roccastrada/mercatino-di-natale-e-casetta-
+ di-babbo-natale-ribolla.html\nLe date indicano i giorni della manifestazio
+ ne\, non un’apertura di 24 ore. Verificare orari\, prenotazioni ed event
+ uali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/gr/roccastrada/mercatino-di-natale-e
+ -casetta-di-babbo-natale-ribolla.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:2b6ed53c71862df762383b1409115cd1@sagre-toscana.jazia
 DTSTAMP:20261205T142951Z
 DTSTART;VALUE=DATE:20261219
@@ -10393,6 +10412,44 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:fae4a48d76343f08e14eecddd85564cd@sagre-toscana.jazia
+DTSTAMP:20261217T114630Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY;LANGUAGE=it:Presepi nel Borgo
+LOCATION:Castiglion Fibocchi (AR)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/ar/castiglion-fibocchi/presepi-nel-borgo-gell
+ o-biscardo.html\nLe date indicano i giorni della manifestazione\, non un
+ ’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali variaz
+ ioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/ar/castiglion-fibocchi/presepi-nel-b
+ orgo-gello-biscardo.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:4e81bebe90720a900b0c73d26b785e3a@sagre-toscana.jazia
+DTSTAMP:20261217T114630Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY;LANGUAGE=it:Presepi nel Borgo
+LOCATION:Castiglion Fibocchi (AR)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/ar/castiglion-fibocchi/presepi-nel-borgo-gell
+ o-biscardo.html\nLe date indicano i giorni della manifestazione\, non un
+ ’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali variaz
+ ioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/ar/castiglion-fibocchi/presepi-nel-b
+ orgo-gello-biscardo.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:6c012a1e1e36e76b93d85b19f3eeaaaa@sagre-toscana.jazia
 DTSTAMP:20261212T205231Z
 DTSTART;VALUE=DATE:20261220
@@ -10440,6 +10497,23 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  dicano i giorni della manifestazione\, non un’apertura di 24 ore. Verifi
  care orari\, prenotazioni ed eventuali variazioni nella scheda originale.
 URL:https://www.sagretoscane.com/feste/lu/viareggio/rombo-di-natale.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:2551c5946032ef8deb2c715ae45d7f5b@sagre-toscana.jazia
+DTSTAMP:20261217T114630Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY;LANGUAGE=it:Natale a Murlo
+LOCATION:Murlo (SI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/si/murlo/natale-a-murlo.html\nLe date indican
+ o i giorni della manifestazione\, non un’apertura di 24 ore. Verificare 
+ orari\, prenotazioni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/si/murlo/natale-a-murlo.html
 CATEGORIES:Feste e Folclore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
