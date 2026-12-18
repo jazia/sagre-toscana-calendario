@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-17",
+  "extracted_at": "2026-12-18",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -48,7 +48,7 @@
     },
     {
       "page": 12,
-      "count": 2
+      "count": 7
     }
   ],
   "events": [
@@ -5226,24 +5226,6 @@
       "note": ""
     },
     {
-      "id": 109,
-      "name": "Santo Spirito in Fiera",
-      "location": "Piazza Santo Spirito, Firenze (FI), Toscana, Italia",
-      "category": "Fiere e Mercati",
-      "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/santo-spirito-in-fiera.html",
-      "source_page": 11,
-      "periods": [
-        [
-          "2026-11-22",
-          "2026-11-22"
-        ]
-      ],
-      "note": "",
-      "source_hash": "f8bc7fc8650ed56a684906c0e7f9260fec6528063035a61eb0d268d5092b28c0",
-      "modified_at": "20261110T133552Z",
-      "status": "CONFIRMED"
-    },
-    {
       "name": "Mercatino usato, vintage & ficattola",
       "url": "https://www.sagretoscane.com/fiere-mercati/fi/montespertoli/mercatino-usato-vintage-ficattola-anselmo.html",
       "category": "Fiere e Mercati",
@@ -7510,6 +7492,22 @@
       "status": "CONFIRMED"
     },
     {
+      "name": "Mercato Bio e Km0 di Cecina",
+      "url": "https://www.sagretoscane.com/fiere-mercati/li/cecina/mercato-bio-cecina.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-19",
+          "2026-12-19"
+        ]
+      ],
+      "source_hash": "2c45d19af30876948621dc6dffd224d27086d12f94104566dbb31022c1eaca8e",
+      "modified_at": "20261218T112741Z",
+      "status": "CONFIRMED",
+      "location": "Cecina (LI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Mercatino del vintage",
       "url": "https://www.sagretoscane.com/fiere-mercati/ms/aulla/mercatino-del-vintage.html",
       "category": "Fiere e Mercati",
@@ -7708,6 +7706,38 @@
       "note": ""
     },
     {
+      "name": "Mercatino dell'antiquariato",
+      "url": "https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/mercatino-dell-antiquariato-pontremoli.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-20",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "f4f99a041fa0b168281c2bfdb40096b2197979b69978383ad65aa5634bd16646",
+      "modified_at": "20261218T112741Z",
+      "status": "CONFIRMED",
+      "location": "Pontremoli (MS), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Ponsacco Retrò",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pi/ponsacco/ponsacco-retro.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-20",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "40fd5cc2b7b98ca8cce2c50a860051362aaaded89a8f84db68b6e639ac02bf9d",
+      "modified_at": "20261218T112741Z",
+      "status": "CONFIRMED",
+      "location": "Ponsacco (PI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Lugnano in soffitta",
       "url": "https://www.sagretoscane.com/fiere-mercati/pi/vicopisano/lugnano-in-soffitta.html",
       "category": "Fiere e Mercati",
@@ -7787,6 +7817,22 @@
       "modified_at": "20261216T012159Z",
       "status": "CONFIRMED",
       "location": "Londa (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Presepe Vivente",
+      "url": "https://www.sagretoscane.com/feste/ar/castelfranco-piandisco/presepe-vivente-pian-di-sco.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-26",
+          "2026-12-26"
+        ]
+      ],
+      "source_hash": "aa3dae799aca9c8cef2fb7d647a77b2cedeae2f5aa18d855241dded8af144fab",
+      "modified_at": "20261218T112741Z",
+      "status": "CONFIRMED",
+      "location": "Castelfranco Piandiscò (AR), Toscana, Italia",
       "note": ""
     },
     {
@@ -7886,6 +7932,24 @@
       "note": ""
     },
     {
+      "id": 109,
+      "name": "Santo Spirito in Fiera",
+      "location": "Piazza Santo Spirito, Firenze (FI), Toscana, Italia",
+      "category": "Fiere e Mercati",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/santo-spirito-in-fiera.html",
+      "source_page": 11,
+      "periods": [
+        [
+          "2026-12-27",
+          "2026-12-27"
+        ]
+      ],
+      "note": "",
+      "source_hash": "412a913c7c38fd9a8cf2d8267c80d979d400848613861582d5e68e0f4753b4b0",
+      "modified_at": "20261218T112741Z",
+      "status": "CONFIRMED"
+    },
+    {
       "name": "Mercatini in Val d'Orcia",
       "url": "https://www.sagretoscane.com/fiere-mercati/si/san-quirico-dorcia/mercatini-in-val-d-orcia-san-quirico-d-orcia.html",
       "category": "Fiere e Mercati",
@@ -7966,5 +8030,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261217T114630Z"
+  "updated_at": "20261218T112741Z"
 }
