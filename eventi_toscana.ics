@@ -4,7 +4,7 @@ PRODID:-//jazia//Eventi Toscana - calendario non ufficiale//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Eventi in Toscana
-X-WR-CALDESC:Ultima modifica dati: 2026-12-18. Fonte: SagreToscane.com. Cal
+X-WR-CALDESC:Ultima modifica dati: 2026-12-19. Fonte: SagreToscane.com. Cal
  endario non ufficiale.
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
@@ -7506,25 +7506,6 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
-UID:152e92467dfd58f92423210c8f66bcea@sagre-toscana.jazia
-DTSTAMP:20261119T143045Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY;LANGUAGE=it:Il Sabato nel Villaggio
-LOCATION:Castellina in Chianti (SI)\, Toscana\, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/si/castellina-in-chianti/il-sabato-ne
- l-villaggio-castellina-in-chianti.html\nLe date indicano i giorni della ma
- nifestazione\, non un’apertura di 24 ore. Verificare orari\, prenotazion
- i ed eventuali variazioni nella scheda originale.
-URL:https://www.sagretoscane.com/fiere-mercati/si/castellina-in-chianti/il-
- sabato-nel-villaggio-castellina-in-chianti.html
-CATEGORIES:Fiere e Mercati
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
 UID:064f4ffe161f1e70862e190c8747440e@sagre-toscana.jazia
 DTSTAMP:20261029T113616Z
 DTSTART;VALUE=DATE:20261121
@@ -8462,6 +8443,63 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
 URL:https://www.sagretoscane.com/sagre/gr/capalbio/sagra-della-bruscagna.ht
  ml
 CATEGORIES:Sagre gastronomiche
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:00dc5773b3d0633996287dc55be6fd03@sagre-toscana.jazia
+DTSTAMP:20261219T105254Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261209
+SUMMARY;LANGUAGE=it:Magico Natale a Villa Reale di Marlia
+LOCATION:Lucca (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/lu/lucca/natale-a-villa-reale-lucca.html\nLe 
+ date indicano i giorni della manifestazione\, non un’apertura di 24 ore.
+  Verificare orari\, prenotazioni ed eventuali variazioni nella scheda orig
+ inale.
+URL:https://www.sagretoscane.com/feste/lu/lucca/natale-a-villa-reale-lucca.
+ html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:e2a6b3f273d7711e97e7c4222db6604d@sagre-toscana.jazia
+DTSTAMP:20261219T105254Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+SUMMARY;LANGUAGE=it:Magico Natale a Villa Reale di Marlia
+LOCATION:Lucca (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/lu/lucca/natale-a-villa-reale-lucca.html\nLe 
+ date indicano i giorni della manifestazione\, non un’apertura di 24 ore.
+  Verificare orari\, prenotazioni ed eventuali variazioni nella scheda orig
+ inale.
+URL:https://www.sagretoscane.com/feste/lu/lucca/natale-a-villa-reale-lucca.
+ html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:3432b07821d234e741d7ad8dfab63c1f@sagre-toscana.jazia
+DTSTAMP:20261219T105254Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+SUMMARY;LANGUAGE=it:Magico Natale a Villa Reale di Marlia
+LOCATION:Lucca (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/lu/lucca/natale-a-villa-reale-lucca.html\nLe 
+ date indicano i giorni della manifestazione\, non un’apertura di 24 ore.
+  Verificare orari\, prenotazioni ed eventuali variazioni nella scheda orig
+ inale.
+URL:https://www.sagretoscane.com/feste/lu/lucca/natale-a-villa-reale-lucca.
+ html
+CATEGORIES:Feste e Folclore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -9445,6 +9483,44 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:88ec1e315b9134e60951d2da7d37fccb@sagre-toscana.jazia
+DTSTAMP:20261219T105254Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY;LANGUAGE=it:Magico Natale
+LOCATION:Ponte Buggianese (PT)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pt/ponte-buggianese/natale-ponte-buggianese.h
+ tml\nLe date indicano i giorni della manifestazione\, non un’apertura di
+  24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sch
+ eda originale.
+URL:https://www.sagretoscane.com/feste/pt/ponte-buggianese/natale-ponte-bug
+ gianese.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:1e95608e661533bdb72070a512cd265a@sagre-toscana.jazia
+DTSTAMP:20261219T105254Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY;LANGUAGE=it:Magico Natale
+LOCATION:Ponte Buggianese (PT)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pt/ponte-buggianese/natale-ponte-buggianese.h
+ tml\nLe date indicano i giorni della manifestazione\, non un’apertura di
+  24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sch
+ eda originale.
+URL:https://www.sagretoscane.com/feste/pt/ponte-buggianese/natale-ponte-bug
+ gianese.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:3c64731f338205fd087c035bac472bd6@sagre-toscana.jazia
 DTSTAMP:20261130T170643Z
 DTSTART;VALUE=DATE:20261208
@@ -9687,6 +9763,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
 URL:https://www.sagretoscane.com/sagre/si/cetona/bico-winter-edition-cetona
  .html
 CATEGORIES:Sagre gastronomiche
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:4eeaff46f13bd42bd7a6be19695e9b42@sagre-toscana.jazia
+DTSTAMP:20261219T105254Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270101
+SUMMARY;LANGUAGE=it:Buone Feste\, Portoferraio
+LOCATION:Portoferraio (LI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/li/portoferraio/buone-feste-portoferraio.html
+ \nLe date indicano i giorni della manifestazione\, non un’apertura di 24
+  ore. Verificare orari\, prenotazioni ed eventuali variazioni nella scheda
+  originale.
+URL:https://www.sagretoscane.com/feste/li/portoferraio/buone-feste-portofer
+ raio.html
+CATEGORIES:Feste e Folclore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -10412,6 +10507,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:739bf4c25b3298f85c4881dc371455b3@sagre-toscana.jazia
+DTSTAMP:20261219T105254Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY;LANGUAGE=it:Il Sabato nel Villaggio
+LOCATION:Castellina in Chianti (SI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/si/castellina-in-chianti/il-sabato-ne
+ l-villaggio-castellina-in-chianti.html\nLe date indicano i giorni della ma
+ nifestazione\, non un’apertura di 24 ore. Verificare orari\, prenotazion
+ i ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/si/castellina-in-chianti/il-
+ sabato-nel-villaggio-castellina-in-chianti.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:fae4a48d76343f08e14eecddd85564cd@sagre-toscana.jazia
 DTSTAMP:20261217T114630Z
 DTSTART;VALUE=DATE:20261220
@@ -10515,6 +10629,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  orari\, prenotazioni ed eventuali variazioni nella scheda originale.
 URL:https://www.sagretoscane.com/feste/si/murlo/natale-a-murlo.html
 CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:f0869ddabd618015471968f1801ebda0@sagre-toscana.jazia
+DTSTAMP:20261219T105254Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY;LANGUAGE=it:Mercatini di Natale
+LOCATION:Castelfranco Piandiscò (AR)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/ar/castelfranco-piandisco/mercatini-d
+ i-natale-faella.html\nLe date indicano i giorni della manifestazione\, non
+  un’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali var
+ iazioni nella scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/ar/castelfranco-piandisco/me
+ rcatini-di-natale-faella.html
+CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -10635,6 +10768,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:fd1ff0c9fe2a20c41ec405e8f5f4dc0f@sagre-toscana.jazia
+DTSTAMP:20261219T105254Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY;LANGUAGE=it:Mostra Mercato del Disco
+LOCATION:Lucca (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/lu/lucca/mostra-mercato-del-disco-luc
+ ca.html\nLe date indicano i giorni della manifestazione\, non un’apertur
+ a di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella
+  scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/lu/lucca/mostra-mercato-del-
+ disco-lucca.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:e8e90c870b1eef2074bd139361716c1b@sagre-toscana.jazia
 DTSTAMP:20261218T112741Z
 DTSTART;VALUE=DATE:20261220
@@ -10667,6 +10819,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  nale.
 URL:https://www.sagretoscane.com/fiere-mercati/pi/ponsacco/ponsacco-retro.h
  tml
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:4d6415ac26b0e321540afecce8c5640b@sagre-toscana.jazia
+DTSTAMP:20261219T105254Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY;LANGUAGE=it:Mercato della Terra di San Miniato
+LOCATION:San Miniato (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/pi/san-miniato/mercatale-di-san-minia
+ to.html\nLe date indicano i giorni della manifestazione\, non un’apertur
+ a di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella
+  scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/pi/san-miniato/mercatale-di-
+ san-miniato.html
 CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -10899,6 +11070,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:4ab1a0514ad45f4bd17a7db026a17bcf@sagre-toscana.jazia
+DTSTAMP:20261219T105254Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY;LANGUAGE=it:Kennedy Shopping
+LOCATION:Firenze (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/fi/firenze/kennedy-shopping-firenze.h
+ tml\nLe date indicano i giorni della manifestazione\, non un’apertura di
+  24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sch
+ eda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/fi/firenze/kennedy-shopping-
+ firenze.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:7dd482996358769d25d056db45077148@sagre-toscana.jazia
 DTSTAMP:20261218T112741Z
 DTSTART;VALUE=DATE:20261227
@@ -10985,6 +11175,40 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
 URL:https://www.sagretoscane.com/feste/ms/casola-in-lunigiana/la-befana-par
  te-da-regnano.html
 CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:22bff12e966d3c61dec73ca8c7cd1bdb@sagre-toscana.jazia
+DTSTAMP:20261219T105254Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270107
+SUMMARY;LANGUAGE=it:La Befana a Quercia
+LOCATION:Aulla (MS)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/ms/aulla/la-befana-a-quercia.html\nLe date in
+ dicano i giorni della manifestazione\, non un’apertura di 24 ore. Verifi
+ care orari\, prenotazioni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/ms/aulla/la-befana-a-quercia.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:e58786d4e5fdd86d34b3802a9b46a89f@sagre-toscana.jazia
+DTSTAMP:20261219T105254Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY;LANGUAGE=it:Dolce & Farina
+LOCATION:Fivizzano (MS)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/rassegne/ms/fivizzano/dolce-farina.html\nLe date in
+ dicano i giorni della manifestazione\, non un’apertura di 24 ore. Verifi
+ care orari\, prenotazioni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/rassegne/ms/fivizzano/dolce-farina.html
+CATEGORIES:Eventi enogastronomici
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC

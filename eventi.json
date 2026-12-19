@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-18",
+  "extracted_at": "2026-12-19",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -48,7 +48,15 @@
     },
     {
       "page": 12,
-      "count": 7
+      "count": 10
+    },
+    {
+      "page": 13,
+      "count": 10
+    },
+    {
+      "page": 14,
+      "count": 6
     }
   ],
   "events": [
@@ -5178,22 +5186,6 @@
       "note": ""
     },
     {
-      "name": "Il Sabato nel Villaggio",
-      "url": "https://www.sagretoscane.com/fiere-mercati/si/castellina-in-chianti/il-sabato-nel-villaggio-castellina-in-chianti.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-11-21",
-          "2026-11-21"
-        ]
-      ],
-      "source_hash": "12f025eee0ae3169e2853bc6810db7d4c7c1426f5597e33722a52697b2721d40",
-      "modified_at": "20261119T143045Z",
-      "status": "CONFIRMED",
-      "location": "Castellina in Chianti (SI), Toscana, Italia",
-      "note": ""
-    },
-    {
       "name": "Mostra Mercato del Tartufo Bianco e Nero del Mugello",
       "url": "https://www.sagretoscane.com/rassegne/fi/borgo-san-lorenzo/mostra-mercato-del-tartufo-bianco-e-nero-del-mugello.html",
       "category": "Eventi enogastronomici",
@@ -5919,6 +5911,30 @@
       "modified_at": "20261123T161000Z",
       "status": "CONFIRMED",
       "location": "Capalbio (GR), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Magico Natale a Villa Reale di Marlia",
+      "url": "https://www.sagretoscane.com/feste/lu/lucca/natale-a-villa-reale-lucca.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-05",
+          "2026-12-08"
+        ],
+        [
+          "2026-12-12",
+          "2026-12-13"
+        ],
+        [
+          "2026-12-19",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "890b1cc0a2d921e6893f8bd3bd151f5dad2ba825d0a304c00c381145f5a95553",
+      "modified_at": "20261219T105254Z",
+      "status": "CONFIRMED",
+      "location": "Lucca (LU), Toscana, Italia",
       "note": ""
     },
     {
@@ -6718,6 +6734,26 @@
       "note": ""
     },
     {
+      "name": "Magico Natale",
+      "url": "https://www.sagretoscane.com/feste/pt/ponte-buggianese/natale-ponte-buggianese.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-08",
+          "2026-12-08"
+        ],
+        [
+          "2026-12-20",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "9fa209bbbfdceb475de8c73f921ac2b2527c303ee46c369f8d6bf4e56c171c85",
+      "modified_at": "20261219T105254Z",
+      "status": "CONFIRMED",
+      "location": "Ponte Buggianese (PT), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Mostra Scambio di cose vecchie e usate",
       "url": "https://www.sagretoscane.com/fiere-mercati/ar/castiglion-fiorentino/mostra-scambio-di-cose-vecchie-e-usate.html",
       "category": "Fiere e Mercati",
@@ -6911,6 +6947,22 @@
       "modified_at": "20261208T165318Z",
       "status": "CONFIRMED",
       "location": "Cetona (SI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Buone Feste, Portoferraio",
+      "url": "https://www.sagretoscane.com/feste/li/portoferraio/buone-feste-portoferraio.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-12",
+          "2026-12-31"
+        ]
+      ],
+      "source_hash": "6ab05e28f42ebcfc2ab10cc41239eeb834296ef4b66b219481ef9eaa5fa7ef75",
+      "modified_at": "20261219T105254Z",
+      "status": "CONFIRMED",
+      "location": "Portoferraio (LI), Toscana, Italia",
       "note": ""
     },
     {
@@ -7524,6 +7576,22 @@
       "note": ""
     },
     {
+      "name": "Il Sabato nel Villaggio",
+      "url": "https://www.sagretoscane.com/fiere-mercati/si/castellina-in-chianti/il-sabato-nel-villaggio-castellina-in-chianti.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-19",
+          "2026-12-19"
+        ]
+      ],
+      "source_hash": "979488babadaf80df8ab46b542ec85d05002ba1a59a8ece5cca1e849f6d2d714",
+      "modified_at": "20261219T105254Z",
+      "status": "CONFIRMED",
+      "location": "Castellina in Chianti (SI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Presepi nel Borgo",
       "url": "https://www.sagretoscane.com/feste/ar/castiglion-fibocchi/presepi-nel-borgo-gello-biscardo.html",
       "category": "Feste e Folclore",
@@ -7605,6 +7673,22 @@
       "modified_at": "20261217T114630Z",
       "status": "CONFIRMED",
       "location": "Murlo (SI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Mercatini di Natale",
+      "url": "https://www.sagretoscane.com/fiere-mercati/ar/castelfranco-piandisco/mercatini-di-natale-faella.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-20",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "f4d55311b73612aadc8749fe5db990541de1a9171290fb9cf6b195ffc9bfa77e",
+      "modified_at": "20261219T105254Z",
+      "status": "CONFIRMED",
+      "location": "Castelfranco Piandiscò (AR), Toscana, Italia",
       "note": ""
     },
     {
@@ -7706,6 +7790,22 @@
       "note": ""
     },
     {
+      "name": "Mostra Mercato del Disco",
+      "url": "https://www.sagretoscane.com/fiere-mercati/lu/lucca/mostra-mercato-del-disco-lucca.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-20",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "39532a4cad9a31f69af464da771adfd63be531b240ab5ff0991bbfa491b0faf3",
+      "modified_at": "20261219T105254Z",
+      "status": "CONFIRMED",
+      "location": "Lucca (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Mercatino dell'antiquariato",
       "url": "https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/mercatino-dell-antiquariato-pontremoli.html",
       "category": "Fiere e Mercati",
@@ -7735,6 +7835,22 @@
       "modified_at": "20261218T112741Z",
       "status": "CONFIRMED",
       "location": "Ponsacco (PI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Mercato della Terra di San Miniato",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pi/san-miniato/mercatale-di-san-miniato.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-20",
+          "2026-12-20"
+        ]
+      ],
+      "source_hash": "674909a7936569464dc4d27e26f172a4b8d5e3e7b74b77619ad7a22849492a49",
+      "modified_at": "20261219T105254Z",
+      "status": "CONFIRMED",
+      "location": "San Miniato (PI), Toscana, Italia",
       "note": ""
     },
     {
@@ -7932,6 +8048,22 @@
       "note": ""
     },
     {
+      "name": "Kennedy Shopping",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/kennedy-shopping-firenze.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-27",
+          "2026-12-27"
+        ]
+      ],
+      "source_hash": "9b8c4abbb9ab3d3c51690a7485fb2e14a378da39c7bca907126172dcf3b014b2",
+      "modified_at": "20261219T105254Z",
+      "status": "CONFIRMED",
+      "location": "Firenze (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "id": 109,
       "name": "Santo Spirito in Fiera",
       "location": "Piazza Santo Spirito, Firenze (FI), Toscana, Italia",
@@ -8014,6 +8146,38 @@
       "note": ""
     },
     {
+      "name": "La Befana a Quercia",
+      "url": "https://www.sagretoscane.com/feste/ms/aulla/la-befana-a-quercia.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-05",
+          "2027-01-06"
+        ]
+      ],
+      "source_hash": "6805d6a159d8109ec932f32374b786c24a69d9d90871f62d24bfab8dabcafd68",
+      "modified_at": "20261219T105254Z",
+      "status": "CONFIRMED",
+      "location": "Aulla (MS), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Dolce & Farina",
+      "url": "https://www.sagretoscane.com/rassegne/ms/fivizzano/dolce-farina.html",
+      "category": "Eventi enogastronomici",
+      "periods": [
+        [
+          "2027-01-09",
+          "2027-01-09"
+        ]
+      ],
+      "source_hash": "537b5321d2531e6c0ef20f11406843dd6dbd45c37d1069a7486a6a98885a315e",
+      "modified_at": "20261219T105254Z",
+      "status": "CONFIRMED",
+      "location": "Fivizzano (MS), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Birraio dell'Anno",
       "url": "https://www.sagretoscane.com/rassegne/fi/firenze/birraio-dell-anno.html",
       "category": "Eventi enogastronomici",
@@ -8030,5 +8194,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261218T112741Z"
+  "updated_at": "20261219T105254Z"
 }
