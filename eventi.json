@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-19",
+  "extracted_at": "2026-12-20",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -52,10 +52,6 @@
     },
     {
       "page": 13,
-      "count": 10
-    },
-    {
-      "page": 14,
       "count": 6
     }
   ],
@@ -8194,5 +8190,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261219T105254Z"
+  "updated_at": "20261220T105552Z"
 }

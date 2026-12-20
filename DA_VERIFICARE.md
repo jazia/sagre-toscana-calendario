@@ -3,7 +3,6 @@
 Le schede ambigue nuove non entrano nel feed; per quelle già pubblicate resta l’ultima versione verificata.
 
 - [Presepe Vivente a Le Ville](https://www.sagretoscane.com/feste/ar/monterchi/presepe-vivente-a-le-ville.html): Intervallo a cavallo di due anni da verificare.
-- [Mercato Contadino del Casentino](https://www.sagretoscane.com/fiere-mercati/ar/poppi/mercato-contadino-casentino.html): Date del programma discordanti con intestazione.
 - [Sagra della Pecora](https://www.sagretoscane.com/sagre/fi/campi-bisenzio/sagra-della-pecora-campi.html): Date del programma discordanti con intestazione.
 - [Natale a Marciana](https://www.sagretoscane.com/feste/li/marciana/natale-a-marciana.html): Date del programma discordanti con intestazione.
 - [Weihnachtsmarkt, Mercato di Natale](https://www.sagretoscane.com/fiere-mercati/fi/firenze/weihnachtsmarkt-mercatino-di-natale-tedesco.html): Rassegna lunga: serve controllo del programma.
