@@ -3,13 +3,6 @@
 Le schede ambigue nuove non entrano nel feed; per quelle già pubblicate resta l’ultima versione verificata.
 
 - [Presepe Vivente a Le Ville](https://www.sagretoscane.com/feste/ar/monterchi/presepe-vivente-a-le-ville.html): Intervallo a cavallo di due anni da verificare.
-- [Sagra della Pecora](https://www.sagretoscane.com/sagre/fi/campi-bisenzio/sagra-della-pecora-campi.html): Date del programma discordanti con intestazione.
-- [Natale a Marciana](https://www.sagretoscane.com/feste/li/marciana/natale-a-marciana.html): Date del programma discordanti con intestazione.
-- [Weihnachtsmarkt, Mercato di Natale](https://www.sagretoscane.com/fiere-mercati/fi/firenze/weihnachtsmarkt-mercatino-di-natale-tedesco.html): Rassegna lunga: serve controllo del programma.
-- [Natale in Corso](https://www.sagretoscane.com/fiere-mercati/fi/barberino-di-mugello/natale-in-corso.html): Date del programma discordanti con intestazione.
-- [La Fierùola delle Bigonce](https://www.sagretoscane.com/fiere-mercati/po/prato/la-fieruola-delle-bigonce.html): Giorni effettivi non ricavabili con certezza dal testo.
-- [Mercatino delle Monache](https://www.sagretoscane.com/fiere-mercati/pi/san-giuliano-terme/mercatino-delle-monache-san-giuliano-terme.html): Date del programma discordanti con intestazione.
-- [Collezionisti in Piazza - Edizione Natalizia](https://www.sagretoscane.com/fiere-mercati/fi/scarperia-e-san-piero/collezionisti-in-piazza-2.html): Date del programma discordanti con intestazione.
 - [Presepe Vivente a Villa Collemandina](https://www.sagretoscane.com/feste/lu/villa-collemandina/presepe-vivente-a-villa-collemandina.html): Date del programma discordanti con intestazione.
 - [Mercatini di Natale](https://www.sagretoscane.com/fiere-mercati/po/prato/mercatini-di-natale-prato.html): Intervallo non chiaro.
 - [La Baita di Babbo Natale](https://www.sagretoscane.com/feste/pt/montecatini-terme/la-baita-di-babbo-natale.html): Rassegna lunga: serve controllo del programma.

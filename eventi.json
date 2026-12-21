@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-20",
+  "extracted_at": "2026-12-21",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -44,15 +44,7 @@
     },
     {
       "page": 11,
-      "count": 10
-    },
-    {
-      "page": 12,
-      "count": 10
-    },
-    {
-      "page": 13,
-      "count": 6
+      "count": 3
     }
   ],
   "events": [
@@ -5262,22 +5254,6 @@
       "note": ""
     },
     {
-      "name": "Pescia Antiqua",
-      "url": "https://www.sagretoscane.com/fiere-mercati/pt/pescia/pescia-antiqua.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-11-22",
-          "2026-11-22"
-        ]
-      ],
-      "source_hash": "45b298124b6ad97f0814453229d9752cf0f90df42e7e405e313eda995dbfa464",
-      "modified_at": "20261106T130200Z",
-      "status": "CONFIRMED",
-      "location": "Pescia (PT), Toscana, Italia",
-      "note": ""
-    },
-    {
       "name": "Valdambra Terra di Eccellenze",
       "url": "https://www.sagretoscane.com/rassegne/ar/bucine/valdambra-terra-di-eccellenze-bucine.html",
       "category": "Eventi enogastronomici",
@@ -6416,42 +6392,6 @@
       "note": ""
     },
     {
-      "id": 30,
-      "name": "L’Angolo del Tempo",
-      "location": "Piazza Gramsci, Castelfiorentino (FI), Toscana, Italia",
-      "category": "Fiere e Mercati",
-      "url": "https://www.sagretoscane.com/fiere-mercati/fi/castelfiorentino/l-angolo-del-tempo-castelfiorentino.html",
-      "source_page": 3,
-      "periods": [
-        [
-          "2026-12-06",
-          "2026-12-06"
-        ]
-      ],
-      "note": "",
-      "source_hash": "7ba39ffce23cd3c1f7688d89f3dcab9d9df1b22e7e922929ae9a03fb89bb9e97",
-      "modified_at": "20261119T143045Z",
-      "status": "CONFIRMED"
-    },
-    {
-      "id": 25,
-      "name": "Collezionare in Dalmazia",
-      "location": "Piazza Dalmazia, Firenze (FI), Toscana, Italia",
-      "category": "Fiere e Mercati",
-      "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/collezionare-in-dalmazia.html",
-      "source_page": 3,
-      "periods": [
-        [
-          "2026-12-06",
-          "2026-12-06"
-        ]
-      ],
-      "note": "",
-      "source_hash": "16b59a382c38fd264193baff36043f719c263fc58d3b04af01c6e3e2d4b95611",
-      "modified_at": "20261205T142951Z",
-      "status": "CONFIRMED"
-    },
-    {
       "id": 86,
       "name": "Galluzzo in fiera",
       "location": "Piazza Niccolò Acciaioli, Galluzzo, Firenze (FI), Toscana, Italia",
@@ -7522,24 +7462,6 @@
       "note": ""
     },
     {
-      "id": 94,
-      "name": "L'Angolo del Collezionista a Grosseto",
-      "location": "Grosseto (GR), Toscana, Italia",
-      "category": "Fiere e Mercati",
-      "url": "https://www.sagretoscane.com/fiere-mercati/gr/grosseto/l-angolo-del-collezionista-grosseto.html",
-      "source_page": 10,
-      "periods": [
-        [
-          "2026-12-19",
-          "2026-12-19"
-        ]
-      ],
-      "note": "",
-      "source_hash": "8aecbf17b1f66ee258a62a3ce1b6e2a93b075200309a747fb0b4956ec0e4f22a",
-      "modified_at": "20261122T132703Z",
-      "status": "CONFIRMED"
-    },
-    {
       "name": "Mercato Bio e Km0 di Cecina",
       "url": "https://www.sagretoscane.com/fiere-mercati/li/cecina/mercato-bio-cecina.html",
       "category": "Fiere e Mercati",
@@ -7882,22 +7804,20 @@
       "note": ""
     },
     {
-      "id": 87,
-      "name": "L'Angolo del Collezionista a Siena",
-      "location": "Piazza del Mercato, Siena (SI), Toscana, Italia",
-      "category": "Fiere e Mercati",
-      "url": "https://www.sagretoscane.com/fiere-mercati/si/siena/l-angolo-del-collezionista-siena.html",
-      "source_page": 9,
+      "name": "Aspettando i Natalecci",
+      "url": "https://www.sagretoscane.com/feste/lu/minucciano/aspettando-i-natalecci.html",
+      "category": "Feste e Folclore",
       "periods": [
         [
-          "2026-12-20",
-          "2026-12-20"
+          "2026-12-24",
+          "2026-12-24"
         ]
       ],
-      "note": "",
-      "source_hash": "42993a1639cca79b162486d88be89f03e49b096fafa53a835f47e77282279eb5",
-      "modified_at": "20261122T132703Z",
-      "status": "CONFIRMED"
+      "source_hash": "b3074d3ea28517a2b8e8a197febb062f46fcf344e080b4cb45d403a06ce1280a",
+      "modified_at": "20261221T131330Z",
+      "status": "CONFIRMED",
+      "location": "Minucciano (LU), Toscana, Italia",
+      "note": ""
     },
     {
       "name": "Fiaccolata di Natale sulla via Francigena",
@@ -8078,6 +7998,38 @@
       "status": "CONFIRMED"
     },
     {
+      "name": "Collezionare in Piazza",
+      "url": "https://www.sagretoscane.com/fiere-mercati/po/prato/collezionare-in-piazza-prato.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-27",
+          "2026-12-27"
+        ]
+      ],
+      "source_hash": "60cd310cbe99d5e9f597924fb79e9081c854c4de9732ede578466f64f1051ecc",
+      "modified_at": "20261221T131330Z",
+      "status": "CONFIRMED",
+      "location": "Prato (PO), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Pescia Antiqua",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pt/pescia/pescia-antiqua.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2026-12-27",
+          "2026-12-27"
+        ]
+      ],
+      "source_hash": "9a56bc3a3c18cbcea80af5c0c3f47275b58ed9bd29020cd7143d5f1f848e995a",
+      "modified_at": "20261221T131330Z",
+      "status": "CONFIRMED",
+      "location": "Pescia (PT), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Mercatini in Val d'Orcia",
       "url": "https://www.sagretoscane.com/fiere-mercati/si/san-quirico-dorcia/mercatini-in-val-d-orcia-san-quirico-d-orcia.html",
       "category": "Fiere e Mercati",
@@ -8142,6 +8094,38 @@
       "note": ""
     },
     {
+      "name": "L’Angolo del Tempo",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/castelfiorentino/l-angolo-del-tempo-castelfiorentino.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-03",
+          "2027-01-03"
+        ]
+      ],
+      "source_hash": "086af93cf038ed9ec6d71e4d2f0492ede5c20595c1cb1dbb3eac62291ce6cbee",
+      "modified_at": "20261221T131330Z",
+      "status": "CONFIRMED",
+      "location": "Castelfiorentino (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Collezionare in Dalmazia",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/collezionare-in-dalmazia.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-03",
+          "2027-01-03"
+        ]
+      ],
+      "source_hash": "d0a8344211a96e740c40e657a6afbfeae3f8def0000a45084a27c51b898ab9f5",
+      "modified_at": "20261221T131330Z",
+      "status": "CONFIRMED",
+      "location": "Firenze (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "La Befana a Quercia",
       "url": "https://www.sagretoscane.com/feste/ms/aulla/la-befana-a-quercia.html",
       "category": "Feste e Folclore",
@@ -8155,6 +8139,22 @@
       "modified_at": "20261219T105254Z",
       "status": "CONFIRMED",
       "location": "Aulla (MS), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Fiera del disco e del fumetto",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/empoli/fiera-del-disco-e-del-fumetto.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      ],
+      "source_hash": "15037d2c76592938024bcc7ac838fd9f3cbebfe529c3e7e1fb26916856a03548",
+      "modified_at": "20261221T131330Z",
+      "status": "CONFIRMED",
+      "location": "Empoli (FI), Toscana, Italia",
       "note": ""
     },
     {
@@ -8174,6 +8174,54 @@
       "note": ""
     },
     {
+      "name": "Fiera del disco e del fumetto",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pt/massa-e-cozzile/fiera-del-disco-e-del-fumetto-massa-e-cozzile.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-15",
+          "2027-01-17"
+        ]
+      ],
+      "source_hash": "5a9fb8cbda65bc4a0d6f73d1a5c65104e7669af25ae67a48b004b793c9b8a455",
+      "modified_at": "20261221T131330Z",
+      "status": "CONFIRMED",
+      "location": "Massa e Cozzile (PT), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "L'Angolo del Collezionista a Siena",
+      "url": "https://www.sagretoscane.com/fiere-mercati/si/siena/l-angolo-del-collezionista-siena.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-17",
+          "2027-01-17"
+        ]
+      ],
+      "source_hash": "be7f581a123ba582229f3c92312b52dc3d673e7c41f1ddc694ca73744ba48d1f",
+      "modified_at": "20261221T131330Z",
+      "status": "CONFIRMED",
+      "location": "Siena (SI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "L'Angolo del Collezionista a Grosseto",
+      "url": "https://www.sagretoscane.com/fiere-mercati/gr/grosseto/l-angolo-del-collezionista-grosseto.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-23",
+          "2027-01-23"
+        ]
+      ],
+      "source_hash": "8d054e3ded1743e3c067b186c0f5d23cd3420598be24f9e9b18030827fed3274",
+      "modified_at": "20261221T131330Z",
+      "status": "CONFIRMED",
+      "location": "Grosseto (GR), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Birraio dell'Anno",
       "url": "https://www.sagretoscane.com/rassegne/fi/firenze/birraio-dell-anno.html",
       "category": "Eventi enogastronomici",
@@ -8190,5 +8238,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261220T105552Z"
+  "updated_at": "20261221T131330Z"
 }

@@ -4,7 +4,7 @@ PRODID:-//jazia//Eventi Toscana - calendario non ufficiale//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Eventi in Toscana
-X-WR-CALDESC:Ultima modifica dati: 2026-12-20. Fonte: SagreToscane.com. Cal
+X-WR-CALDESC:Ultima modifica dati: 2026-12-21. Fonte: SagreToscane.com. Cal
  endario non ufficiale.
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
@@ -7601,25 +7601,6 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
-UID:69faa61243edc863e00cfd39c53f0cc0@sagre-toscana.jazia
-DTSTAMP:20261106T130200Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY;LANGUAGE=it:Pescia Antiqua
-LOCATION:Pescia (PT)\, Toscana\, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/pt/pescia/pescia-antiqua.html\nLe dat
- e indicano i giorni della manifestazione\, non un’apertura di 24 ore. Ve
- rificare orari\, prenotazioni ed eventuali variazioni nella scheda origina
- le.
-URL:https://www.sagretoscane.com/fiere-mercati/pt/pescia/pescia-antiqua.htm
- l
-CATEGORIES:Fiere e Mercati
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
 UID:080c69231f162ec1c2aeedac3f4ac336@sagre-toscana.jazia
 DTSTAMP:20261111T124802Z
 DTSTART;VALUE=DATE:20261122
@@ -9126,44 +9107,6 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
-UID:68f1ad5daf82bdd2f9cdd1a32df6922c@sagre-toscana.jazia
-DTSTAMP:20261119T143045Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY;LANGUAGE=it:L’Angolo del Tempo
-LOCATION:Piazza Gramsci\, Castelfiorentino (FI)\, Toscana\, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/fi/castelfiorentino/l-angolo-del-temp
- o-castelfiorentino.html\nLe date indicano i giorni della manifestazione\, 
- non un’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali 
- variazioni nella scheda originale.
-URL:https://www.sagretoscane.com/fiere-mercati/fi/castelfiorentino/l-angolo
- -del-tempo-castelfiorentino.html
-CATEGORIES:Fiere e Mercati
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
-UID:2d3b6dceb28b83e3e03b29ed45fa32c8@sagre-toscana.jazia
-DTSTAMP:20261205T142951Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY;LANGUAGE=it:Collezionare in Dalmazia
-LOCATION:Piazza Dalmazia\, Firenze (FI)\, Toscana\, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/fi/firenze/collezionare-in-dalmazia.h
- tml\nLe date indicano i giorni della manifestazione\, non un’apertura di
-  24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sch
- eda originale.
-URL:https://www.sagretoscane.com/fiere-mercati/fi/firenze/collezionare-in-d
- almazia.html
-CATEGORIES:Fiere e Mercati
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
 UID:08067f3bc8f29582aad6dd195e9fb19e@sagre-toscana.jazia
 DTSTAMP:20261130T170643Z
 DTSTART;VALUE=DATE:20261206
@@ -10450,25 +10393,6 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
-UID:39790ab561453d80cc0868ddb6edcbee@sagre-toscana.jazia
-DTSTAMP:20261122T132703Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY;LANGUAGE=it:L'Angolo del Collezionista a Grosseto
-LOCATION:Grosseto (GR)\, Toscana\, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/gr/grosseto/l-angolo-del-collezionist
- a-grosseto.html\nLe date indicano i giorni della manifestazione\, non un
- ’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali variaz
- ioni nella scheda originale.
-URL:https://www.sagretoscane.com/fiere-mercati/gr/grosseto/l-angolo-del-col
- lezionista-grosseto.html
-CATEGORIES:Fiere e Mercati
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
 UID:1280c2e79d23e36257500bcf5d1a3476@sagre-toscana.jazia
 DTSTAMP:20261218T112741Z
 DTSTART;VALUE=DATE:20261219
@@ -10882,20 +10806,20 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
-UID:cf66a3c3b7f18ca092df09eab71c16d6@sagre-toscana.jazia
-DTSTAMP:20261122T132703Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY;LANGUAGE=it:L'Angolo del Collezionista a Siena
-LOCATION:Piazza del Mercato\, Siena (SI)\, Toscana\, Italia
+UID:d2e3389bacdef1e5ff3c4bd6186e940c@sagre-toscana.jazia
+DTSTAMP:20261221T131330Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY;LANGUAGE=it:Aspettando i Natalecci
+LOCATION:Minucciano (LU)\, Toscana\, Italia
 DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/si/siena/l-angolo-del-collezionista-s
- iena.html\nLe date indicano i giorni della manifestazione\, non un’apert
- ura di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nel
- la scheda originale.
-URL:https://www.sagretoscane.com/fiere-mercati/si/siena/l-angolo-del-collez
- ionista-siena.html
-CATEGORIES:Fiere e Mercati
+ //www.sagretoscane.com/feste/lu/minucciano/aspettando-i-natalecci.html\nLe
+  date indicano i giorni della manifestazione\, non un’apertura di 24 ore
+ . Verificare orari\, prenotazioni ed eventuali variazioni nella scheda ori
+ ginale.
+URL:https://www.sagretoscane.com/feste/lu/minucciano/aspettando-i-natalecci
+ .html
+CATEGORIES:Feste e Folclore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -11108,6 +11032,44 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:83de0cba394a66d2fbb8d726725665fb@sagre-toscana.jazia
+DTSTAMP:20261221T131330Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY;LANGUAGE=it:Collezionare in Piazza
+LOCATION:Prato (PO)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/po/prato/collezionare-in-piazza-prato
+ .html\nLe date indicano i giorni della manifestazione\, non un’apertura 
+ di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella s
+ cheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/po/prato/collezionare-in-pia
+ zza-prato.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:fa37b240cb792391d879b3dd8fa5c189@sagre-toscana.jazia
+DTSTAMP:20261221T131330Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY;LANGUAGE=it:Pescia Antiqua
+LOCATION:Pescia (PT)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/pt/pescia/pescia-antiqua.html\nLe dat
+ e indicano i giorni della manifestazione\, non un’apertura di 24 ore. Ve
+ rificare orari\, prenotazioni ed eventuali variazioni nella scheda origina
+ le.
+URL:https://www.sagretoscane.com/fiere-mercati/pt/pescia/pescia-antiqua.htm
+ l
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:bef52bb6836f59e6cdbc8c922098f0ae@sagre-toscana.jazia
 DTSTAMP:20261212T205231Z
 DTSTART;VALUE=DATE:20261227
@@ -11180,6 +11142,44 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:f3f8b4a44279db23e48cee715823f08a@sagre-toscana.jazia
+DTSTAMP:20261221T131330Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY;LANGUAGE=it:L’Angolo del Tempo
+LOCATION:Castelfiorentino (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/fi/castelfiorentino/l-angolo-del-temp
+ o-castelfiorentino.html\nLe date indicano i giorni della manifestazione\, 
+ non un’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali 
+ variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/fi/castelfiorentino/l-angolo
+ -del-tempo-castelfiorentino.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:88af8611aa46a18ac0500d4abcb23e3c@sagre-toscana.jazia
+DTSTAMP:20261221T131330Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY;LANGUAGE=it:Collezionare in Dalmazia
+LOCATION:Firenze (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/fi/firenze/collezionare-in-dalmazia.h
+ tml\nLe date indicano i giorni della manifestazione\, non un’apertura di
+  24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sch
+ eda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/fi/firenze/collezionare-in-d
+ almazia.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:22bff12e966d3c61dec73ca8c7cd1bdb@sagre-toscana.jazia
 DTSTAMP:20261219T105254Z
 DTSTART;VALUE=DATE:20270105
@@ -11197,6 +11197,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:9e28d9cc39d1f73c22f03536479ff194@sagre-toscana.jazia
+DTSTAMP:20261221T131330Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+SUMMARY;LANGUAGE=it:Fiera del disco e del fumetto
+LOCATION:Empoli (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/fi/empoli/fiera-del-disco-e-del-fumet
+ to.html\nLe date indicano i giorni della manifestazione\, non un’apertur
+ a di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella
+  scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/fi/empoli/fiera-del-disco-e-
+ del-fumetto.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:e58786d4e5fdd86d34b3802a9b46a89f@sagre-toscana.jazia
 DTSTAMP:20261219T105254Z
 DTSTART;VALUE=DATE:20270109
@@ -11209,6 +11228,63 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  care orari\, prenotazioni ed eventuali variazioni nella scheda originale.
 URL:https://www.sagretoscane.com/rassegne/ms/fivizzano/dolce-farina.html
 CATEGORIES:Eventi enogastronomici
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:a36cb4b66cfe56f6f59320ff4f89d177@sagre-toscana.jazia
+DTSTAMP:20261221T131330Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+SUMMARY;LANGUAGE=it:Fiera del disco e del fumetto
+LOCATION:Massa e Cozzile (PT)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/pt/massa-e-cozzile/fiera-del-disco-e-
+ del-fumetto-massa-e-cozzile.html\nLe date indicano i giorni della manifest
+ azione\, non un’apertura di 24 ore. Verificare orari\, prenotazioni ed e
+ ventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/pt/massa-e-cozzile/fiera-del
+ -disco-e-del-fumetto-massa-e-cozzile.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:8d9b6fb61dd31de956028eec21e7e449@sagre-toscana.jazia
+DTSTAMP:20261221T131330Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY;LANGUAGE=it:L'Angolo del Collezionista a Siena
+LOCATION:Siena (SI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/si/siena/l-angolo-del-collezionista-s
+ iena.html\nLe date indicano i giorni della manifestazione\, non un’apert
+ ura di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nel
+ la scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/si/siena/l-angolo-del-collez
+ ionista-siena.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:9064446a52542e86546614c1ef043d5b@sagre-toscana.jazia
+DTSTAMP:20261221T131330Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY;LANGUAGE=it:L'Angolo del Collezionista a Grosseto
+LOCATION:Grosseto (GR)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/gr/grosseto/l-angolo-del-collezionist
+ a-grosseto.html\nLe date indicano i giorni della manifestazione\, non un
+ ’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali variaz
+ ioni nella scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/gr/grosseto/l-angolo-del-col
+ lezionista-grosseto.html
+CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
