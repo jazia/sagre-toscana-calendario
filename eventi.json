@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-22",
+  "extracted_at": "2026-12-24",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -8055,8 +8055,8 @@
           "2026-12-30"
         ]
       ],
-      "source_hash": "175fc795d7837aa2ff64b1e1f75b634e3dde2066a4dd48dbf31054b55f4aca87",
-      "modified_at": "20261214T225541Z",
+      "source_hash": "801ed878747c5adee7912f2e1c8db6378f3002c0edf71040e5f7454f2156167f",
+      "modified_at": "20261224T123657Z",
       "status": "CONFIRMED",
       "location": "Sorano (GR), Toscana, Italia",
       "note": ""
@@ -8238,5 +8238,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261222T124922Z"
+  "updated_at": "20261224T123657Z"
 }
