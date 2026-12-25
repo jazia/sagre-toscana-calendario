@@ -43,6 +43,7 @@ Le schede ambigue nuove non entrano nel feed; per quelle già pubblicate resta l
 - [Natale a Tavarnuzze](https://www.sagretoscane.com/feste/fi/impruneta/natale-a-tavarnuzze.html): Intervallo a cavallo di due anni da verificare.
 - [Destinazione Natale](https://www.sagretoscane.com/feste/pt/montecatini-terme/natale-a-montecatini-terme.html): Intervallo a cavallo di due anni da verificare.
 - [Natale ad Agliana](https://www.sagretoscane.com/feste/pt/agliana/natale-agliana.html): Intervallo a cavallo di due anni da verificare.
+- [Presepe Vivente a Contignano](https://www.sagretoscane.com/feste/si/radicofani/presepe-vivente-contignano.html): Intervallo a cavallo di due anni da verificare.
 - [Natale a Buonconvento](https://www.sagretoscane.com/fiere-mercati/si/buonconvento/natale-a-buonconvento.html): Intervallo a cavallo di due anni da verificare.
 - [Praesepium il Presepe Vivente](https://www.sagretoscane.com/feste/si/casole-delsa/presepe-vivente.html): Intervallo a cavallo di due anni da verificare.
 - [Natale a Firenze](https://www.sagretoscane.com/feste/fi/firenze/natale-a-firenze.html): Intervallo a cavallo di due anni da verificare.
