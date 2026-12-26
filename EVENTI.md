@@ -1,6 +1,6 @@
 # Elenco degli appuntamenti
 
-Ultima modifica dati: 2026-12-25. 479 manifestazioni, 594 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
+Ultima modifica dati: 2026-12-26. 487 manifestazioni, 602 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
 
 | Evento | Dal | Al | Luogo | Stato |
 |---|---|---|---|---|
@@ -575,10 +575,14 @@ Ultima modifica dati: 2026-12-25. 479 manifestazioni, 594 appuntamenti/periodi. 
 | [Fiaccolata di Natale sulla via Francigena](https://www.sagretoscane.com/feste/si/monteriggioni/fiaccolata-di-natale-sulla-via-francigena.html) | 24/12/2026 | 24/12/2026 | Monteriggioni (SI), Toscana, Italia |  |
 | [Festa del Fusigno](https://www.sagretoscane.com/sagre/fi/londa/festa-del-fusigno.html) | 24/12/2026 | 24/12/2026 | Londa (FI), Toscana, Italia |  |
 | [Presepe Vivente](https://www.sagretoscane.com/feste/ar/castelfranco-piandisco/presepe-vivente-pian-di-sco.html) | 26/12/2026 | 26/12/2026 | Castelfranco Piandiscò (AR), Toscana, Italia |  |
+| [Presepe Vivente a Tosi](https://www.sagretoscane.com/feste/fi/reggello/presepe-vivente-tosi.html) | 26/12/2026 | 27/12/2026 | Reggello (FI), Toscana, Italia |  |
 | [Presepe Vivente di Nocchi](https://www.sagretoscane.com/feste/lu/camaiore/presepe-vivente-di-nocchi.html) | 26/12/2026 | 26/12/2026 | Camaiore (LU), Toscana, Italia |  |
 | [Presepe Vivente a Basati](https://www.sagretoscane.com/feste/lu/seravezza/presepe-vivente-basati.html) | 26/12/2026 | 27/12/2026 | Seravezza (LU), Toscana, Italia |  |
 | [Presepe Vivente Recitato](https://www.sagretoscane.com/feste/si/sinalunga/presepe-vivente-recitato.html) | 26/12/2026 | 27/12/2026 | Sinalunga (SI), Toscana, Italia |  |
+| [Presepe Vivente a Torrita di Siena](https://www.sagretoscane.com/feste/si/torrita-di-siena/presepe-vivente-torrita-di-siena.html) | 26/12/2026 | 26/12/2026 | Torrita di Siena (SI), Toscana, Italia |  |
+| [Presepe Vivente a Rio nell'Elba](https://www.sagretoscane.com/feste/li/rio/presepe-vivente-rio-nell-elba.html) | 27/12/2026 | 27/12/2026 | Rio (LI), Toscana, Italia |  |
 | [Presepe Vivente Medievale](https://www.sagretoscane.com/feste/lu/villa-basilica/presepe-vivente-medievale.html) | 27/12/2026 | 27/12/2026 | Villa Basilica (LU), Toscana, Italia |  |
+| [Presepe Vivente a Santa Colomba](https://www.sagretoscane.com/feste/pi/bientina/presepe-vivente-a-santa-colomba.html) | 27/12/2026 | 27/12/2026 | Bientina (PI), Toscana, Italia |  |
 | [Presepe Vivente all'Abbazia di San Galgano](https://www.sagretoscane.com/feste/si/chiusdino/presepe-vivente-abbazia-di-san-galgano.html) | 27/12/2026 | 27/12/2026 | Chiusdino (SI), Toscana, Italia |  |
 | [Presepe Vivente di San Regolo](https://www.sagretoscane.com/feste/si/gaiole-in-chianti/presepe-vivente-di-san-regolo.html) | 27/12/2026 | 27/12/2026 | Gaiole in Chianti (SI), Toscana, Italia |  |
 | [Kennedy Shopping](https://www.sagretoscane.com/fiere-mercati/fi/firenze/kennedy-shopping-firenze.html) | 27/12/2026 | 27/12/2026 | Firenze (FI), Toscana, Italia |  |
@@ -586,9 +590,13 @@ Ultima modifica dati: 2026-12-25. 479 manifestazioni, 594 appuntamenti/periodi. 
 | [Collezionare in Piazza](https://www.sagretoscane.com/fiere-mercati/po/prato/collezionare-in-piazza-prato.html) | 27/12/2026 | 27/12/2026 | Prato (PO), Toscana, Italia |  |
 | [Pescia Antiqua](https://www.sagretoscane.com/fiere-mercati/pt/pescia/pescia-antiqua.html) | 27/12/2026 | 27/12/2026 | Pescia (PT), Toscana, Italia |  |
 | [Mercatini in Val d'Orcia](https://www.sagretoscane.com/fiere-mercati/si/san-quirico-dorcia/mercatini-in-val-d-orcia-san-quirico-d-orcia.html) | 27/12/2026 | 27/12/2026 | San Quirico dʼOrcia (SI), Toscana, Italia |  |
+| [La Fiaccolata di Santa Fiora](https://www.sagretoscane.com/feste/gr/santa-fiora/la-fiaccolata-santa-fiora.html) | 30/12/2026 | 30/12/2026 | Santa Fiora (GR), Toscana, Italia |  |
 | [La Notte della Luce](https://www.sagretoscane.com/feste/gr/sorano/notte-della-luce.html) | 30/12/2026 | 30/12/2026 | Sorano (GR), Toscana, Italia |  |
 | [Focarone](https://www.sagretoscane.com/feste/pt/pescia/focarone.html) | 30/12/2026 | 30/12/2026 | Pescia (PT), Toscana, Italia |  |
+| [Capodanno in Piazza a Montespertoli](https://www.sagretoscane.com/feste/fi/montespertoli/capodanno-in-piazza-a-montespertoli.html) | 31/12/2026 | 31/12/2026 | Montespertoli (FI), Toscana, Italia |  |
 | [La Befana parte da Regnano](https://www.sagretoscane.com/feste/ms/casola-in-lunigiana/la-befana-parte-da-regnano.html) | 03/01/2027 | 03/01/2027 | Casola in Lunigiana (MS), Toscana, Italia |  |
+| [Presepe Vivente a Badia San Savino](https://www.sagretoscane.com/feste/pi/cascina/presepe-vivente-a-badia-san-savino.html) | 03/01/2027 | 03/01/2027 | Cascina (PI), Toscana, Italia |  |
+| [Presepe vivente](https://www.sagretoscane.com/feste/pi/peccioli/presepe-vivente-legoli.html) | 03/01/2027 | 03/01/2027 | Peccioli (PI), Toscana, Italia |  |
 | [L’Angolo del Tempo](https://www.sagretoscane.com/fiere-mercati/fi/castelfiorentino/l-angolo-del-tempo-castelfiorentino.html) | 03/01/2027 | 03/01/2027 | Castelfiorentino (FI), Toscana, Italia |  |
 | [Collezionare in Dalmazia](https://www.sagretoscane.com/fiere-mercati/fi/firenze/collezionare-in-dalmazia.html) | 03/01/2027 | 03/01/2027 | Firenze (FI), Toscana, Italia |  |
 | [La Befana a Quercia](https://www.sagretoscane.com/feste/ms/aulla/la-befana-a-quercia.html) | 05/01/2027 | 06/01/2027 | Aulla (MS), Toscana, Italia |  |

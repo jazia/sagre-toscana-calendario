@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-25",
+  "extracted_at": "2026-12-26",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -44,6 +44,10 @@
     },
     {
       "page": 11,
+      "count": 10
+    },
+    {
+      "page": 12,
       "count": 1
     }
   ],
@@ -7868,6 +7872,22 @@
       "note": ""
     },
     {
+      "name": "Presepe Vivente a Tosi",
+      "url": "https://www.sagretoscane.com/feste/fi/reggello/presepe-vivente-tosi.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-26",
+          "2026-12-27"
+        ]
+      ],
+      "source_hash": "7d4301046fe7bc3f718f448ce201d876cee9324d52da2fdbfaeb3771f56a6777",
+      "modified_at": "20261226T114721Z",
+      "status": "CONFIRMED",
+      "location": "Reggello (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Presepe Vivente di Nocchi",
       "url": "https://www.sagretoscane.com/feste/lu/camaiore/presepe-vivente-di-nocchi.html",
       "category": "Feste e Folclore",
@@ -7916,6 +7936,38 @@
       "note": ""
     },
     {
+      "name": "Presepe Vivente a Torrita di Siena",
+      "url": "https://www.sagretoscane.com/feste/si/torrita-di-siena/presepe-vivente-torrita-di-siena.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-26",
+          "2026-12-26"
+        ]
+      ],
+      "source_hash": "4eeb440020a8638cc1edf0a9c386e5e0d52aa2ff2bbbf13f47e710011baa0679",
+      "modified_at": "20261226T114721Z",
+      "status": "CONFIRMED",
+      "location": "Torrita di Siena (SI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Presepe Vivente a Rio nell'Elba",
+      "url": "https://www.sagretoscane.com/feste/li/rio/presepe-vivente-rio-nell-elba.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-27",
+          "2026-12-27"
+        ]
+      ],
+      "source_hash": "640bad807343d2dcecae88da329e9cef334df25a21519dfe860762001e333b96",
+      "modified_at": "20261226T114721Z",
+      "status": "CONFIRMED",
+      "location": "Rio (LI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Presepe Vivente Medievale",
       "url": "https://www.sagretoscane.com/feste/lu/villa-basilica/presepe-vivente-medievale.html",
       "category": "Feste e Folclore",
@@ -7929,6 +7981,22 @@
       "modified_at": "20261209T190625Z",
       "status": "CONFIRMED",
       "location": "Villa Basilica (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Presepe Vivente a Santa Colomba",
+      "url": "https://www.sagretoscane.com/feste/pi/bientina/presepe-vivente-a-santa-colomba.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-27",
+          "2026-12-27"
+        ]
+      ],
+      "source_hash": "1884bfc9c2939f5010d1ab28baf1fb241ae49833db31aa570e04a7508826fb2e",
+      "modified_at": "20261226T114721Z",
+      "status": "CONFIRMED",
+      "location": "Bientina (PI), Toscana, Italia",
       "note": ""
     },
     {
@@ -8046,6 +8114,22 @@
       "note": ""
     },
     {
+      "name": "La Fiaccolata di Santa Fiora",
+      "url": "https://www.sagretoscane.com/feste/gr/santa-fiora/la-fiaccolata-santa-fiora.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-30",
+          "2026-12-30"
+        ]
+      ],
+      "source_hash": "66b2e5604c2bb970a2bfc42f35f42b55745c579030a98e5d56b784faff8b8c4a",
+      "modified_at": "20261226T114721Z",
+      "status": "CONFIRMED",
+      "location": "Santa Fiora (GR), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "La Notte della Luce",
       "url": "https://www.sagretoscane.com/feste/gr/sorano/notte-della-luce.html",
       "category": "Feste e Folclore",
@@ -8078,6 +8162,22 @@
       "note": ""
     },
     {
+      "name": "Capodanno in Piazza a Montespertoli",
+      "url": "https://www.sagretoscane.com/feste/fi/montespertoli/capodanno-in-piazza-a-montespertoli.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2026-12-31",
+          "2026-12-31"
+        ]
+      ],
+      "source_hash": "bb25ebb44572a709869920721a6b3894f855545da132463f83a769917fb4032f",
+      "modified_at": "20261226T114721Z",
+      "status": "CONFIRMED",
+      "location": "Montespertoli (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "La Befana parte da Regnano",
       "url": "https://www.sagretoscane.com/feste/ms/casola-in-lunigiana/la-befana-parte-da-regnano.html",
       "category": "Feste e Folclore",
@@ -8091,6 +8191,38 @@
       "modified_at": "20261120T140838Z",
       "status": "CONFIRMED",
       "location": "Casola in Lunigiana (MS), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Presepe Vivente a Badia San Savino",
+      "url": "https://www.sagretoscane.com/feste/pi/cascina/presepe-vivente-a-badia-san-savino.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-03",
+          "2027-01-03"
+        ]
+      ],
+      "source_hash": "10a513c259971212ba8c54d9ed092e118a21ebea9d7b92a2a3a33beeeda165e7",
+      "modified_at": "20261226T114721Z",
+      "status": "CONFIRMED",
+      "location": "Cascina (PI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Presepe vivente",
+      "url": "https://www.sagretoscane.com/feste/pi/peccioli/presepe-vivente-legoli.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-03",
+          "2027-01-03"
+        ]
+      ],
+      "source_hash": "5ab24f8e8ddd5e1ff6cbad4309e557b242bf7ef3c0c3c43f3e7003d786732db5",
+      "modified_at": "20261226T114721Z",
+      "status": "CONFIRMED",
+      "location": "Peccioli (PI), Toscana, Italia",
       "note": ""
     },
     {
@@ -8238,5 +8370,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261225T122258Z"
+  "updated_at": "20261226T114721Z"
 }

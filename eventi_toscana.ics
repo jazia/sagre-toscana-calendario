@@ -4,7 +4,7 @@ PRODID:-//jazia//Eventi Toscana - calendario non ufficiale//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Eventi in Toscana
-X-WR-CALDESC:Ultima modifica dati: 2026-12-25. Fonte: SagreToscane.com. Cal
+X-WR-CALDESC:Ultima modifica dati: 2026-12-26. Fonte: SagreToscane.com. Cal
  endario non ufficiale.
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
@@ -10880,6 +10880,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:905f0cf406a06561416f649a4cbe768f@sagre-toscana.jazia
+DTSTAMP:20261226T114721Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261228
+SUMMARY;LANGUAGE=it:Presepe Vivente a Tosi
+LOCATION:Reggello (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/fi/reggello/presepe-vivente-tosi.html\nLe dat
+ e indicano i giorni della manifestazione\, non un’apertura di 24 ore. Ve
+ rificare orari\, prenotazioni ed eventuali variazioni nella scheda origina
+ le.
+URL:https://www.sagretoscane.com/feste/fi/reggello/presepe-vivente-tosi.htm
+ l
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:71a5e0c7ad3ecd85af37c5252ffcd7c0@sagre-toscana.jazia
 DTSTAMP:20261211T220638Z
 DTSTART;VALUE=DATE:20261226
@@ -10937,6 +10956,44 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:e298e198c0b7bf56ed8164e9abbab63e@sagre-toscana.jazia
+DTSTAMP:20261226T114721Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY;LANGUAGE=it:Presepe Vivente a Torrita di Siena
+LOCATION:Torrita di Siena (SI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/si/torrita-di-siena/presepe-vivente-torrita-d
+ i-siena.html\nLe date indicano i giorni della manifestazione\, non un’ap
+ ertura di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni 
+ nella scheda originale.
+URL:https://www.sagretoscane.com/feste/si/torrita-di-siena/presepe-vivente-
+ torrita-di-siena.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:f6b6ba2892fcd2a9e668326c3fd7a594@sagre-toscana.jazia
+DTSTAMP:20261226T114721Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY;LANGUAGE=it:Presepe Vivente a Rio nell'Elba
+LOCATION:Rio (LI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/li/rio/presepe-vivente-rio-nell-elba.html\nLe
+  date indicano i giorni della manifestazione\, non un’apertura di 24 ore
+ . Verificare orari\, prenotazioni ed eventuali variazioni nella scheda ori
+ ginale.
+URL:https://www.sagretoscane.com/feste/li/rio/presepe-vivente-rio-nell-elba
+ .html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:194df4781fcb287cf60ecbbc87fd31ed@sagre-toscana.jazia
 DTSTAMP:20261209T190625Z
 DTSTART;VALUE=DATE:20261227
@@ -10950,6 +11007,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  eda originale.
 URL:https://www.sagretoscane.com/feste/lu/villa-basilica/presepe-vivente-me
  dievale.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:78dea24ce4af0bd7df487eb107cac335@sagre-toscana.jazia
+DTSTAMP:20261226T114721Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY;LANGUAGE=it:Presepe Vivente a Santa Colomba
+LOCATION:Bientina (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pi/bientina/presepe-vivente-a-santa-colomba.h
+ tml\nLe date indicano i giorni della manifestazione\, non un’apertura di
+  24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sch
+ eda originale.
+URL:https://www.sagretoscane.com/feste/pi/bientina/presepe-vivente-a-santa-
+ colomba.html
 CATEGORIES:Feste e Folclore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -11089,6 +11165,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:a168e472456f7f1d5370664b6be3e7ed@sagre-toscana.jazia
+DTSTAMP:20261226T114721Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY;LANGUAGE=it:La Fiaccolata di Santa Fiora
+LOCATION:Santa Fiora (GR)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/gr/santa-fiora/la-fiaccolata-santa-fiora.html
+ \nLe date indicano i giorni della manifestazione\, non un’apertura di 24
+  ore. Verificare orari\, prenotazioni ed eventuali variazioni nella scheda
+  originale.
+URL:https://www.sagretoscane.com/feste/gr/santa-fiora/la-fiaccolata-santa-f
+ iora.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:a6dfbce70ed7db2704a9056479e6aceb@sagre-toscana.jazia
 DTSTAMP:20261224T123657Z
 DTSTART;VALUE=DATE:20261230
@@ -11123,6 +11218,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:ca5e10ed97f923a26afc0a31955b4941@sagre-toscana.jazia
+DTSTAMP:20261226T114721Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY;LANGUAGE=it:Capodanno in Piazza a Montespertoli
+LOCATION:Montespertoli (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/fi/montespertoli/capodanno-in-piazza-a-montes
+ pertoli.html\nLe date indicano i giorni della manifestazione\, non un’ap
+ ertura di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni 
+ nella scheda originale.
+URL:https://www.sagretoscane.com/feste/fi/montespertoli/capodanno-in-piazza
+ -a-montespertoli.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:a44f9965b7e032317c9516c73bbe433b@sagre-toscana.jazia
 DTSTAMP:20261120T140838Z
 DTSTART;VALUE=DATE:20270103
@@ -11136,6 +11250,44 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  la scheda originale.
 URL:https://www.sagretoscane.com/feste/ms/casola-in-lunigiana/la-befana-par
  te-da-regnano.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:0eb306f5ef5452156ebd6ed3d025d801@sagre-toscana.jazia
+DTSTAMP:20261226T114721Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY;LANGUAGE=it:Presepe Vivente a Badia San Savino
+LOCATION:Cascina (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pi/cascina/presepe-vivente-a-badia-san-savino
+ .html\nLe date indicano i giorni della manifestazione\, non un’apertura 
+ di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella s
+ cheda originale.
+URL:https://www.sagretoscane.com/feste/pi/cascina/presepe-vivente-a-badia-s
+ an-savino.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:a6399ba4dfcba87b4c55f2ff8864d155@sagre-toscana.jazia
+DTSTAMP:20261226T114721Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY;LANGUAGE=it:Presepe vivente
+LOCATION:Peccioli (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pi/peccioli/presepe-vivente-legoli.html\nLe d
+ ate indicano i giorni della manifestazione\, non un’apertura di 24 ore. 
+ Verificare orari\, prenotazioni ed eventuali variazioni nella scheda origi
+ nale.
+URL:https://www.sagretoscane.com/feste/pi/peccioli/presepe-vivente-legoli.h
+ tml
 CATEGORIES:Feste e Folclore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

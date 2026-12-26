@@ -13,13 +13,14 @@ Le schede ambigue nuove non entrano nel feed; per quelle già pubblicate resta l
 - [Presepe Vivente di Gracciano](https://www.sagretoscane.com/feste/si/montepulciano/presepe-vivente-gracciano-di-montepulciano.html): Intervallo a cavallo di due anni da verificare.
 - [Dicembre in Festa](https://www.sagretoscane.com/feste/li/san-vincenzo/dicembre-in-festa.html): Intervallo a cavallo di due anni da verificare.
 - [Natale a San Quirico Valleriana](https://www.sagretoscane.com/feste/pt/pescia/natale-in-valleriana.html): Intervallo a cavallo di due anni da verificare.
+- [Buone Feste a Torrita di Siena](https://www.sagretoscane.com/feste/si/torrita-di-siena/buone-feste-torrita-di-siena.html): Intervallo a cavallo di due anni da verificare.
 - [Festeggiamo insieme a Montemerano](https://www.sagretoscane.com/feste/gr/manciano/festeggiamo-insieme-a-montemerano.html): Intervallo a cavallo di due anni da verificare.
-- [Buone Feste a Torrita di Siena](https://www.sagretoscane.com/fiere-mercati/si/torrita-di-siena/buone-feste-torrita-di-siena.html): Intervallo a cavallo di due anni da verificare.
 - [Arezzo Città del Natale](https://www.sagretoscane.com/feste/ar/arezzo/mercatini-di-natale-arezzo.html): Intervallo a cavallo di due anni da verificare.
 - [Natale a Cortona](https://www.sagretoscane.com/feste/ar/cortona/natale-a-cortona.html): Intervallo a cavallo di due anni da verificare.
 - [Presepe Vivente di Santa Brigida](https://www.sagretoscane.com/feste/fi/pontassieve/presepe-vivente-santa-brigida.html): Intervallo a cavallo di due anni da verificare.
 - [Natale a Castelnuovo](https://www.sagretoscane.com/feste/lu/castelnuovo-di-garfagnana/natale-a-castelnuovo.html): Intervallo a cavallo di due anni da verificare.
 - [Varchi di Natale](https://www.sagretoscane.com/feste/ar/montevarchi/varchi-di-natale.html): Intervallo a cavallo di due anni da verificare.
+- [Borgo del Natale](https://www.sagretoscane.com/feste/ar/sansepolcro/borgo-del-natale.html): Intervallo a cavallo di due anni da verificare.
 - [Cecina ovunque Natale](https://www.sagretoscane.com/feste/li/cecina/natale-a-cecina.html): Intervallo a cavallo di due anni da verificare.
 - [Meraviglia!](https://www.sagretoscane.com/feste/gr/castel-del-piano/festivita-natalizie.html): Intervallo a cavallo di due anni da verificare.
 - [È Natale a Piancastagnaio](https://www.sagretoscane.com/feste/si/piancastagnaio/natale-a-piancastagnaio.html): Intervallo a cavallo di due anni da verificare.
@@ -44,6 +45,7 @@ Le schede ambigue nuove non entrano nel feed; per quelle già pubblicate resta l
 - [Destinazione Natale](https://www.sagretoscane.com/feste/pt/montecatini-terme/natale-a-montecatini-terme.html): Intervallo a cavallo di due anni da verificare.
 - [Natale ad Agliana](https://www.sagretoscane.com/feste/pt/agliana/natale-agliana.html): Intervallo a cavallo di due anni da verificare.
 - [Presepe Vivente a Contignano](https://www.sagretoscane.com/feste/si/radicofani/presepe-vivente-contignano.html): Intervallo a cavallo di due anni da verificare.
+- [Presepe Vivente di Creti](https://www.sagretoscane.com/feste/ar/cortona/presepe-vivente-creti-cortona.html): Intervallo a cavallo di due anni da verificare.
 - [Natale a Buonconvento](https://www.sagretoscane.com/fiere-mercati/si/buonconvento/natale-a-buonconvento.html): Intervallo a cavallo di due anni da verificare.
 - [Praesepium il Presepe Vivente](https://www.sagretoscane.com/feste/si/casole-delsa/presepe-vivente.html): Intervallo a cavallo di due anni da verificare.
 - [Natale a Firenze](https://www.sagretoscane.com/feste/fi/firenze/natale-a-firenze.html): Intervallo a cavallo di due anni da verificare.
