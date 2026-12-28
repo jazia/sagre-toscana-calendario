@@ -4,7 +4,7 @@ PRODID:-//jazia//Eventi Toscana - calendario non ufficiale//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Eventi in Toscana
-X-WR-CALDESC:Ultima modifica dati: 2026-12-27. Fonte: SagreToscane.com. Cal
+X-WR-CALDESC:Ultima modifica dati: 2026-12-28. Fonte: SagreToscane.com. Cal
  endario non ufficiale.
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
@@ -8524,25 +8524,6 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
-UID:04201f2281b052d6d018f51e768c0b08@sagre-toscana.jazia
-DTSTAMP:20261130T170643Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261207
-SUMMARY;LANGUAGE=it:Fiera Antiquaria
-LOCATION:Arezzo (AR)\, Toscana\, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/ar/arezzo/fiera-antiquaria.html\nLe d
- ate indicano i giorni della manifestazione\, non un’apertura di 24 ore. 
- Verificare orari\, prenotazioni ed eventuali variazioni nella scheda origi
- nale.
-URL:https://www.sagretoscane.com/fiere-mercati/ar/arezzo/fiera-antiquaria.h
- tml
-CATEGORIES:Fiere e Mercati
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
 UID:dd1c1f1a7bdec39d1694fc23b031ff27@sagre-toscana.jazia
 DTSTAMP:20261130T170643Z
 DTSTART;VALUE=DATE:20261205
@@ -8670,25 +8651,6 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  la scheda originale.
 URL:https://www.sagretoscane.com/fiere-mercati/lu/seravezza/il-villaggio-di
  -babbo-natale.html
-CATEGORIES:Fiere e Mercati
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
-UID:87c7a2ac849c6f9cc7a88b8cbd7d9998@sagre-toscana.jazia
-DTSTAMP:20261130T170643Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY;LANGUAGE=it:Pontederantiqua
-LOCATION:Pontedera (PI)\, Toscana\, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/pi/pontedera/pontederantiqua.html\nLe
-  date indicano i giorni della manifestazione\, non un’apertura di 24 ore
- . Verificare orari\, prenotazioni ed eventuali variazioni nella scheda ori
- ginale.
-URL:https://www.sagretoscane.com/fiere-mercati/pi/pontedera/pontederantiqua
- .html
 CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -9233,25 +9195,6 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  ndicano i giorni della manifestazione\, non un’apertura di 24 ore. Verif
  icare orari\, prenotazioni ed eventuali variazioni nella scheda originale.
 URL:https://www.sagretoscane.com/fiere-mercati/pi/cascina/mercantico.html
-CATEGORIES:Fiere e Mercati
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
-UID:39e9a8cb7ca300a810f1216aeb62c734@sagre-toscana.jazia
-DTSTAMP:20261205T142951Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY;LANGUAGE=it:Mercatino del piccolo antiquariato e dell'artigianato
-LOCATION:San Miniato (PI)\, Toscana\, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/pi/san-miniato/mercatino-piccolo-anti
- quariato-e-artigianato-san-miniato.html\nLe date indicano i giorni della m
- anifestazione\, non un’apertura di 24 ore. Verificare orari\, prenotazio
- ni ed eventuali variazioni nella scheda originale.
-URL:https://www.sagretoscane.com/fiere-mercati/pi/san-miniato/mercatino-pic
- colo-antiquariato-e-artigianato-san-miniato.html
 CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -11237,6 +11180,44 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:b18466511b10ab0e6255ee9935a0d2e1@sagre-toscana.jazia
+DTSTAMP:20261228T143305Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270104
+SUMMARY;LANGUAGE=it:Fiera Antiquaria
+LOCATION:Arezzo (AR)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/ar/arezzo/fiera-antiquaria.html\nLe d
+ ate indicano i giorni della manifestazione\, non un’apertura di 24 ore. 
+ Verificare orari\, prenotazioni ed eventuali variazioni nella scheda origi
+ nale.
+URL:https://www.sagretoscane.com/fiere-mercati/ar/arezzo/fiera-antiquaria.h
+ tml
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:ad05b66b8df2905ff0aa22167a69089c@sagre-toscana.jazia
+DTSTAMP:20261228T143305Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY;LANGUAGE=it:Pontederantiqua
+LOCATION:Pontedera (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/pi/pontedera/pontederantiqua.html\nLe
+  date indicano i giorni della manifestazione\, non un’apertura di 24 ore
+ . Verificare orari\, prenotazioni ed eventuali variazioni nella scheda ori
+ ginale.
+URL:https://www.sagretoscane.com/fiere-mercati/pi/pontedera/pontederantiqua
+ .html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:a44f9965b7e032317c9516c73bbe433b@sagre-toscana.jazia
 DTSTAMP:20261120T140838Z
 DTSTART;VALUE=DATE:20270103
@@ -11332,6 +11313,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:36453763c9fb43f0b14ba43a9147f1a4@sagre-toscana.jazia
+DTSTAMP:20261228T143305Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY;LANGUAGE=it:Mercatino del piccolo antiquariato e dell'artigianato
+LOCATION:San Miniato (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/pi/san-miniato/mercatino-piccolo-anti
+ quariato-e-artigianato-san-miniato.html\nLe date indicano i giorni della m
+ anifestazione\, non un’apertura di 24 ore. Verificare orari\, prenotazio
+ ni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/pi/san-miniato/mercatino-pic
+ colo-antiquariato-e-artigianato-san-miniato.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:22bff12e966d3c61dec73ca8c7cd1bdb@sagre-toscana.jazia
 DTSTAMP:20261219T105254Z
 DTSTART;VALUE=DATE:20270105
@@ -11404,6 +11404,101 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:35688856e28b02efb40b690b7e680dd0@sagre-toscana.jazia
+DTSTAMP:20261228T143305Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY;LANGUAGE=it:Carnevale Mugellano
+LOCATION:Borgo San Lorenzo (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/fi/borgo-san-lorenzo/carnevale-mugellano.html
+ \nLe date indicano i giorni della manifestazione\, non un’apertura di 24
+  ore. Verificare orari\, prenotazioni ed eventuali variazioni nella scheda
+  originale.
+URL:https://www.sagretoscane.com/feste/fi/borgo-san-lorenzo/carnevale-mugel
+ lano.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:fe0ff3f54b52f55df921b7c32f962e08@sagre-toscana.jazia
+DTSTAMP:20261228T143305Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY;LANGUAGE=it:Carnevale Mugellano
+LOCATION:Borgo San Lorenzo (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/fi/borgo-san-lorenzo/carnevale-mugellano.html
+ \nLe date indicano i giorni della manifestazione\, non un’apertura di 24
+  ore. Verificare orari\, prenotazioni ed eventuali variazioni nella scheda
+  originale.
+URL:https://www.sagretoscane.com/feste/fi/borgo-san-lorenzo/carnevale-mugel
+ lano.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:f9e6390cf84bddac09937a5d8ed776b7@sagre-toscana.jazia
+DTSTAMP:20261228T143305Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY;LANGUAGE=it:Carnevale Mugellano
+LOCATION:Borgo San Lorenzo (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/fi/borgo-san-lorenzo/carnevale-mugellano.html
+ \nLe date indicano i giorni della manifestazione\, non un’apertura di 24
+  ore. Verificare orari\, prenotazioni ed eventuali variazioni nella scheda
+  originale.
+URL:https://www.sagretoscane.com/feste/fi/borgo-san-lorenzo/carnevale-mugel
+ lano.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:56b43fa112aa85741cf6b2a174234bc6@sagre-toscana.jazia
+DTSTAMP:20261228T143305Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY;LANGUAGE=it:Carnevale Mugellano
+LOCATION:Borgo San Lorenzo (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/fi/borgo-san-lorenzo/carnevale-mugellano.html
+ \nLe date indicano i giorni della manifestazione\, non un’apertura di 24
+  ore. Verificare orari\, prenotazioni ed eventuali variazioni nella scheda
+  originale.
+URL:https://www.sagretoscane.com/feste/fi/borgo-san-lorenzo/carnevale-mugel
+ lano.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:ea27b2b2719f738124363dc7084a9e6a@sagre-toscana.jazia
+DTSTAMP:20261228T143305Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270211
+SUMMARY;LANGUAGE=it:Carnevale Mugellano
+LOCATION:Borgo San Lorenzo (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/fi/borgo-san-lorenzo/carnevale-mugellano.html
+ \nLe date indicano i giorni della manifestazione\, non un’apertura di 24
+  ore. Verificare orari\, prenotazioni ed eventuali variazioni nella scheda
+  originale.
+URL:https://www.sagretoscane.com/feste/fi/borgo-san-lorenzo/carnevale-mugel
+ lano.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:8d9b6fb61dd31de956028eec21e7e449@sagre-toscana.jazia
 DTSTAMP:20261221T131330Z
 DTSTART;VALUE=DATE:20270117
@@ -11455,6 +11550,158 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  e.
 URL:https://www.sagretoscane.com/rassegne/fi/firenze/birraio-dell-anno.html
 CATEGORIES:Eventi enogastronomici
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:bc21784d3634c6a90867caed9aea2d3a@sagre-toscana.jazia
+DTSTAMP:20261228T143305Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY;LANGUAGE=it:Carnevale di Spicchio e Sovigliana
+LOCATION:Vinci (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/fi/vinci/carnevale-sulle-due-rive.html\nLe da
+ te indicano i giorni della manifestazione\, non un’apertura di 24 ore. V
+ erificare orari\, prenotazioni ed eventuali variazioni nella scheda origin
+ ale.
+URL:https://www.sagretoscane.com/feste/fi/vinci/carnevale-sulle-due-rive.ht
+ ml
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:83dad1abb41586421157c3240ddb76d6@sagre-toscana.jazia
+DTSTAMP:20261228T143305Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY;LANGUAGE=it:Carnevale di Spicchio e Sovigliana
+LOCATION:Vinci (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/fi/vinci/carnevale-sulle-due-rive.html\nLe da
+ te indicano i giorni della manifestazione\, non un’apertura di 24 ore. V
+ erificare orari\, prenotazioni ed eventuali variazioni nella scheda origin
+ ale.
+URL:https://www.sagretoscane.com/feste/fi/vinci/carnevale-sulle-due-rive.ht
+ ml
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:63c9afc12fefca4a48499f8cf10b8387@sagre-toscana.jazia
+DTSTAMP:20261228T143305Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY;LANGUAGE=it:Carnevale di Spicchio e Sovigliana
+LOCATION:Vinci (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/fi/vinci/carnevale-sulle-due-rive.html\nLe da
+ te indicano i giorni della manifestazione\, non un’apertura di 24 ore. V
+ erificare orari\, prenotazioni ed eventuali variazioni nella scheda origin
+ ale.
+URL:https://www.sagretoscane.com/feste/fi/vinci/carnevale-sulle-due-rive.ht
+ ml
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:5a790cfe4740a9034900bf09259c7f1a@sagre-toscana.jazia
+DTSTAMP:20261228T143305Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY;LANGUAGE=it:Carnevale di Spicchio e Sovigliana
+LOCATION:Vinci (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/fi/vinci/carnevale-sulle-due-rive.html\nLe da
+ te indicano i giorni della manifestazione\, non un’apertura di 24 ore. V
+ erificare orari\, prenotazioni ed eventuali variazioni nella scheda origin
+ ale.
+URL:https://www.sagretoscane.com/feste/fi/vinci/carnevale-sulle-due-rive.ht
+ ml
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:eed7478fdc4b2a7a8585bd23e038fbf7@sagre-toscana.jazia
+DTSTAMP:20261228T143305Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY;LANGUAGE=it:Falò di San Geminiano
+LOCATION:Pontremoli (MS)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/ms/pontremoli/falo-di-san-geminiano.html\nLe 
+ date indicano i giorni della manifestazione\, non un’apertura di 24 ore.
+  Verificare orari\, prenotazioni ed eventuali variazioni nella scheda orig
+ inale.
+URL:https://www.sagretoscane.com/feste/ms/pontremoli/falo-di-san-geminiano.
+ html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:c418fa51b9cdb25223d9d07b5a855895@sagre-toscana.jazia
+DTSTAMP:20261228T143305Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY;LANGUAGE=it:Carnevale d'Autore
+LOCATION:Santa Croce sull'Arno (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pi/santa-croce-sull-arno/carnevale-santacroce
+ se.html\nLe date indicano i giorni della manifestazione\, non un’apertur
+ a di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella
+  scheda originale.
+URL:https://www.sagretoscane.com/feste/pi/santa-croce-sull-arno/carnevale-s
+ antacrocese.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:9fce5c5328abd9fd4823972af2e30698@sagre-toscana.jazia
+DTSTAMP:20261228T143305Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY;LANGUAGE=it:Carnevale d'Autore
+LOCATION:Santa Croce sull'Arno (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pi/santa-croce-sull-arno/carnevale-santacroce
+ se.html\nLe date indicano i giorni della manifestazione\, non un’apertur
+ a di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella
+  scheda originale.
+URL:https://www.sagretoscane.com/feste/pi/santa-croce-sull-arno/carnevale-s
+ antacrocese.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:25357349012f05cb07bc4717b1d6d9e6@sagre-toscana.jazia
+DTSTAMP:20261228T143305Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY;LANGUAGE=it:Carnevale d'Autore
+LOCATION:Santa Croce sull'Arno (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pi/santa-croce-sull-arno/carnevale-santacroce
+ se.html\nLe date indicano i giorni della manifestazione\, non un’apertur
+ a di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella
+  scheda originale.
+URL:https://www.sagretoscane.com/feste/pi/santa-croce-sull-arno/carnevale-s
+ antacrocese.html
+CATEGORIES:Feste e Folclore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC

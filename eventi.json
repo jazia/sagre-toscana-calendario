@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-27",
+  "extracted_at": "2026-12-28",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -40,11 +40,7 @@
     },
     {
       "page": 10,
-      "count": 10
-    },
-    {
-      "page": 11,
-      "count": 6
+      "count": 4
     }
   ],
   "events": [
@@ -5942,22 +5938,6 @@
       "note": ""
     },
     {
-      "name": "Fiera Antiquaria",
-      "url": "https://www.sagretoscane.com/fiere-mercati/ar/arezzo/fiera-antiquaria.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-12-05",
-          "2026-12-06"
-        ]
-      ],
-      "source_hash": "67de1caefdfc276e89408d30fac189882fd36b8865155ba0b29c4efcbeb276a6",
-      "modified_at": "20261130T170643Z",
-      "status": "CONFIRMED",
-      "location": "Arezzo (AR), Toscana, Italia",
-      "note": ""
-    },
-    {
       "name": "Ars Manualis Firenze",
       "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/ars-manualis-firenze.html",
       "category": "Fiere e Mercati",
@@ -6057,22 +6037,6 @@
       "modified_at": "20261205T142951Z",
       "status": "CONFIRMED",
       "location": "Seravezza (LU), Toscana, Italia",
-      "note": ""
-    },
-    {
-      "name": "Pontederantiqua",
-      "url": "https://www.sagretoscane.com/fiere-mercati/pi/pontedera/pontederantiqua.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-12-05",
-          "2026-12-05"
-        ]
-      ],
-      "source_hash": "f2af1ed4476e33395f948da8166b6325ac27981839c6fdf4cc2cc58ef58401b8",
-      "modified_at": "20261130T170643Z",
-      "status": "CONFIRMED",
-      "location": "Pontedera (PI), Toscana, Italia",
       "note": ""
     },
     {
@@ -6507,22 +6471,6 @@
       "modified_at": "20261205T142951Z",
       "status": "CONFIRMED",
       "location": "Cascina (PI), Toscana, Italia",
-      "note": ""
-    },
-    {
-      "name": "Mercatino del piccolo antiquariato e dell'artigianato",
-      "url": "https://www.sagretoscane.com/fiere-mercati/pi/san-miniato/mercatino-piccolo-antiquariato-e-artigianato-san-miniato.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-12-06",
-          "2026-12-06"
-        ]
-      ],
-      "source_hash": "d9e2d457b2355e838f414b59d5f19de9838e10c80d160fb5a016c2c9b38c0cda",
-      "modified_at": "20261205T142951Z",
-      "status": "CONFIRMED",
-      "location": "San Miniato (PI), Toscana, Italia",
       "note": ""
     },
     {
@@ -8174,6 +8122,38 @@
       "note": ""
     },
     {
+      "name": "Fiera Antiquaria",
+      "url": "https://www.sagretoscane.com/fiere-mercati/ar/arezzo/fiera-antiquaria.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      ],
+      "source_hash": "37421a067135e0f1d1d8f5bd22e7526d3abc2bb0b31a377b9e4a4f705ec3ba0b",
+      "modified_at": "20261228T143305Z",
+      "status": "CONFIRMED",
+      "location": "Arezzo (AR), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Pontederantiqua",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pi/pontedera/pontederantiqua.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-02",
+          "2027-01-02"
+        ]
+      ],
+      "source_hash": "1221f691e2e4dc6af20420f673062b1a278e6178037b5c808ba8ff56cfd98a05",
+      "modified_at": "20261228T143305Z",
+      "status": "CONFIRMED",
+      "location": "Pontedera (PI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "La Befana parte da Regnano",
       "url": "https://www.sagretoscane.com/feste/ms/casola-in-lunigiana/la-befana-parte-da-regnano.html",
       "category": "Feste e Folclore",
@@ -8254,6 +8234,22 @@
       "note": ""
     },
     {
+      "name": "Mercatino del piccolo antiquariato e dell'artigianato",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pi/san-miniato/mercatino-piccolo-antiquariato-e-artigianato-san-miniato.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-03",
+          "2027-01-03"
+        ]
+      ],
+      "source_hash": "caf86b5fde0f5a892425cb60341133ff09de74eb26bedbb8dc7ed41355a9a0f6",
+      "modified_at": "20261228T143305Z",
+      "status": "CONFIRMED",
+      "location": "San Miniato (PI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "La Befana a Quercia",
       "url": "https://www.sagretoscane.com/feste/ms/aulla/la-befana-a-quercia.html",
       "category": "Feste e Folclore",
@@ -8318,6 +8314,38 @@
       "note": ""
     },
     {
+      "name": "Carnevale Mugellano",
+      "url": "https://www.sagretoscane.com/feste/fi/borgo-san-lorenzo/carnevale-mugellano.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-17",
+          "2027-01-17"
+        ],
+        [
+          "2027-01-24",
+          "2027-01-24"
+        ],
+        [
+          "2027-01-31",
+          "2027-01-31"
+        ],
+        [
+          "2027-02-07",
+          "2027-02-07"
+        ],
+        [
+          "2027-02-09",
+          "2027-02-10"
+        ]
+      ],
+      "source_hash": "0f4d70ad6e08375325ae25eaf0dc81115de03dfe065156b1fe279024656a152f",
+      "modified_at": "20261228T143305Z",
+      "status": "CONFIRMED",
+      "location": "Borgo San Lorenzo (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "L'Angolo del Collezionista a Siena",
       "url": "https://www.sagretoscane.com/fiere-mercati/si/siena/l-angolo-del-collezionista-siena.html",
       "category": "Fiere e Mercati",
@@ -8364,7 +8392,75 @@
       "status": "CONFIRMED",
       "location": "Firenze (FI), Toscana, Italia",
       "note": ""
+    },
+    {
+      "name": "Carnevale di Spicchio e Sovigliana",
+      "url": "https://www.sagretoscane.com/feste/fi/vinci/carnevale-sulle-due-rive.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-24",
+          "2027-01-24"
+        ],
+        [
+          "2027-01-31",
+          "2027-01-31"
+        ],
+        [
+          "2027-02-07",
+          "2027-02-07"
+        ],
+        [
+          "2027-02-14",
+          "2027-02-14"
+        ]
+      ],
+      "source_hash": "313ba929b642558a21f8232a0f34c96b10d550297ef3aad3debd749469eb4e16",
+      "modified_at": "20261228T143305Z",
+      "status": "CONFIRMED",
+      "location": "Vinci (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Falò di San Geminiano",
+      "url": "https://www.sagretoscane.com/feste/ms/pontremoli/falo-di-san-geminiano.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-31",
+          "2027-01-31"
+        ]
+      ],
+      "source_hash": "316f92ec535b7dc4f46385560bd41f9c02783ad72db4fcf92599f54da9abaa7f",
+      "modified_at": "20261228T143305Z",
+      "status": "CONFIRMED",
+      "location": "Pontremoli (MS), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Carnevale d'Autore",
+      "url": "https://www.sagretoscane.com/feste/pi/santa-croce-sull-arno/carnevale-santacrocese.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-02-07",
+          "2027-02-07"
+        ],
+        [
+          "2027-02-14",
+          "2027-02-14"
+        ],
+        [
+          "2027-02-21",
+          "2027-02-21"
+        ]
+      ],
+      "source_hash": "22016d4721410b5d21726e8d83106b5770335c2e8ae5efc9d4b091497b63b592",
+      "modified_at": "20261228T143305Z",
+      "status": "CONFIRMED",
+      "location": "Santa Croce sull'Arno (PI), Toscana, Italia",
+      "note": ""
     }
   ],
-  "updated_at": "20261227T115407Z"
+  "updated_at": "20261228T143305Z"
 }

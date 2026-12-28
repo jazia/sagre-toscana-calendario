@@ -3,11 +3,6 @@
 Le schede ambigue nuove non entrano nel feed; per quelle già pubblicate resta l’ultima versione verificata.
 
 - [Presepe Vivente a Le Ville](https://www.sagretoscane.com/feste/ar/monterchi/presepe-vivente-a-le-ville.html): Intervallo a cavallo di due anni da verificare.
-- [Presepe Vivente a Villa Collemandina](https://www.sagretoscane.com/feste/lu/villa-collemandina/presepe-vivente-a-villa-collemandina.html): Date del programma discordanti con intestazione.
-- [Mercatini di Natale](https://www.sagretoscane.com/fiere-mercati/po/prato/mercatini-di-natale-prato.html): Intervallo non chiaro.
-- [La Baita di Babbo Natale](https://www.sagretoscane.com/feste/pt/montecatini-terme/la-baita-di-babbo-natale.html): Rassegna lunga: serve controllo del programma.
-- [Presepe Vivente di Equi Terme](https://www.sagretoscane.com/feste/ms/fivizzano/presepe-vivente-2.html): Giorni effettivi non ricavabili con certezza dal testo.
-- [La Torre di Babbo Natale e i suoi Mercatini](https://www.sagretoscane.com/feste/ar/castiglion-fiorentino/natale-castiglionese.html): Weekend non enumerati chiaramente.
 - [Capodanno a Pitigliano](https://www.sagretoscane.com/feste/gr/pitigliano/capodanno-a-pitigliano.html): Intervallo a cavallo di due anni da verificare.
 - [Natale a Castellina in Chianti](https://www.sagretoscane.com/feste/si/castellina-in-chianti/natale-a-castellina-in-chianti.html): Intervallo a cavallo di due anni da verificare.
 - [Presepe Vivente di Gracciano](https://www.sagretoscane.com/feste/si/montepulciano/presepe-vivente-gracciano-di-montepulciano.html): Intervallo a cavallo di due anni da verificare.
@@ -19,8 +14,8 @@ Le schede ambigue nuove non entrano nel feed; per quelle già pubblicate resta l
 - [Natale a Cortona](https://www.sagretoscane.com/feste/ar/cortona/natale-a-cortona.html): Intervallo a cavallo di due anni da verificare.
 - [Presepe Vivente di Santa Brigida](https://www.sagretoscane.com/feste/fi/pontassieve/presepe-vivente-santa-brigida.html): Intervallo a cavallo di due anni da verificare.
 - [Natale a Castelnuovo](https://www.sagretoscane.com/feste/lu/castelnuovo-di-garfagnana/natale-a-castelnuovo.html): Intervallo a cavallo di due anni da verificare.
-- [Varchi di Natale](https://www.sagretoscane.com/feste/ar/montevarchi/varchi-di-natale.html): Intervallo a cavallo di due anni da verificare.
 - [Borgo del Natale](https://www.sagretoscane.com/feste/ar/sansepolcro/borgo-del-natale.html): Intervallo a cavallo di due anni da verificare.
+- [Varchi di Natale](https://www.sagretoscane.com/feste/ar/montevarchi/varchi-di-natale.html): Intervallo a cavallo di due anni da verificare.
 - [Cecina ovunque Natale](https://www.sagretoscane.com/feste/li/cecina/natale-a-cecina.html): Intervallo a cavallo di due anni da verificare.
 - [Meraviglia!](https://www.sagretoscane.com/feste/gr/castel-del-piano/festivita-natalizie.html): Intervallo a cavallo di due anni da verificare.
 - [È Natale a Piancastagnaio](https://www.sagretoscane.com/feste/si/piancastagnaio/natale-a-piancastagnaio.html): Intervallo a cavallo di due anni da verificare.
@@ -74,5 +69,6 @@ Le schede ambigue nuove non entrano nel feed; per quelle già pubblicate resta l
 - [La Via dei Presepi](https://www.sagretoscane.com/feste/fi/cerreto-guidi/la-via-dei-presepi.html): Intervallo a cavallo di due anni da verificare.
 - [Natale a Montemurlo](https://www.sagretoscane.com/feste/po/montemurlo/natale-a-montemurlo.html): Intervallo a cavallo di due anni da verificare.
 - [Presepe a Riotorto](https://www.sagretoscane.com/feste/li/piombino/presepe-riotorto.html): Intervallo a cavallo di due anni da verificare.
+- [Carnevale dei Figli di Bocco](https://www.sagretoscane.com/feste/ar/castiglion-fibocchi/carnevale-dei-figli-di-bocco.html): Date del programma discordanti con intestazione.
 - [Accade d'inverno](https://www.sagretoscane.com/feste/si/san-gimignano/accade-d-inverno.html): Intervallo a cavallo di due anni da verificare.
 - [Festa Invernale](https://www.sagretoscane.com/feste/pi/pomarance/festa-invernale.html): Intervallo a cavallo di due anni da verificare.
