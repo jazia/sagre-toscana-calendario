@@ -1,6 +1,6 @@
 # Elenco degli appuntamenti
 
-Ultima modifica dati: 2026-12-28. 491 manifestazioni, 615 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
+Ultima modifica dati: 2026-12-29. 492 manifestazioni, 616 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
 
 | Evento | Dal | Al | Luogo | Stato |
 |---|---|---|---|---|
@@ -608,6 +608,7 @@ Ultima modifica dati: 2026-12-28. 491 manifestazioni, 615 appuntamenti/periodi. 
 | [Carnevale Mugellano](https://www.sagretoscane.com/feste/fi/borgo-san-lorenzo/carnevale-mugellano.html) | 31/01/2027 | 31/01/2027 | Borgo San Lorenzo (FI), Toscana, Italia |  |
 | [Carnevale Mugellano](https://www.sagretoscane.com/feste/fi/borgo-san-lorenzo/carnevale-mugellano.html) | 07/02/2027 | 07/02/2027 | Borgo San Lorenzo (FI), Toscana, Italia |  |
 | [Carnevale Mugellano](https://www.sagretoscane.com/feste/fi/borgo-san-lorenzo/carnevale-mugellano.html) | 09/02/2027 | 10/02/2027 | Borgo San Lorenzo (FI), Toscana, Italia |  |
+| [Falò di San Nicolò](https://www.sagretoscane.com/feste/ms/pontremoli/falo-di-san-nicolo.html) | 17/01/2027 | 17/01/2027 | Pontremoli (MS), Toscana, Italia |  |
 | [L'Angolo del Collezionista a Siena](https://www.sagretoscane.com/fiere-mercati/si/siena/l-angolo-del-collezionista-siena.html) | 17/01/2027 | 17/01/2027 | Siena (SI), Toscana, Italia |  |
 | [L'Angolo del Collezionista a Grosseto](https://www.sagretoscane.com/fiere-mercati/gr/grosseto/l-angolo-del-collezionista-grosseto.html) | 23/01/2027 | 23/01/2027 | Grosseto (GR), Toscana, Italia |  |
 | [Birraio dell'Anno](https://www.sagretoscane.com/rassegne/fi/firenze/birraio-dell-anno.html) | 23/01/2027 | 24/01/2027 | Firenze (FI), Toscana, Italia |  |

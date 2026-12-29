@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-28",
+  "extracted_at": "2026-12-29",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -40,7 +40,7 @@
     },
     {
       "page": 10,
-      "count": 4
+      "count": 5
     }
   ],
   "events": [
@@ -8346,6 +8346,22 @@
       "note": ""
     },
     {
+      "name": "Falò di San Nicolò",
+      "url": "https://www.sagretoscane.com/feste/ms/pontremoli/falo-di-san-nicolo.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-17",
+          "2027-01-17"
+        ]
+      ],
+      "source_hash": "f42dcb7f5d0509b282ddef42229bb8c3459d75ef90230cca1dc22f005c6eda01",
+      "modified_at": "20261229T134223Z",
+      "status": "CONFIRMED",
+      "location": "Pontremoli (MS), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "L'Angolo del Collezionista a Siena",
       "url": "https://www.sagretoscane.com/fiere-mercati/si/siena/l-angolo-del-collezionista-siena.html",
       "category": "Fiere e Mercati",
@@ -8462,5 +8478,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261228T143305Z"
+  "updated_at": "20261229T134223Z"
 }
