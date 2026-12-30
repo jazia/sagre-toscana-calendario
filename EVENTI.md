@@ -1,6 +1,6 @@
 # Elenco degli appuntamenti
 
-Ultima modifica dati: 2026-12-29. 492 manifestazioni, 616 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
+Ultima modifica dati: 2026-12-30. 497 manifestazioni, 630 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
 
 | Evento | Dal | Al | Luogo | Stato |
 |---|---|---|---|---|
@@ -483,9 +483,6 @@ Ultima modifica dati: 2026-12-29. 492 manifestazioni, 616 appuntamenti/periodi. 
 | [Aprilante](https://www.sagretoscane.com/fiere-mercati/fi/greve/aprilante-panzano-in-chianti.html) | 06/12/2026 | 06/12/2026 | Panzano in Chianti, Greve in Chianti (FI), Toscana, Italia |  |
 | [Marrone d'inverno](https://www.sagretoscane.com/fiere-mercati/fi/marradi/natale-a-marradi.html) | 06/12/2026 | 06/12/2026 | Marradi (FI), Toscana, Italia |  |
 | [Mercatini di Natale](https://www.sagretoscane.com/fiere-mercati/gr/gavorrano/mercatini-di-natale-caldana.html) | 06/12/2026 | 08/12/2026 | Gavorrano (GR), Toscana, Italia |  |
-| [Festival del Riuso a Viareggio](https://www.sagretoscane.com/fiere-mercati/lu/viareggio/festival-del-riuso-viareggio.html) | 06/12/2026 | 06/12/2026 | Piazza Papa Paolo VI, Viareggio (LU), Toscana, Italia |  |
-| [Mercato della Terra di Lunigiana](https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/mercati-della-terra-lunigiana-pontremoli.html) | 06/12/2026 | 06/12/2026 | Pontremoli (MS), Toscana, Italia |  |
-| [Mercantico](https://www.sagretoscane.com/fiere-mercati/pi/cascina/mercantico.html) | 06/12/2026 | 06/12/2026 | Cascina (PI), Toscana, Italia |  |
 | [Mercatini della Berardenga](https://www.sagretoscane.com/fiere-mercati/si/castelnuovo-berardenga/mercatini-della-berardenga.html) | 06/12/2026 | 06/12/2026 | Castelnuovo Berardenga (SI), Toscana, Italia |  |
 | [Mercatino di Natale](https://www.sagretoscane.com/fiere-mercati/si/san-casciano-dei-bagni/mercatino-di-natale-san-casciano-dei-bagni.html) | 06/12/2026 | 06/12/2026 | San Casciano dei Bagni (SI), Toscana, Italia |  |
 | [Festa dell'Olio Nuovo](https://www.sagretoscane.com/rassegne/ar/cortona/festa-dell-olio-nuovo-terontola.html) | 06/12/2026 | 06/12/2026 | Cortona (AR), Toscana, Italia |  |
@@ -547,7 +544,6 @@ Ultima modifica dati: 2026-12-29. 492 manifestazioni, 616 appuntamenti/periodi. 
 | [Florence Cards Show](https://www.sagretoscane.com/fiere-mercati/fi/firenze/florence-cards-show.html) | 19/12/2026 | 20/12/2026 | Firenze (FI), Toscana, Italia |  |
 | [Mercatino di Piazza dei Ciompi](https://www.sagretoscane.com/fiere-mercati/fi/firenze/mercatino-di-piazza-dei-ciompi.html) | 19/12/2026 | 20/12/2026 | Firenze (FI), Toscana, Italia |  |
 | [Mercato Bio e Km0 di Cecina](https://www.sagretoscane.com/fiere-mercati/li/cecina/mercato-bio-cecina.html) | 19/12/2026 | 19/12/2026 | Cecina (LI), Toscana, Italia |  |
-| [Mercatino del vintage](https://www.sagretoscane.com/fiere-mercati/ms/aulla/mercatino-del-vintage.html) | 19/12/2026 | 19/12/2026 | Aulla (MS), Toscana, Italia |  |
 | [Il Sabato nel Villaggio](https://www.sagretoscane.com/fiere-mercati/si/castellina-in-chianti/il-sabato-nel-villaggio-castellina-in-chianti.html) | 19/12/2026 | 19/12/2026 | Castellina in Chianti (SI), Toscana, Italia |  |
 | [Presepi nel Borgo](https://www.sagretoscane.com/feste/ar/castiglion-fibocchi/presepi-nel-borgo-gello-biscardo.html) | 20/12/2026 | 20/12/2026 | Castiglion Fibocchi (AR), Toscana, Italia |  |
 | [Presepi nel Borgo](https://www.sagretoscane.com/feste/ar/castiglion-fibocchi/presepi-nel-borgo-gello-biscardo.html) | 27/12/2026 | 27/12/2026 | Castiglion Fibocchi (AR), Toscana, Italia |  |
@@ -560,14 +556,11 @@ Ultima modifica dati: 2026-12-29. 492 manifestazioni, 616 appuntamenti/periodi. 
 | [Mercato della Terra a Fiesole](https://www.sagretoscane.com/fiere-mercati/fi/fiesole/mercato-della-terra-fiesole.html) | 20/12/2026 | 20/12/2026 | Fiesole (FI), Toscana, Italia |  |
 | [Sapori & Colori](https://www.sagretoscane.com/fiere-mercati/fi/fiesole/sapori-colori.html) | 20/12/2026 | 20/12/2026 | Fiesole (FI), Toscana, Italia |  |
 | [La Fierucola di Natale](https://www.sagretoscane.com/fiere-mercati/fi/firenze/la-fierucola-del-natale.html) | 20/12/2026 | 20/12/2026 | Firenze (FI), Toscana, Italia |  |
-| [Collezionisti in Piazza](https://www.sagretoscane.com/fiere-mercati/fi/scarperia-e-san-piero/collezionisti-in-piazza.html) | 20/12/2026 | 20/12/2026 | Centro storico di Scarperia, Scarperia e San Piero (FI), Toscana, Italia |  |
 | [Castiglioncello in Fiera](https://www.sagretoscane.com/fiere-mercati/li/rosignano-marittimo/castiglioncello-in-fiera.html) | 20/12/2026 | 20/12/2026 | Rosignano Marittimo (LI), Toscana, Italia |  |
 | [Mostra Mercato del Disco](https://www.sagretoscane.com/fiere-mercati/lu/lucca/mostra-mercato-del-disco-lucca.html) | 20/12/2026 | 20/12/2026 | Lucca (LU), Toscana, Italia |  |
-| [Mercatino dell'antiquariato](https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/mercatino-dell-antiquariato-pontremoli.html) | 20/12/2026 | 20/12/2026 | Pontremoli (MS), Toscana, Italia |  |
 | [Ponsacco Retrò](https://www.sagretoscane.com/fiere-mercati/pi/ponsacco/ponsacco-retro.html) | 20/12/2026 | 20/12/2026 | Ponsacco (PI), Toscana, Italia |  |
 | [Mercato della Terra di San Miniato](https://www.sagretoscane.com/fiere-mercati/pi/san-miniato/mercatale-di-san-miniato.html) | 20/12/2026 | 20/12/2026 | San Miniato (PI), Toscana, Italia |  |
 | [Lugnano in soffitta](https://www.sagretoscane.com/fiere-mercati/pi/vicopisano/lugnano-in-soffitta.html) | 20/12/2026 | 20/12/2026 | Vicopisano (PI), Toscana, Italia |  |
-| [Curiosando e Riciclando](https://www.sagretoscane.com/fiere-mercati/pt/buggiano/curiosando-e-riciclando.html) | 20/12/2026 | 20/12/2026 | Buggiano (PT), Toscana, Italia |  |
 | [Aspettando i Natalecci](https://www.sagretoscane.com/feste/lu/minucciano/aspettando-i-natalecci.html) | 24/12/2026 | 24/12/2026 | Minucciano (LU), Toscana, Italia |  |
 | [Fiaccolata di Natale sulla via Francigena](https://www.sagretoscane.com/feste/si/monteriggioni/fiaccolata-di-natale-sulla-via-francigena.html) | 24/12/2026 | 24/12/2026 | Monteriggioni (SI), Toscana, Italia |  |
 | [Festa del Fusigno](https://www.sagretoscane.com/sagre/fi/londa/festa-del-fusigno.html) | 24/12/2026 | 24/12/2026 | Londa (FI), Toscana, Italia |  |
@@ -592,14 +585,22 @@ Ultima modifica dati: 2026-12-29. 492 manifestazioni, 616 appuntamenti/periodi. 
 | [Focarone](https://www.sagretoscane.com/feste/pt/pescia/focarone.html) | 30/12/2026 | 30/12/2026 | Pescia (PT), Toscana, Italia |  |
 | [Capodanno in Piazza a Montespertoli](https://www.sagretoscane.com/feste/fi/montespertoli/capodanno-in-piazza-a-montespertoli.html) | 31/12/2026 | 31/12/2026 | Montespertoli (FI), Toscana, Italia |  |
 | [Fiera Antiquaria](https://www.sagretoscane.com/fiere-mercati/ar/arezzo/fiera-antiquaria.html) | 02/01/2027 | 03/01/2027 | Arezzo (AR), Toscana, Italia |  |
+| [Mercatino del vintage](https://www.sagretoscane.com/fiere-mercati/ms/aulla/mercatino-del-vintage.html) | 02/01/2027 | 02/01/2027 | Aulla (MS), Toscana, Italia |  |
 | [Pontederantiqua](https://www.sagretoscane.com/fiere-mercati/pi/pontedera/pontederantiqua.html) | 02/01/2027 | 02/01/2027 | Pontedera (PI), Toscana, Italia |  |
 | [La Befana parte da Regnano](https://www.sagretoscane.com/feste/ms/casola-in-lunigiana/la-befana-parte-da-regnano.html) | 03/01/2027 | 03/01/2027 | Casola in Lunigiana (MS), Toscana, Italia |  |
 | [Presepe Vivente a Badia San Savino](https://www.sagretoscane.com/feste/pi/cascina/presepe-vivente-a-badia-san-savino.html) | 03/01/2027 | 03/01/2027 | Cascina (PI), Toscana, Italia |  |
 | [Presepe vivente](https://www.sagretoscane.com/feste/pi/peccioli/presepe-vivente-legoli.html) | 03/01/2027 | 03/01/2027 | Peccioli (PI), Toscana, Italia |  |
 | [L’Angolo del Tempo](https://www.sagretoscane.com/fiere-mercati/fi/castelfiorentino/l-angolo-del-tempo-castelfiorentino.html) | 03/01/2027 | 03/01/2027 | Castelfiorentino (FI), Toscana, Italia |  |
 | [Collezionare in Dalmazia](https://www.sagretoscane.com/fiere-mercati/fi/firenze/collezionare-in-dalmazia.html) | 03/01/2027 | 03/01/2027 | Firenze (FI), Toscana, Italia |  |
+| [Collezionisti in Piazza](https://www.sagretoscane.com/fiere-mercati/fi/scarperia-e-san-piero/collezionisti-in-piazza.html) | 03/01/2027 | 03/01/2027 | Scarperia e San Piero (FI), Toscana, Italia |  |
+| [Festival del Riuso a Viareggio](https://www.sagretoscane.com/fiere-mercati/lu/viareggio/festival-del-riuso-viareggio.html) | 03/01/2027 | 03/01/2027 | Viareggio (LU), Toscana, Italia |  |
+| [Mercato della Terra di Lunigiana](https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/mercati-della-terra-lunigiana-pontremoli.html) | 03/01/2027 | 03/01/2027 | Pontremoli (MS), Toscana, Italia |  |
+| [Mercatino della Creatività - Mani e Menti](https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/mercatino-della-creativita-mani-e-menti-a-pontremoli.html) | 03/01/2027 | 03/01/2027 | Pontremoli (MS), Toscana, Italia |  |
+| [Mercantico](https://www.sagretoscane.com/fiere-mercati/pi/cascina/mercantico.html) | 03/01/2027 | 03/01/2027 | Cascina (PI), Toscana, Italia |  |
 | [Mercatino del piccolo antiquariato e dell'artigianato](https://www.sagretoscane.com/fiere-mercati/pi/san-miniato/mercatino-piccolo-antiquariato-e-artigianato-san-miniato.html) | 03/01/2027 | 03/01/2027 | San Miniato (PI), Toscana, Italia |  |
+| [Curiosando e Riciclando](https://www.sagretoscane.com/fiere-mercati/pt/buggiano/curiosando-e-riciclando.html) | 03/01/2027 | 03/01/2027 | Buggiano (PT), Toscana, Italia |  |
 | [La Befana a Quercia](https://www.sagretoscane.com/feste/ms/aulla/la-befana-a-quercia.html) | 05/01/2027 | 06/01/2027 | Aulla (MS), Toscana, Italia |  |
+| [Befana a Campo di Marte](https://www.sagretoscane.com/fiere-mercati/fi/firenze/befana-a-campo-di-marte.html) | 06/01/2027 | 06/01/2027 | Firenze (FI), Toscana, Italia |  |
 | [Fiera del disco e del fumetto](https://www.sagretoscane.com/fiere-mercati/fi/empoli/fiera-del-disco-e-del-fumetto.html) | 09/01/2027 | 10/01/2027 | Empoli (FI), Toscana, Italia |  |
 | [Dolce & Farina](https://www.sagretoscane.com/rassegne/ms/fivizzano/dolce-farina.html) | 09/01/2027 | 09/01/2027 | Fivizzano (MS), Toscana, Italia |  |
 | [Fiera del disco e del fumetto](https://www.sagretoscane.com/fiere-mercati/pt/massa-e-cozzile/fiera-del-disco-e-del-fumetto-massa-e-cozzile.html) | 15/01/2027 | 17/01/2027 | Massa e Cozzile (PT), Toscana, Italia |  |
@@ -609,6 +610,7 @@ Ultima modifica dati: 2026-12-29. 492 manifestazioni, 616 appuntamenti/periodi. 
 | [Carnevale Mugellano](https://www.sagretoscane.com/feste/fi/borgo-san-lorenzo/carnevale-mugellano.html) | 07/02/2027 | 07/02/2027 | Borgo San Lorenzo (FI), Toscana, Italia |  |
 | [Carnevale Mugellano](https://www.sagretoscane.com/feste/fi/borgo-san-lorenzo/carnevale-mugellano.html) | 09/02/2027 | 10/02/2027 | Borgo San Lorenzo (FI), Toscana, Italia |  |
 | [Falò di San Nicolò](https://www.sagretoscane.com/feste/ms/pontremoli/falo-di-san-nicolo.html) | 17/01/2027 | 17/01/2027 | Pontremoli (MS), Toscana, Italia |  |
+| [Mercatino dell'antiquariato](https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/mercatino-dell-antiquariato-pontremoli.html) | 17/01/2027 | 17/01/2027 | Pontremoli (MS), Toscana, Italia |  |
 | [L'Angolo del Collezionista a Siena](https://www.sagretoscane.com/fiere-mercati/si/siena/l-angolo-del-collezionista-siena.html) | 17/01/2027 | 17/01/2027 | Siena (SI), Toscana, Italia |  |
 | [L'Angolo del Collezionista a Grosseto](https://www.sagretoscane.com/fiere-mercati/gr/grosseto/l-angolo-del-collezionista-grosseto.html) | 23/01/2027 | 23/01/2027 | Grosseto (GR), Toscana, Italia |  |
 | [Birraio dell'Anno](https://www.sagretoscane.com/rassegne/fi/firenze/birraio-dell-anno.html) | 23/01/2027 | 24/01/2027 | Firenze (FI), Toscana, Italia |  |
@@ -616,6 +618,18 @@ Ultima modifica dati: 2026-12-29. 492 manifestazioni, 616 appuntamenti/periodi. 
 | [Carnevale di Spicchio e Sovigliana](https://www.sagretoscane.com/feste/fi/vinci/carnevale-sulle-due-rive.html) | 31/01/2027 | 31/01/2027 | Vinci (FI), Toscana, Italia |  |
 | [Carnevale di Spicchio e Sovigliana](https://www.sagretoscane.com/feste/fi/vinci/carnevale-sulle-due-rive.html) | 07/02/2027 | 07/02/2027 | Vinci (FI), Toscana, Italia |  |
 | [Carnevale di Spicchio e Sovigliana](https://www.sagretoscane.com/feste/fi/vinci/carnevale-sulle-due-rive.html) | 14/02/2027 | 14/02/2027 | Vinci (FI), Toscana, Italia |  |
+| [Car Boot Sales - Pontremoli](https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/car-boot-sales-pontremoli.html) | 24/01/2027 | 24/01/2027 | Pontremoli (MS), Toscana, Italia |  |
+| [Carnevale di Viareggio](https://www.sagretoscane.com/feste/lu/viareggio/carnevale-di-viareggio.html) | 30/01/2027 | 30/01/2027 | Viareggio (LU), Toscana, Italia |  |
+| [Carnevale di Viareggio](https://www.sagretoscane.com/feste/lu/viareggio/carnevale-di-viareggio.html) | 04/02/2027 | 04/02/2027 | Viareggio (LU), Toscana, Italia |  |
+| [Carnevale di Viareggio](https://www.sagretoscane.com/feste/lu/viareggio/carnevale-di-viareggio.html) | 07/02/2027 | 07/02/2027 | Viareggio (LU), Toscana, Italia |  |
+| [Carnevale di Viareggio](https://www.sagretoscane.com/feste/lu/viareggio/carnevale-di-viareggio.html) | 09/02/2027 | 09/02/2027 | Viareggio (LU), Toscana, Italia |  |
+| [Carnevale di Viareggio](https://www.sagretoscane.com/feste/lu/viareggio/carnevale-di-viareggio.html) | 14/02/2027 | 14/02/2027 | Viareggio (LU), Toscana, Italia |  |
+| [Carnevale di Viareggio](https://www.sagretoscane.com/feste/lu/viareggio/carnevale-di-viareggio.html) | 20/02/2027 | 20/02/2027 | Viareggio (LU), Toscana, Italia |  |
+| [Carnevale di Foiano](https://www.sagretoscane.com/feste/ar/foiano-della-chiana/carnevale-di-foiano.html) | 31/01/2027 | 31/01/2027 | Foiano della Chiana (AR), Toscana, Italia |  |
+| [Carnevale di Foiano](https://www.sagretoscane.com/feste/ar/foiano-della-chiana/carnevale-di-foiano.html) | 07/02/2027 | 07/02/2027 | Foiano della Chiana (AR), Toscana, Italia |  |
+| [Carnevale di Foiano](https://www.sagretoscane.com/feste/ar/foiano-della-chiana/carnevale-di-foiano.html) | 14/02/2027 | 14/02/2027 | Foiano della Chiana (AR), Toscana, Italia |  |
+| [Carnevale di Foiano](https://www.sagretoscane.com/feste/ar/foiano-della-chiana/carnevale-di-foiano.html) | 21/02/2027 | 21/02/2027 | Foiano della Chiana (AR), Toscana, Italia |  |
+| [Carnevale di Foiano](https://www.sagretoscane.com/feste/ar/foiano-della-chiana/carnevale-di-foiano.html) | 28/02/2027 | 28/02/2027 | Foiano della Chiana (AR), Toscana, Italia |  |
 | [Falò di San Geminiano](https://www.sagretoscane.com/feste/ms/pontremoli/falo-di-san-geminiano.html) | 31/01/2027 | 31/01/2027 | Pontremoli (MS), Toscana, Italia |  |
 | [Carnevale d'Autore](https://www.sagretoscane.com/feste/pi/santa-croce-sull-arno/carnevale-santacrocese.html) | 07/02/2027 | 07/02/2027 | Santa Croce sull'Arno (PI), Toscana, Italia |  |
 | [Carnevale d'Autore](https://www.sagretoscane.com/feste/pi/santa-croce-sull-arno/carnevale-santacrocese.html) | 14/02/2027 | 14/02/2027 | Santa Croce sull'Arno (PI), Toscana, Italia |  |

@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-29",
+  "extracted_at": "2026-12-30",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -40,7 +40,11 @@
     },
     {
       "page": 10,
-      "count": 5
+      "count": 10
+    },
+    {
+      "page": 11,
+      "count": 7
     }
   ],
   "events": [
@@ -6424,56 +6428,6 @@
       "note": ""
     },
     {
-      "id": 27,
-      "name": "Festival del Riuso a Viareggio",
-      "location": "Piazza Papa Paolo VI, Viareggio (LU), Toscana, Italia",
-      "category": "Fiere e Mercati",
-      "url": "https://www.sagretoscane.com/fiere-mercati/lu/viareggio/festival-del-riuso-viareggio.html",
-      "source_page": 3,
-      "periods": [
-        [
-          "2026-12-06",
-          "2026-12-06"
-        ]
-      ],
-      "note": "",
-      "source_hash": "45bd19556e2b683f8ac227a687683be2022c5fc90048eebd4bfdcdc863453e00",
-      "modified_at": "20261201T235951Z",
-      "status": "CONFIRMED"
-    },
-    {
-      "name": "Mercato della Terra di Lunigiana",
-      "url": "https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/mercati-della-terra-lunigiana-pontremoli.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-12-06",
-          "2026-12-06"
-        ]
-      ],
-      "source_hash": "613fb9f350d5632551eb861b25fe11db472c2da23304d1fd4369e9bb5987b35c",
-      "modified_at": "20261130T170643Z",
-      "status": "CONFIRMED",
-      "location": "Pontremoli (MS), Toscana, Italia",
-      "note": ""
-    },
-    {
-      "name": "Mercantico",
-      "url": "https://www.sagretoscane.com/fiere-mercati/pi/cascina/mercantico.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-12-06",
-          "2026-12-06"
-        ]
-      ],
-      "source_hash": "0cc42e35a29d47dedcbbf94a80f4035cdd83d428d1bc76c7f5d0e9abaf1d6f56",
-      "modified_at": "20261205T142951Z",
-      "status": "CONFIRMED",
-      "location": "Cascina (PI), Toscana, Italia",
-      "note": ""
-    },
-    {
       "name": "Mercatini della Berardenga",
       "url": "https://www.sagretoscane.com/fiere-mercati/si/castelnuovo-berardenga/mercatini-della-berardenga.html",
       "category": "Fiere e Mercati",
@@ -7426,22 +7380,6 @@
       "note": ""
     },
     {
-      "name": "Mercatino del vintage",
-      "url": "https://www.sagretoscane.com/fiere-mercati/ms/aulla/mercatino-del-vintage.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-12-19",
-          "2026-12-19"
-        ]
-      ],
-      "source_hash": "653460087f0b58d81c799c23c25a697e52ed2edbedf4be1c551952b4db76a683",
-      "modified_at": "20261214T225541Z",
-      "status": "CONFIRMED",
-      "location": "Aulla (MS), Toscana, Italia",
-      "note": ""
-    },
-    {
       "name": "Il Sabato nel Villaggio",
       "url": "https://www.sagretoscane.com/fiere-mercati/si/castellina-in-chianti/il-sabato-nel-villaggio-castellina-in-chianti.html",
       "category": "Fiere e Mercati",
@@ -7622,24 +7560,6 @@
       "note": ""
     },
     {
-      "id": 40,
-      "name": "Collezionisti in Piazza",
-      "location": "Centro storico di Scarperia, Scarperia e San Piero (FI), Toscana, Italia",
-      "category": "Fiere e Mercati",
-      "url": "https://www.sagretoscane.com/fiere-mercati/fi/scarperia-e-san-piero/collezionisti-in-piazza.html",
-      "source_page": 4,
-      "periods": [
-        [
-          "2026-12-20",
-          "2026-12-20"
-        ]
-      ],
-      "note": "",
-      "source_hash": "05653fce8b95a20277fde2457173c101aaf051a59e0a3ad2e2e5f717eff62fd2",
-      "modified_at": "20261210T210000Z",
-      "status": "CONFIRMED"
-    },
-    {
       "name": "Castiglioncello in Fiera",
       "url": "https://www.sagretoscane.com/fiere-mercati/li/rosignano-marittimo/castiglioncello-in-fiera.html",
       "category": "Fiere e Mercati",
@@ -7669,22 +7589,6 @@
       "modified_at": "20261219T105254Z",
       "status": "CONFIRMED",
       "location": "Lucca (LU), Toscana, Italia",
-      "note": ""
-    },
-    {
-      "name": "Mercatino dell'antiquariato",
-      "url": "https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/mercatino-dell-antiquariato-pontremoli.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-12-20",
-          "2026-12-20"
-        ]
-      ],
-      "source_hash": "f4f99a041fa0b168281c2bfdb40096b2197979b69978383ad65aa5634bd16646",
-      "modified_at": "20261218T112741Z",
-      "status": "CONFIRMED",
-      "location": "Pontremoli (MS), Toscana, Italia",
       "note": ""
     },
     {
@@ -7733,22 +7637,6 @@
       "modified_at": "20261130T170643Z",
       "status": "CONFIRMED",
       "location": "Vicopisano (PI), Toscana, Italia",
-      "note": ""
-    },
-    {
-      "name": "Curiosando e Riciclando",
-      "url": "https://www.sagretoscane.com/fiere-mercati/pt/buggiano/curiosando-e-riciclando.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-12-20",
-          "2026-12-20"
-        ]
-      ],
-      "source_hash": "101bb7ef04b4624de98d16a4f35716ef3293f39dc569847ab15ea61cba828fda",
-      "modified_at": "20261214T225541Z",
-      "status": "CONFIRMED",
-      "location": "Buggiano (PT), Toscana, Italia",
       "note": ""
     },
     {
@@ -8138,6 +8026,22 @@
       "note": ""
     },
     {
+      "name": "Mercatino del vintage",
+      "url": "https://www.sagretoscane.com/fiere-mercati/ms/aulla/mercatino-del-vintage.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-02",
+          "2027-01-02"
+        ]
+      ],
+      "source_hash": "02a831114a03041831a308e11e9d7776d93bb0975179e61124e601020b554d58",
+      "modified_at": "20261230T125720Z",
+      "status": "CONFIRMED",
+      "location": "Aulla (MS), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Pontederantiqua",
       "url": "https://www.sagretoscane.com/fiere-mercati/pi/pontedera/pontederantiqua.html",
       "category": "Fiere e Mercati",
@@ -8234,6 +8138,86 @@
       "note": ""
     },
     {
+      "name": "Collezionisti in Piazza",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/scarperia-e-san-piero/collezionisti-in-piazza.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-03",
+          "2027-01-03"
+        ]
+      ],
+      "source_hash": "ca13a742ebdc482dcb100a315a1c6b292ab40965e597840c949de398af0bd4c9",
+      "modified_at": "20261230T125720Z",
+      "status": "CONFIRMED",
+      "location": "Scarperia e San Piero (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Festival del Riuso a Viareggio",
+      "url": "https://www.sagretoscane.com/fiere-mercati/lu/viareggio/festival-del-riuso-viareggio.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-03",
+          "2027-01-03"
+        ]
+      ],
+      "source_hash": "333bc87fca663bc4fe76d3040f942908244bf22096f2767b9559a4242e857d78",
+      "modified_at": "20261230T125720Z",
+      "status": "CONFIRMED",
+      "location": "Viareggio (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Mercato della Terra di Lunigiana",
+      "url": "https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/mercati-della-terra-lunigiana-pontremoli.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-03",
+          "2027-01-03"
+        ]
+      ],
+      "source_hash": "c26a3ee4addf6c24b347c559233182ef92cae1a68376f62ecd330c18bbce7b33",
+      "modified_at": "20261230T125720Z",
+      "status": "CONFIRMED",
+      "location": "Pontremoli (MS), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Mercatino della Creatività - Mani e Menti",
+      "url": "https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/mercatino-della-creativita-mani-e-menti-a-pontremoli.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-03",
+          "2027-01-03"
+        ]
+      ],
+      "source_hash": "acb20614911fd269bff28b9d1a5ad04487f24cc8f48d6c12a73e12269c57dda6",
+      "modified_at": "20261230T125720Z",
+      "status": "CONFIRMED",
+      "location": "Pontremoli (MS), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Mercantico",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pi/cascina/mercantico.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-03",
+          "2027-01-03"
+        ]
+      ],
+      "source_hash": "72599514016dcf02943b7e4a8180f52c92559ea4595b466011ca132f4b5c6ea2",
+      "modified_at": "20261230T125720Z",
+      "status": "CONFIRMED",
+      "location": "Cascina (PI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Mercatino del piccolo antiquariato e dell'artigianato",
       "url": "https://www.sagretoscane.com/fiere-mercati/pi/san-miniato/mercatino-piccolo-antiquariato-e-artigianato-san-miniato.html",
       "category": "Fiere e Mercati",
@@ -8250,6 +8234,22 @@
       "note": ""
     },
     {
+      "name": "Curiosando e Riciclando",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pt/buggiano/curiosando-e-riciclando.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-03",
+          "2027-01-03"
+        ]
+      ],
+      "source_hash": "d068d24e313767fb51948e144bdcccf244f1fdf77d550a020ebccdbff78f2cd1",
+      "modified_at": "20261230T125720Z",
+      "status": "CONFIRMED",
+      "location": "Buggiano (PT), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "La Befana a Quercia",
       "url": "https://www.sagretoscane.com/feste/ms/aulla/la-befana-a-quercia.html",
       "category": "Feste e Folclore",
@@ -8263,6 +8263,22 @@
       "modified_at": "20261219T105254Z",
       "status": "CONFIRMED",
       "location": "Aulla (MS), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Befana a Campo di Marte",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/befana-a-campo-di-marte.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-06",
+          "2027-01-06"
+        ]
+      ],
+      "source_hash": "ef5ae22bc28db725f036f483404c64eecfca37cc6ce19fd10b14417785626407",
+      "modified_at": "20261230T125720Z",
+      "status": "CONFIRMED",
+      "location": "Firenze (FI), Toscana, Italia",
       "note": ""
     },
     {
@@ -8362,6 +8378,22 @@
       "note": ""
     },
     {
+      "name": "Mercatino dell'antiquariato",
+      "url": "https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/mercatino-dell-antiquariato-pontremoli.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-17",
+          "2027-01-17"
+        ]
+      ],
+      "source_hash": "f14f3ead5f551896aa1577c91c8ef03abd010756146e9e3423a47cf705705838",
+      "modified_at": "20261230T125720Z",
+      "status": "CONFIRMED",
+      "location": "Pontremoli (MS), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "L'Angolo del Collezionista a Siena",
       "url": "https://www.sagretoscane.com/fiere-mercati/si/siena/l-angolo-del-collezionista-siena.html",
       "category": "Fiere e Mercati",
@@ -8438,6 +8470,90 @@
       "note": ""
     },
     {
+      "name": "Car Boot Sales - Pontremoli",
+      "url": "https://www.sagretoscane.com/fiere-mercati/ms/pontremoli/car-boot-sales-pontremoli.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-24",
+          "2027-01-24"
+        ]
+      ],
+      "source_hash": "2396619842af4902e2ac060a594daa331424df26cca12d0444b26f33a9fbda6d",
+      "modified_at": "20261230T125720Z",
+      "status": "CONFIRMED",
+      "location": "Pontremoli (MS), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Carnevale di Viareggio",
+      "url": "https://www.sagretoscane.com/feste/lu/viareggio/carnevale-di-viareggio.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-30",
+          "2027-01-30"
+        ],
+        [
+          "2027-02-04",
+          "2027-02-04"
+        ],
+        [
+          "2027-02-07",
+          "2027-02-07"
+        ],
+        [
+          "2027-02-09",
+          "2027-02-09"
+        ],
+        [
+          "2027-02-14",
+          "2027-02-14"
+        ],
+        [
+          "2027-02-20",
+          "2027-02-20"
+        ]
+      ],
+      "source_hash": "2b64c938d70b74898e5d1d4cf49043d81cd73fbea4eb925a1558b8b8b0188cdd",
+      "modified_at": "20261230T125720Z",
+      "status": "CONFIRMED",
+      "location": "Viareggio (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Carnevale di Foiano",
+      "url": "https://www.sagretoscane.com/feste/ar/foiano-della-chiana/carnevale-di-foiano.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-31",
+          "2027-01-31"
+        ],
+        [
+          "2027-02-07",
+          "2027-02-07"
+        ],
+        [
+          "2027-02-14",
+          "2027-02-14"
+        ],
+        [
+          "2027-02-21",
+          "2027-02-21"
+        ],
+        [
+          "2027-02-28",
+          "2027-02-28"
+        ]
+      ],
+      "source_hash": "df8f688b89abd4f41b6bc99850872370638c845de2a1021bfc2a78f3c38c6d10",
+      "modified_at": "20261230T125720Z",
+      "status": "CONFIRMED",
+      "location": "Foiano della Chiana (AR), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Falò di San Geminiano",
       "url": "https://www.sagretoscane.com/feste/ms/pontremoli/falo-di-san-geminiano.html",
       "category": "Feste e Folclore",
@@ -8478,5 +8594,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261229T134223Z"
+  "updated_at": "20261230T125720Z"
 }
