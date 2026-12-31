@@ -1,6 +1,6 @@
 # Elenco degli appuntamenti
 
-Ultima modifica dati: 2026-12-30. 497 manifestazioni, 630 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
+Ultima modifica dati: 2026-12-31. 502 manifestazioni, 635 appuntamenti/periodi. Date finali inclusive. Il controllo giornaliero è registrato in [stato.json](stato.json); le incertezze in [DA_VERIFICARE.md](DA_VERIFICARE.md).
 
 | Evento | Dal | Al | Luogo | Stato |
 |---|---|---|---|---|
@@ -600,7 +600,12 @@ Ultima modifica dati: 2026-12-30. 497 manifestazioni, 630 appuntamenti/periodi. 
 | [Mercatino del piccolo antiquariato e dell'artigianato](https://www.sagretoscane.com/fiere-mercati/pi/san-miniato/mercatino-piccolo-antiquariato-e-artigianato-san-miniato.html) | 03/01/2027 | 03/01/2027 | San Miniato (PI), Toscana, Italia |  |
 | [Curiosando e Riciclando](https://www.sagretoscane.com/fiere-mercati/pt/buggiano/curiosando-e-riciclando.html) | 03/01/2027 | 03/01/2027 | Buggiano (PT), Toscana, Italia |  |
 | [La Befana a Quercia](https://www.sagretoscane.com/feste/ms/aulla/la-befana-a-quercia.html) | 05/01/2027 | 06/01/2027 | Aulla (MS), Toscana, Italia |  |
+| [Befana a Serra](https://www.sagretoscane.com/feste/pt/marliana/befana-a-serra.html) | 05/01/2027 | 05/01/2027 | Marliana (PT), Toscana, Italia |  |
+| [Arriva la Befana](https://www.sagretoscane.com/feste/fi/firenze/arriva-la-befana-firenze.html) | 06/01/2027 | 06/01/2027 | Firenze (FI), Toscana, Italia |  |
+| [Befane e befanotti in azione](https://www.sagretoscane.com/feste/pi/bientina/befane-befanotti-in-azione-bientina.html) | 06/01/2027 | 06/01/2027 | Bientina (PI), Toscana, Italia |  |
+| [Arriva la Befana in Fuoristrada](https://www.sagretoscane.com/feste/pi/vicopisano/arriva-la-befana-in-fuoristrada-vicopisano.html) | 06/01/2027 | 06/01/2027 | Vicopisano (PI), Toscana, Italia |  |
 | [Befana a Campo di Marte](https://www.sagretoscane.com/fiere-mercati/fi/firenze/befana-a-campo-di-marte.html) | 06/01/2027 | 06/01/2027 | Firenze (FI), Toscana, Italia |  |
+| [Tra Sogno Magia e Benessere](https://www.sagretoscane.com/fiere-mercati/pi/pisa/tra-sogno-magia-benessere.html) | 06/01/2027 | 10/01/2027 | Pisa (PI), Toscana, Italia |  |
 | [Fiera del disco e del fumetto](https://www.sagretoscane.com/fiere-mercati/fi/empoli/fiera-del-disco-e-del-fumetto.html) | 09/01/2027 | 10/01/2027 | Empoli (FI), Toscana, Italia |  |
 | [Dolce & Farina](https://www.sagretoscane.com/rassegne/ms/fivizzano/dolce-farina.html) | 09/01/2027 | 09/01/2027 | Fivizzano (MS), Toscana, Italia |  |
 | [Fiera del disco e del fumetto](https://www.sagretoscane.com/fiere-mercati/pt/massa-e-cozzile/fiera-del-disco-e-del-fumetto-massa-e-cozzile.html) | 15/01/2027 | 17/01/2027 | Massa e Cozzile (PT), Toscana, Italia |  |

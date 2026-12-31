@@ -4,7 +4,7 @@ PRODID:-//jazia//Eventi Toscana - calendario non ufficiale//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Eventi in Toscana
-X-WR-CALDESC:Ultima modifica dati: 2026-12-30. Fonte: SagreToscane.com. Cal
+X-WR-CALDESC:Ultima modifica dati: 2026-12-31. Fonte: SagreToscane.com. Cal
  endario non ufficiale.
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
@@ -11348,6 +11348,80 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:d2ad185dddb754e0ae2f0dbee40a657c@sagre-toscana.jazia
+DTSTAMP:20261231T131604Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY;LANGUAGE=it:Befana a Serra
+LOCATION:Marliana (PT)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pt/marliana/befana-a-serra.html\nLe date indi
+ cano i giorni della manifestazione\, non un’apertura di 24 ore. Verifica
+ re orari\, prenotazioni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/pt/marliana/befana-a-serra.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:690e0cc6e6002d121a427865696ccc0d@sagre-toscana.jazia
+DTSTAMP:20261231T131604Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY;LANGUAGE=it:Arriva la Befana
+LOCATION:Firenze (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/fi/firenze/arriva-la-befana-firenze.html\nLe 
+ date indicano i giorni della manifestazione\, non un’apertura di 24 ore.
+  Verificare orari\, prenotazioni ed eventuali variazioni nella scheda orig
+ inale.
+URL:https://www.sagretoscane.com/feste/fi/firenze/arriva-la-befana-firenze.
+ html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:a0d9653ac9f52829bd48e46f10e3b1c3@sagre-toscana.jazia
+DTSTAMP:20261231T131604Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY;LANGUAGE=it:Befane e befanotti in azione
+LOCATION:Bientina (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pi/bientina/befane-befanotti-in-azione-bienti
+ na.html\nLe date indicano i giorni della manifestazione\, non un’apertur
+ a di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella
+  scheda originale.
+URL:https://www.sagretoscane.com/feste/pi/bientina/befane-befanotti-in-azio
+ ne-bientina.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:3e617cf2a07ec250a3e6c29ef8871c03@sagre-toscana.jazia
+DTSTAMP:20261231T131604Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY;LANGUAGE=it:Arriva la Befana in Fuoristrada
+LOCATION:Vicopisano (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pi/vicopisano/arriva-la-befana-in-fuoristrada
+ -vicopisano.html\nLe date indicano i giorni della manifestazione\, non un
+ ’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali variaz
+ ioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/pi/vicopisano/arriva-la-befana-in-fu
+ oristrada-vicopisano.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:5a6a01ed1f82d02a8615f6f1cebff042@sagre-toscana.jazia
 DTSTAMP:20261230T125720Z
 DTSTART;VALUE=DATE:20270106
@@ -11361,6 +11435,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  da originale.
 URL:https://www.sagretoscane.com/fiere-mercati/fi/firenze/befana-a-campo-di
  -marte.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:e4fa598c78dff2ed91b85c164b0456df@sagre-toscana.jazia
+DTSTAMP:20261231T131604Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270111
+SUMMARY;LANGUAGE=it:Tra Sogno Magia e Benessere
+LOCATION:Pisa (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/pi/pisa/tra-sogno-magia-benessere.htm
+ l\nLe date indicano i giorni della manifestazione\, non un’apertura di 2
+ 4 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sched
+ a originale.
+URL:https://www.sagretoscane.com/fiere-mercati/pi/pisa/tra-sogno-magia-bene
+ ssere.html
 CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

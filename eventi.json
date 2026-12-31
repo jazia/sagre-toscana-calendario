@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-30",
+  "extracted_at": "2026-12-31",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "page": 11,
-      "count": 7
+      "count": 9
     }
   ],
   "events": [
@@ -8266,6 +8266,70 @@
       "note": ""
     },
     {
+      "name": "Befana a Serra",
+      "url": "https://www.sagretoscane.com/feste/pt/marliana/befana-a-serra.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-05",
+          "2027-01-05"
+        ]
+      ],
+      "source_hash": "fd40b7946f8e13b96bfaa6eedeaed1bc3cd526ee68b9cd20bd42a23abf12ad7b",
+      "modified_at": "20261231T131604Z",
+      "status": "CONFIRMED",
+      "location": "Marliana (PT), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Arriva la Befana",
+      "url": "https://www.sagretoscane.com/feste/fi/firenze/arriva-la-befana-firenze.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-06",
+          "2027-01-06"
+        ]
+      ],
+      "source_hash": "1398e46bf8ef2b0c7e8d77969ce07d1b69830fe79c179c0e464c7d34784234ba",
+      "modified_at": "20261231T131604Z",
+      "status": "CONFIRMED",
+      "location": "Firenze (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Befane e befanotti in azione",
+      "url": "https://www.sagretoscane.com/feste/pi/bientina/befane-befanotti-in-azione-bientina.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-06",
+          "2027-01-06"
+        ]
+      ],
+      "source_hash": "e2ffb4504c1291a046d89e7b8f048559c51c41dbcdd5cb987890c93378822d67",
+      "modified_at": "20261231T131604Z",
+      "status": "CONFIRMED",
+      "location": "Bientina (PI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Arriva la Befana in Fuoristrada",
+      "url": "https://www.sagretoscane.com/feste/pi/vicopisano/arriva-la-befana-in-fuoristrada-vicopisano.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-06",
+          "2027-01-06"
+        ]
+      ],
+      "source_hash": "1d681a212fa25ea4c5713cd03bfc015aaf446271fd15f1fb40e0882c79541583",
+      "modified_at": "20261231T131604Z",
+      "status": "CONFIRMED",
+      "location": "Vicopisano (PI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Befana a Campo di Marte",
       "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/befana-a-campo-di-marte.html",
       "category": "Fiere e Mercati",
@@ -8279,6 +8343,22 @@
       "modified_at": "20261230T125720Z",
       "status": "CONFIRMED",
       "location": "Firenze (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Tra Sogno Magia e Benessere",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pi/pisa/tra-sogno-magia-benessere.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-06",
+          "2027-01-10"
+        ]
+      ],
+      "source_hash": "69697aa2c91ed3e5d154dcbc21d588ce4eb0e4d2532d4a97e14d2a6955b05fa8",
+      "modified_at": "20261231T131604Z",
+      "status": "CONFIRMED",
+      "location": "Pisa (PI), Toscana, Italia",
       "note": ""
     },
     {
@@ -8594,5 +8674,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261230T125720Z"
+  "updated_at": "20261231T131604Z"
 }
