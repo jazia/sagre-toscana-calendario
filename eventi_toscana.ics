@@ -4,7 +4,7 @@ PRODID:-//jazia//Eventi Toscana - calendario non ufficiale//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Eventi in Toscana
-X-WR-CALDESC:Ultima modifica dati: 2026-12-31. Fonte: SagreToscane.com. Cal
+X-WR-CALDESC:Ultima modifica dati: 2027-01-01. Fonte: SagreToscane.com. Cal
  endario non ufficiale.
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
@@ -8676,25 +8676,6 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
-UID:85b2d7352dc6e7a5f0fa40afbf2d4462@sagre-toscana.jazia
-DTSTAMP:20261130T170643Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261209
-SUMMARY;LANGUAGE=it:Fiera del Disco\, Fumetto e Carte da collezione
-LOCATION:Pistoia (PT)\, Toscana\, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/pt/pistoia/fiera-del-disco-e-del-fume
- tto-pistoia.html\nLe date indicano i giorni della manifestazione\, non un
- ’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali variaz
- ioni nella scheda originale.
-URL:https://www.sagretoscane.com/fiere-mercati/pt/pistoia/fiera-del-disco-e
- -del-fumetto-pistoia.html
-CATEGORIES:Fiere e Mercati
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
 UID:e1a0bb3e4677e3d492012283b37f499f@sagre-toscana.jazia
 DTSTAMP:20261123T161000Z
 DTSTART;VALUE=DATE:20261205
@@ -11048,6 +11029,40 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:45a845ea77f48c64b64fef874b3b9584@sagre-toscana.jazia
+DTSTAMP:20270101T134740Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY;LANGUAGE=it:Palio di Buti
+LOCATION:Buti (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pi/buti/palio-di-buti.html\nLe date indicano 
+ i giorni della manifestazione\, non un’apertura di 24 ore. Verificare or
+ ari\, prenotazioni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/pi/buti/palio-di-buti.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:12f9c004e924d3ad42827750c3d93398@sagre-toscana.jazia
+DTSTAMP:20270101T134740Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY;LANGUAGE=it:Palio di Buti
+LOCATION:Buti (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pi/buti/palio-di-buti.html\nLe date indicano 
+ i giorni della manifestazione\, non un’apertura di 24 ore. Verificare or
+ ari\, prenotazioni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/pi/buti/palio-di-buti.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:b18466511b10ab0e6255ee9935a0d2e1@sagre-toscana.jazia
 DTSTAMP:20261228T143305Z
 DTSTART;VALUE=DATE:20270102
@@ -11219,6 +11234,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:7776c1e098d8256ddbea126f5cdaedbc@sagre-toscana.jazia
+DTSTAMP:20270101T134740Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY;LANGUAGE=it:Mercato di San Nicola
+LOCATION:Montieri (GR)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/gr/montieri/mercato-di-san-nicola-ger
+ falco.html\nLe date indicano i giorni della manifestazione\, non un’aper
+ tura di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni ne
+ lla scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/gr/montieri/mercato-di-san-n
+ icola-gerfalco.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:b9d17d4635a5914cdb6a2767bddb539e@sagre-toscana.jazia
 DTSTAMP:20261230T125720Z
 DTSTART;VALUE=DATE:20270103
@@ -11312,6 +11346,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:0e3e09c6655433c988e2922841696a64@sagre-toscana.jazia
+DTSTAMP:20270101T134740Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY;LANGUAGE=it:Il Mercato del Forte 2.0.
+LOCATION:Poggio a Caiano (PO)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/po/poggio-a-caiano/mercato-del-forte-
+ vicchio.html\nLe date indicano i giorni della manifestazione\, non un’ap
+ ertura di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni 
+ nella scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/po/poggio-a-caiano/mercato-d
+ el-forte-vicchio.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:34422eed51325d2b9c82a884c05103d7@sagre-toscana.jazia
 DTSTAMP:20261230T125720Z
 DTSTART;VALUE=DATE:20270103
@@ -11326,6 +11379,44 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
 URL:https://www.sagretoscane.com/fiere-mercati/pt/buggiano/curiosando-e-ric
  iclando.html
 CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:8afd8b6fef344583b139888b944f015c@sagre-toscana.jazia
+DTSTAMP:20270101T134740Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY;LANGUAGE=it:Focarazza della Befana
+LOCATION:Roccalbegna (GR)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/gr/roccalbegna/arriva-la-befana-a-roccalbegna
+ .html\nLe date indicano i giorni della manifestazione\, non un’apertura 
+ di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella s
+ cheda originale.
+URL:https://www.sagretoscane.com/feste/gr/roccalbegna/arriva-la-befana-a-ro
+ ccalbegna.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:c9a3f66c90e6943c32e2fc22c7fe89e0@sagre-toscana.jazia
+DTSTAMP:20270101T134740Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY;LANGUAGE=it:Befanata di Gello
+LOCATION:Pescaglia (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/lu/pescaglia/la-befana-porta-i-necci.html\nLe
+  date indicano i giorni della manifestazione\, non un’apertura di 24 ore
+ . Verificare orari\, prenotazioni ed eventuali variazioni nella scheda ori
+ ginale.
+URL:https://www.sagretoscane.com/feste/lu/pescaglia/la-befana-porta-i-necci
+ .html
+CATEGORIES:Feste e Folclore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -11365,6 +11456,44 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:a7a1596aab951302e14119151585ceff@sagre-toscana.jazia
+DTSTAMP:20270101T134740Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY;LANGUAGE=it:Aspettando... La Befana
+LOCATION:Castiglione dʼOrcia (SI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/si/castiglione-dorcia/arriva-la-befana-vivo-d
+ -orcia.html\nLe date indicano i giorni della manifestazione\, non un’ape
+ rtura di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni n
+ ella scheda originale.
+URL:https://www.sagretoscane.com/feste/si/castiglione-dorcia/arriva-la-befa
+ na-vivo-d-orcia.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:6b33bab8f34412e15ea5d2ec8a197df2@sagre-toscana.jazia
+DTSTAMP:20270101T134740Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY;LANGUAGE=it:Arriva la Befana
+LOCATION:Civitella in Val di Chiana (AR)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/ar/civitella-in-val-di-chiana/arriva-la-befan
+ a-ciggiano.html\nLe date indicano i giorni della manifestazione\, non un
+ ’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali variaz
+ ioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/ar/civitella-in-val-di-chiana/arriva
+ -la-befana-ciggiano.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:690e0cc6e6002d121a427865696ccc0d@sagre-toscana.jazia
 DTSTAMP:20261231T131604Z
 DTSTART;VALUE=DATE:20270106
@@ -11378,6 +11507,44 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  inale.
 URL:https://www.sagretoscane.com/feste/fi/firenze/arriva-la-befana-firenze.
  html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:829f086f29ca9b05b0eca56f6e2c7bfd@sagre-toscana.jazia
+DTSTAMP:20270101T134740Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY;LANGUAGE=it:La Befana vien dal cielo
+LOCATION:Borgo a Mozzano (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/lu/borgo-a-mozzano/la-befana-vien-dal-cielo.h
+ tml\nLe date indicano i giorni della manifestazione\, non un’apertura di
+  24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sch
+ eda originale.
+URL:https://www.sagretoscane.com/feste/lu/borgo-a-mozzano/la-befana-vien-da
+ l-cielo.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:9d7284a2471a89077cfa960982e08552@sagre-toscana.jazia
+DTSTAMP:20270101T134740Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY;LANGUAGE=it:Festa dell'Epifania
+LOCATION:Seravezza (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/lu/seravezza/festa-dell-epifania-seravezza.ht
+ ml\nLe date indicano i giorni della manifestazione\, non un’apertura di 
+ 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sche
+ da originale.
+URL:https://www.sagretoscane.com/feste/lu/seravezza/festa-dell-epifania-ser
+ avezza.html
 CATEGORIES:Feste e Folclore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -11422,6 +11589,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:285701aa4b6e20bed36e4e5dd633f02e@sagre-toscana.jazia
+DTSTAMP:20270101T134740Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY;LANGUAGE=it:Arriva la Befana a Rosia
+LOCATION:Sovicille (SI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/si/sovicille/arriva-la-befana-a-rosia.html\nL
+ e date indicano i giorni della manifestazione\, non un’apertura di 24 or
+ e. Verificare orari\, prenotazioni ed eventuali variazioni nella scheda or
+ iginale.
+URL:https://www.sagretoscane.com/feste/si/sovicille/arriva-la-befana-a-rosi
+ a.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:5a6a01ed1f82d02a8615f6f1cebff042@sagre-toscana.jazia
 DTSTAMP:20261230T125720Z
 DTSTART;VALUE=DATE:20270106
@@ -11442,7 +11628,7 @@ CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
 UID:e4fa598c78dff2ed91b85c164b0456df@sagre-toscana.jazia
-DTSTAMP:20261231T131604Z
+DTSTAMP:20270101T134740Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270111
 SUMMARY;LANGUAGE=it:Tra Sogno Magia e Benessere
@@ -11509,6 +11695,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  ventuali variazioni nella scheda originale.
 URL:https://www.sagretoscane.com/fiere-mercati/pt/massa-e-cozzile/fiera-del
  -disco-e-del-fumetto-massa-e-cozzile.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:2fa03e8e1268d09cb2d09b1caaacb7e2@sagre-toscana.jazia
+DTSTAMP:20270101T134740Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY;LANGUAGE=it:Mostra Mercato del Disco
+LOCATION:Pisa (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/pi/pisa/mostra-mercato-del-disco.html
+ \nLe date indicano i giorni della manifestazione\, non un’apertura di 24
+  ore. Verificare orari\, prenotazioni ed eventuali variazioni nella scheda
+  originale.
+URL:https://www.sagretoscane.com/fiere-mercati/pi/pisa/mostra-mercato-del-d
+ isco.html
 CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -11624,6 +11829,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
 URL:https://www.sagretoscane.com/feste/ms/pontremoli/falo-di-san-nicolo.htm
  l
 CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:9778a3b3a67b296956922b176a99c26b@sagre-toscana.jazia
+DTSTAMP:20270101T134740Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY;LANGUAGE=it:Cascine Shopping
+LOCATION:Firenze (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/fi/firenze/cascine-shopping-firenze.h
+ tml\nLe date indicano i giorni della manifestazione\, non un’apertura di
+  24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella sch
+ eda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/fi/firenze/cascine-shopping-
+ firenze.html
+CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -11799,6 +12023,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:c6cf3a3657739166f23492483a509732@sagre-toscana.jazia
+DTSTAMP:20270101T134740Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY;LANGUAGE=it:Fiera del Disco\, Fumetti e Pokémon
+LOCATION:Pistoia (PT)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/pt/pistoia/fiera-del-disco-e-del-fume
+ tto-pistoia.html\nLe date indicano i giorni della manifestazione\, non un
+ ’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali variaz
+ ioni nella scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/pt/pistoia/fiera-del-disco-e
+ -del-fumetto-pistoia.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:2584480eabcc4aae2e60754b232bfe96@sagre-toscana.jazia
 DTSTAMP:20261230T125720Z
 DTSTART;VALUE=DATE:20270130
@@ -11913,6 +12156,23 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:df8702c158c888b004731d67225cfc98@sagre-toscana.jazia
+DTSTAMP:20270101T134740Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270202
+SUMMARY;LANGUAGE=it:Wine&Siena – Capolavori del Gusto
+LOCATION:Siena (SI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/rassegne/si/siena/winesiena.html\nLe date indicano 
+ i giorni della manifestazione\, non un’apertura di 24 ore. Verificare or
+ ari\, prenotazioni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/rassegne/si/siena/winesiena.html
+CATEGORIES:Eventi enogastronomici
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:b949f46da4777a53b15dd002af606445@sagre-toscana.jazia
 DTSTAMP:20261230T125720Z
 DTSTART;VALUE=DATE:20270131
@@ -12022,6 +12282,25 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
 URL:https://www.sagretoscane.com/feste/ms/pontremoli/falo-di-san-geminiano.
  html
 CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:49f6a51388341639a836465e2f2fd32e@sagre-toscana.jazia
+DTSTAMP:20270101T134740Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY;LANGUAGE=it:Bagno a Ripoli Shopping
+LOCATION:Bagno a Ripoli (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/fi/bagno-a-ripoli/bagno-a-ripoli-shop
+ ping.html\nLe date indicano i giorni della manifestazione\, non un’apert
+ ura di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nel
+ la scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/fi/bagno-a-ripoli/bagno-a-ri
+ poli-shopping.html
+CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC

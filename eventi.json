@@ -1,5 +1,5 @@
 {
-  "extracted_at": "2026-12-31",
+  "extracted_at": "2027-01-01",
   "source": "https://www.sagretoscane.com/cerca?category=&date=&area=&q=",
   "pages": [
     {
@@ -44,7 +44,15 @@
     },
     {
       "page": 11,
-      "count": 9
+      "count": 10
+    },
+    {
+      "page": 12,
+      "count": 10
+    },
+    {
+      "page": 13,
+      "count": 3
     }
   ],
   "events": [
@@ -6060,22 +6068,6 @@
       "note": ""
     },
     {
-      "name": "Fiera del Disco, Fumetto e Carte da collezione",
-      "url": "https://www.sagretoscane.com/fiere-mercati/pt/pistoia/fiera-del-disco-e-del-fumetto-pistoia.html",
-      "category": "Fiere e Mercati",
-      "periods": [
-        [
-          "2026-12-05",
-          "2026-12-08"
-        ]
-      ],
-      "source_hash": "3170c28e374a339f374e7f2fa6928045028e9ef20965cd3bba56ef2703029ed0",
-      "modified_at": "20261130T170643Z",
-      "status": "CONFIRMED",
-      "location": "Pistoia (PT), Toscana, Italia",
-      "note": ""
-    },
-    {
       "name": "Mercatino della Solidarietà",
       "url": "https://www.sagretoscane.com/fiere-mercati/pt/pistoia/mercatino-della-solidarieta.html",
       "category": "Fiere e Mercati",
@@ -8010,6 +8002,26 @@
       "note": ""
     },
     {
+      "name": "Palio di Buti",
+      "url": "https://www.sagretoscane.com/feste/pi/buti/palio-di-buti.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-02",
+          "2027-01-02"
+        ],
+        [
+          "2027-01-17",
+          "2027-01-17"
+        ]
+      ],
+      "source_hash": "7ed91a8d97f540e88e5054cce5bc9bbec7c9397e29302a5d5c7cbe404a002671",
+      "modified_at": "20270101T134740Z",
+      "status": "CONFIRMED",
+      "location": "Buti (PI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Fiera Antiquaria",
       "url": "https://www.sagretoscane.com/fiere-mercati/ar/arezzo/fiera-antiquaria.html",
       "category": "Fiere e Mercati",
@@ -8154,6 +8166,22 @@
       "note": ""
     },
     {
+      "name": "Mercato di San Nicola",
+      "url": "https://www.sagretoscane.com/fiere-mercati/gr/montieri/mercato-di-san-nicola-gerfalco.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-03",
+          "2027-01-03"
+        ]
+      ],
+      "source_hash": "053bec744b71c690fd579fb16b0481a14d6a1b4b9c3b446bfa92ed754266c2f2",
+      "modified_at": "20270101T134740Z",
+      "status": "CONFIRMED",
+      "location": "Montieri (GR), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Festival del Riuso a Viareggio",
       "url": "https://www.sagretoscane.com/fiere-mercati/lu/viareggio/festival-del-riuso-viareggio.html",
       "category": "Fiere e Mercati",
@@ -8234,6 +8262,22 @@
       "note": ""
     },
     {
+      "name": "Il Mercato del Forte 2.0.",
+      "url": "https://www.sagretoscane.com/fiere-mercati/po/poggio-a-caiano/mercato-del-forte-vicchio.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-03",
+          "2027-01-03"
+        ]
+      ],
+      "source_hash": "30df61c21077f4a27bbe86e788c32cda2c1780c8ead82fd91912f8296cdc3ec8",
+      "modified_at": "20270101T134740Z",
+      "status": "CONFIRMED",
+      "location": "Poggio a Caiano (PO), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Curiosando e Riciclando",
       "url": "https://www.sagretoscane.com/fiere-mercati/pt/buggiano/curiosando-e-riciclando.html",
       "category": "Fiere e Mercati",
@@ -8247,6 +8291,38 @@
       "modified_at": "20261230T125720Z",
       "status": "CONFIRMED",
       "location": "Buggiano (PT), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Focarazza della Befana",
+      "url": "https://www.sagretoscane.com/feste/gr/roccalbegna/arriva-la-befana-a-roccalbegna.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-05",
+          "2027-01-05"
+        ]
+      ],
+      "source_hash": "fa3a235212d845f7618a59694c5d0c8a00775ca11dbd14f38bf454244b434427",
+      "modified_at": "20270101T134740Z",
+      "status": "CONFIRMED",
+      "location": "Roccalbegna (GR), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Befanata di Gello",
+      "url": "https://www.sagretoscane.com/feste/lu/pescaglia/la-befana-porta-i-necci.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-05",
+          "2027-01-05"
+        ]
+      ],
+      "source_hash": "f1f9f201fb0189dc446048c8036516fc8a774b3e8fa867135d55d610c030b728",
+      "modified_at": "20270101T134740Z",
+      "status": "CONFIRMED",
+      "location": "Pescaglia (LU), Toscana, Italia",
       "note": ""
     },
     {
@@ -8282,6 +8358,38 @@
       "note": ""
     },
     {
+      "name": "Aspettando... La Befana",
+      "url": "https://www.sagretoscane.com/feste/si/castiglione-dorcia/arriva-la-befana-vivo-d-orcia.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-05",
+          "2027-01-05"
+        ]
+      ],
+      "source_hash": "f331a34eae0b6c67e87880592beca197998cfacc103f43bd4ba6a3b5436d5130",
+      "modified_at": "20270101T134740Z",
+      "status": "CONFIRMED",
+      "location": "Castiglione dʼOrcia (SI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Arriva la Befana",
+      "url": "https://www.sagretoscane.com/feste/ar/civitella-in-val-di-chiana/arriva-la-befana-ciggiano.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-06",
+          "2027-01-06"
+        ]
+      ],
+      "source_hash": "34419cc5aaa7412120194b6334006ab0c451fa507df2352d7703b016ef49b688",
+      "modified_at": "20270101T134740Z",
+      "status": "CONFIRMED",
+      "location": "Civitella in Val di Chiana (AR), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Arriva la Befana",
       "url": "https://www.sagretoscane.com/feste/fi/firenze/arriva-la-befana-firenze.html",
       "category": "Feste e Folclore",
@@ -8295,6 +8403,38 @@
       "modified_at": "20261231T131604Z",
       "status": "CONFIRMED",
       "location": "Firenze (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "La Befana vien dal cielo",
+      "url": "https://www.sagretoscane.com/feste/lu/borgo-a-mozzano/la-befana-vien-dal-cielo.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-06",
+          "2027-01-06"
+        ]
+      ],
+      "source_hash": "27eb977c69ac67bdc8667b51d7442643b83db66ddd6274f8381d407dbbb3c1d0",
+      "modified_at": "20270101T134740Z",
+      "status": "CONFIRMED",
+      "location": "Borgo a Mozzano (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Festa dell'Epifania",
+      "url": "https://www.sagretoscane.com/feste/lu/seravezza/festa-dell-epifania-seravezza.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-06",
+          "2027-01-06"
+        ]
+      ],
+      "source_hash": "53879c855fded9ee9eca3a6839834b5562875796c997c9d220d47e20ed00ec5e",
+      "modified_at": "20270101T134740Z",
+      "status": "CONFIRMED",
+      "location": "Seravezza (LU), Toscana, Italia",
       "note": ""
     },
     {
@@ -8330,6 +8470,22 @@
       "note": ""
     },
     {
+      "name": "Arriva la Befana a Rosia",
+      "url": "https://www.sagretoscane.com/feste/si/sovicille/arriva-la-befana-a-rosia.html",
+      "category": "Feste e Folclore",
+      "periods": [
+        [
+          "2027-01-06",
+          "2027-01-06"
+        ]
+      ],
+      "source_hash": "e0ab0286f86a260c54e541f1fdeded4d2980912e96bdeef15c94772dd67ccf16",
+      "modified_at": "20270101T134740Z",
+      "status": "CONFIRMED",
+      "location": "Sovicille (SI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Befana a Campo di Marte",
       "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/befana-a-campo-di-marte.html",
       "category": "Fiere e Mercati",
@@ -8355,8 +8511,8 @@
           "2027-01-10"
         ]
       ],
-      "source_hash": "69697aa2c91ed3e5d154dcbc21d588ce4eb0e4d2532d4a97e14d2a6955b05fa8",
-      "modified_at": "20261231T131604Z",
+      "source_hash": "e91731fa5edddb8eb241365efae0e69f33e32ba038685b62b418eff309187f29",
+      "modified_at": "20270101T134740Z",
       "status": "CONFIRMED",
       "location": "Pisa (PI), Toscana, Italia",
       "note": ""
@@ -8410,6 +8566,22 @@
       "note": ""
     },
     {
+      "name": "Mostra Mercato del Disco",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pi/pisa/mostra-mercato-del-disco.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-16",
+          "2027-01-17"
+        ]
+      ],
+      "source_hash": "468a6b5fb4005c3e7ecac077f3913ccb088f86b5e00962e5692403dd120032ed",
+      "modified_at": "20270101T134740Z",
+      "status": "CONFIRMED",
+      "location": "Pisa (PI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Carnevale Mugellano",
       "url": "https://www.sagretoscane.com/feste/fi/borgo-san-lorenzo/carnevale-mugellano.html",
       "category": "Feste e Folclore",
@@ -8455,6 +8627,22 @@
       "modified_at": "20261229T134223Z",
       "status": "CONFIRMED",
       "location": "Pontremoli (MS), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Cascine Shopping",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/firenze/cascine-shopping-firenze.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-17",
+          "2027-01-17"
+        ]
+      ],
+      "source_hash": "89201b137caf982df04f00bc0a691912db18a734101c3a7589b96bb97e3e86c7",
+      "modified_at": "20270101T134740Z",
+      "status": "CONFIRMED",
+      "location": "Firenze (FI), Toscana, Italia",
       "note": ""
     },
     {
@@ -8566,6 +8754,22 @@
       "note": ""
     },
     {
+      "name": "Fiera del Disco, Fumetti e Pokémon",
+      "url": "https://www.sagretoscane.com/fiere-mercati/pt/pistoia/fiera-del-disco-e-del-fumetto-pistoia.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-29",
+          "2027-01-31"
+        ]
+      ],
+      "source_hash": "30b5af86387a0dbc9b419ce73e5fdf42f1c0a6e39bfd4c77b95ca1e5cd41d391",
+      "modified_at": "20270101T134740Z",
+      "status": "CONFIRMED",
+      "location": "Pistoia (PT), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Carnevale di Viareggio",
       "url": "https://www.sagretoscane.com/feste/lu/viareggio/carnevale-di-viareggio.html",
       "category": "Feste e Folclore",
@@ -8599,6 +8803,22 @@
       "modified_at": "20261230T125720Z",
       "status": "CONFIRMED",
       "location": "Viareggio (LU), Toscana, Italia",
+      "note": ""
+    },
+    {
+      "name": "Wine&Siena – Capolavori del Gusto",
+      "url": "https://www.sagretoscane.com/rassegne/si/siena/winesiena.html",
+      "category": "Eventi enogastronomici",
+      "periods": [
+        [
+          "2027-01-30",
+          "2027-02-01"
+        ]
+      ],
+      "source_hash": "414dacbe6b8cca7eac4a8fd3ecb4ff348fbe971541bda4ede63c49bb93e603ec",
+      "modified_at": "20270101T134740Z",
+      "status": "CONFIRMED",
+      "location": "Siena (SI), Toscana, Italia",
       "note": ""
     },
     {
@@ -8650,6 +8870,22 @@
       "note": ""
     },
     {
+      "name": "Bagno a Ripoli Shopping",
+      "url": "https://www.sagretoscane.com/fiere-mercati/fi/bagno-a-ripoli/bagno-a-ripoli-shopping.html",
+      "category": "Fiere e Mercati",
+      "periods": [
+        [
+          "2027-01-31",
+          "2027-01-31"
+        ]
+      ],
+      "source_hash": "1119cf52cdb347a4fbf1446af7da4225e506ee3266d39b5100dff34aa955d3cd",
+      "modified_at": "20270101T134740Z",
+      "status": "CONFIRMED",
+      "location": "Bagno a Ripoli (FI), Toscana, Italia",
+      "note": ""
+    },
+    {
       "name": "Carnevale d'Autore",
       "url": "https://www.sagretoscane.com/feste/pi/santa-croce-sull-arno/carnevale-santacrocese.html",
       "category": "Feste e Folclore",
@@ -8674,5 +8910,5 @@
       "note": ""
     }
   ],
-  "updated_at": "20261231T131604Z"
+  "updated_at": "20270101T134740Z"
 }
