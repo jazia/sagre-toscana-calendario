@@ -4,7 +4,7 @@ PRODID:-//jazia//Eventi Toscana - calendario non ufficiale//IT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Eventi in Toscana
-X-WR-CALDESC:Ultima modifica dati: 2027-01-01. Fonte: SagreToscane.com. Cal
+X-WR-CALDESC:Ultima modifica dati: 2027-01-02. Fonte: SagreToscane.com. Cal
  endario non ufficiale.
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
@@ -9901,25 +9901,6 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
-UID:49a8cc40bdfe080095227648ba91e288@sagre-toscana.jazia
-DTSTAMP:20261209T190625Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY;LANGUAGE=it:Bio Mercato Mangiasano
-LOCATION:Impruneta (FI)\, Toscana\, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/fi/impruneta/bio-mercatino-mangiasano
- .html\nLe date indicano i giorni della manifestazione\, non un’apertura 
- di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella s
- cheda originale.
-URL:https://www.sagretoscane.com/fiere-mercati/fi/impruneta/bio-mercatino-m
- angiasano.html
-CATEGORIES:Fiere e Mercati
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
 UID:10e81c6fe43941cc0f88df2728e93de4@sagre-toscana.jazia
 DTSTAMP:20261201T235951Z
 DTSTART;VALUE=DATE:20261213
@@ -10047,25 +10028,6 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  inale.
 URL:https://www.sagretoscane.com/fiere-mercati/pi/guardistallo/natalissimo.
  html
-CATEGORIES:Fiere e Mercati
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
-UID:e6632dacfd47cfbe1067a1cebee804b1@sagre-toscana.jazia
-DTSTAMP:20261130T170643Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY;LANGUAGE=it:Mercatino del Collezionismo
-LOCATION:Vicopisano (PI)\, Toscana\, Italia
-DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
- //www.sagretoscane.com/fiere-mercati/pi/vicopisano/mercatino-del-collezion
- ismo-vicopisano.html\nLe date indicano i giorni della manifestazione\, non
-  un’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali var
- iazioni nella scheda originale.
-URL:https://www.sagretoscane.com/fiere-mercati/pi/vicopisano/mercatino-del-
- collezionismo-vicopisano.html
 CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -11513,6 +11475,23 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:56ca32349147878cfb8edaf7463b4349@sagre-toscana.jazia
+DTSTAMP:20270102T122428Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY;LANGUAGE=it:La Befana fa tappa a Bibbona
+LOCATION:Bibbona (LI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/li/bibbona/befana-bibbona.html\nLe date indic
+ ano i giorni della manifestazione\, non un’apertura di 24 ore. Verificar
+ e orari\, prenotazioni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/li/bibbona/befana-bibbona.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:829f086f29ca9b05b0eca56f6e2c7bfd@sagre-toscana.jazia
 DTSTAMP:20270101T134740Z
 DTSTART;VALUE=DATE:20270106
@@ -11571,7 +11550,7 @@ CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
 UID:3e617cf2a07ec250a3e6c29ef8871c03@sagre-toscana.jazia
-DTSTAMP:20261231T131604Z
+DTSTAMP:20270102T122428Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY;LANGUAGE=it:Arriva la Befana in Fuoristrada
@@ -11583,6 +11562,44 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  ioni nella scheda originale.
 URL:https://www.sagretoscane.com/feste/pi/vicopisano/arriva-la-befana-in-fu
  oristrada-vicopisano.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:bd12ce8d93c51aeeab3cfc11d1964215@sagre-toscana.jazia
+DTSTAMP:20270102T122428Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY;LANGUAGE=it:Cavalcata dei Magi
+LOCATION:Poggio a Caiano (PO)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/po/poggio-a-caiano/cavalcata-dei-magi-poggio-
+ a-caiano.html\nLe date indicano i giorni della manifestazione\, non un’a
+ pertura di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni
+  nella scheda originale.
+URL:https://www.sagretoscane.com/feste/po/poggio-a-caiano/cavalcata-dei-mag
+ i-poggio-a-caiano.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:6326cf0a2925b76c47e9e6cb41170dfa@sagre-toscana.jazia
+DTSTAMP:20270102T122428Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY;LANGUAGE=it:La Befana arriva a Casole d'Elsa
+LOCATION:Casole dʼElsa (SI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/si/casole-delsa/epifania-a-casole-d-elsa.html
+ \nLe date indicano i giorni della manifestazione\, non un’apertura di 24
+  ore. Verificare orari\, prenotazioni ed eventuali variazioni nella scheda
+  originale.
+URL:https://www.sagretoscane.com/feste/si/casole-delsa/epifania-a-casole-d-
+ elsa.html
 CATEGORIES:Feste e Folclore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -11677,6 +11694,45 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  care orari\, prenotazioni ed eventuali variazioni nella scheda originale.
 URL:https://www.sagretoscane.com/rassegne/ms/fivizzano/dolce-farina.html
 CATEGORIES:Eventi enogastronomici
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:2778b13a3e732804a118d16459e3d762@sagre-toscana.jazia
+DTSTAMP:20270102T122428Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY;LANGUAGE=it:Bio Mercato Mangiasano
+LOCATION:Impruneta (FI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/fi/impruneta/bio-mercatino-mangiasano
+ .html\nLe date indicano i giorni della manifestazione\, non un’apertura 
+ di 24 ore. Verificare orari\, prenotazioni ed eventuali variazioni nella s
+ cheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/fi/impruneta/bio-mercatino-m
+ angiasano.html
+CATEGORIES:Fiere e Mercati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:a5e537ef77037df71cfe8782fbb39ee0@sagre-toscana.jazia
+DTSTAMP:20270102T122428Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY;LANGUAGE=it:Mercatino dell’Antiquariato\, del Collezionismo e deg
+ li Hobbisti
+LOCATION:Vicopisano (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/fiere-mercati/pi/vicopisano/mercatino-del-collezion
+ ismo-vicopisano.html\nLe date indicano i giorni della manifestazione\, non
+  un’apertura di 24 ore. Verificare orari\, prenotazioni ed eventuali var
+ iazioni nella scheda originale.
+URL:https://www.sagretoscane.com/fiere-mercati/pi/vicopisano/mercatino-del-
+ collezionismo-vicopisano.html
+CATEGORIES:Fiere e Mercati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -11809,6 +11865,74 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
   originale.
 URL:https://www.sagretoscane.com/feste/fi/borgo-san-lorenzo/carnevale-mugel
  lano.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:273cd761fbf45c48e46aa7d429d455a3@sagre-toscana.jazia
+DTSTAMP:20270102T122428Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY;LANGUAGE=it:CarnevalMarlia
+LOCATION:Capannori (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/lu/capannori/carnevalmarlia.html\nLe date ind
+ icano i giorni della manifestazione\, non un’apertura di 24 ore. Verific
+ are orari\, prenotazioni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/lu/capannori/carnevalmarlia.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:b4665502b1e96e303c74df0c3bcef5e5@sagre-toscana.jazia
+DTSTAMP:20270102T122428Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY;LANGUAGE=it:CarnevalMarlia
+LOCATION:Capannori (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/lu/capannori/carnevalmarlia.html\nLe date ind
+ icano i giorni della manifestazione\, non un’apertura di 24 ore. Verific
+ are orari\, prenotazioni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/lu/capannori/carnevalmarlia.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:f7a0903fc962331106855184740cca63@sagre-toscana.jazia
+DTSTAMP:20270102T122428Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY;LANGUAGE=it:CarnevalMarlia
+LOCATION:Capannori (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/lu/capannori/carnevalmarlia.html\nLe date ind
+ icano i giorni della manifestazione\, non un’apertura di 24 ore. Verific
+ are orari\, prenotazioni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/lu/capannori/carnevalmarlia.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:f3f40b7e4040da58b55dd8efac67a4e6@sagre-toscana.jazia
+DTSTAMP:20270102T122428Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY;LANGUAGE=it:CarnevalMarlia
+LOCATION:Capannori (LU)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/lu/capannori/carnevalmarlia.html\nLe date ind
+ icano i giorni della manifestazione\, non un’apertura di 24 ore. Verific
+ are orari\, prenotazioni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/lu/capannori/carnevalmarlia.html
 CATEGORIES:Feste e Folclore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -11998,6 +12122,133 @@ DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
  ale.
 URL:https://www.sagretoscane.com/feste/fi/vinci/carnevale-sulle-due-rive.ht
  ml
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:468dc604dd2da5e215279d8cb87385d4@sagre-toscana.jazia
+DTSTAMP:20270102T122428Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY;LANGUAGE=it:Carnevale di Vecchiano
+LOCATION:Vecchiano (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pi/vecchiano/carnevale-di-vecchiano.html\nLe 
+ date indicano i giorni della manifestazione\, non un’apertura di 24 ore.
+  Verificare orari\, prenotazioni ed eventuali variazioni nella scheda orig
+ inale.
+URL:https://www.sagretoscane.com/feste/pi/vecchiano/carnevale-di-vecchiano.
+ html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:e600842e6cfc51ada1a55e91818556ec@sagre-toscana.jazia
+DTSTAMP:20270102T122428Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY;LANGUAGE=it:Carnevale di Vecchiano
+LOCATION:Vecchiano (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pi/vecchiano/carnevale-di-vecchiano.html\nLe 
+ date indicano i giorni della manifestazione\, non un’apertura di 24 ore.
+  Verificare orari\, prenotazioni ed eventuali variazioni nella scheda orig
+ inale.
+URL:https://www.sagretoscane.com/feste/pi/vecchiano/carnevale-di-vecchiano.
+ html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:d541cbf988071d47c23951c00712fc66@sagre-toscana.jazia
+DTSTAMP:20270102T122428Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY;LANGUAGE=it:Carnevale di Vecchiano
+LOCATION:Vecchiano (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pi/vecchiano/carnevale-di-vecchiano.html\nLe 
+ date indicano i giorni della manifestazione\, non un’apertura di 24 ore.
+  Verificare orari\, prenotazioni ed eventuali variazioni nella scheda orig
+ inale.
+URL:https://www.sagretoscane.com/feste/pi/vecchiano/carnevale-di-vecchiano.
+ html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:4a267a6907f44d789d3396a35dfcfaeb@sagre-toscana.jazia
+DTSTAMP:20270102T122428Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY;LANGUAGE=it:Carnevale di Vecchiano
+LOCATION:Vecchiano (PI)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pi/vecchiano/carnevale-di-vecchiano.html\nLe 
+ date indicano i giorni della manifestazione\, non un’apertura di 24 ore.
+  Verificare orari\, prenotazioni ed eventuali variazioni nella scheda orig
+ inale.
+URL:https://www.sagretoscane.com/feste/pi/vecchiano/carnevale-di-vecchiano.
+ html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:18342c85a53bf81108dd093bd5b9efed@sagre-toscana.jazia
+DTSTAMP:20270102T122428Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY;LANGUAGE=it:Carnevale di Veneri
+LOCATION:Pescia (PT)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pt/pescia/carnevale-di-veneri.html\nLe date i
+ ndicano i giorni della manifestazione\, non un’apertura di 24 ore. Verif
+ icare orari\, prenotazioni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/pt/pescia/carnevale-di-veneri.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:f8191ae6ed77602076acb999a410b327@sagre-toscana.jazia
+DTSTAMP:20270102T122428Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY;LANGUAGE=it:Carnevale di Veneri
+LOCATION:Pescia (PT)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pt/pescia/carnevale-di-veneri.html\nLe date i
+ ndicano i giorni della manifestazione\, non un’apertura di 24 ore. Verif
+ icare orari\, prenotazioni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/pt/pescia/carnevale-di-veneri.html
+CATEGORIES:Feste e Folclore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:21edb2e4a477ac557dd2fd84a50bb861@sagre-toscana.jazia
+DTSTAMP:20270102T122428Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY;LANGUAGE=it:Carnevale di Veneri
+LOCATION:Pescia (PT)\, Toscana\, Italia
+DESCRIPTION;LANGUAGE=it:Fonte: SagreToscane.com\nScheda e programma: https:
+ //www.sagretoscane.com/feste/pt/pescia/carnevale-di-veneri.html\nLe date i
+ ndicano i giorni della manifestazione\, non un’apertura di 24 ore. Verif
+ icare orari\, prenotazioni ed eventuali variazioni nella scheda originale.
+URL:https://www.sagretoscane.com/feste/pt/pescia/carnevale-di-veneri.html
 CATEGORIES:Feste e Folclore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
